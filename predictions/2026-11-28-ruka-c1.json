@@ -54,8 +54,8 @@
       "model": "pure_ruka_2026",
       "strategy": "pure_ruka_main",
       "combined_odds": 15.49,
-      "status": "pending",
-      "hits": null,
+      "status": "lost",
+      "hits": 4,
       "total_picks": 5,
       "picks": [
         {
@@ -111,9 +111,9 @@
             }
           },
           "reasoning": "Ruka 3,1,1 (avg 1.7, w 1.5, 169.5 pt) vs 1,3,7 (avg 3.7, w 4.5, 155.9 pt), H2H 2-1, +13.6 pt u Q1 iz iste kapije 11.",
-          "result": null,
-          "pick_rank": null,
-          "opponent_rank": null
+          "result": "win",
+          "pick_rank": 3,
+          "opponent_rank": 14
         },
         {
           "pick": {
@@ -165,9 +165,9 @@
             }
           },
           "reasoning": "Ruka 9,10,2 (avg 7.0, w 5.8, 167.7 pt) vs 6,7,18 (avg 10.3, w 12.2, 140.3 pt).",
-          "result": null,
-          "pick_rank": null,
-          "opponent_rank": null
+          "result": "win",
+          "pick_rank": 2,
+          "opponent_rank": 6
         },
         {
           "pick": {
@@ -222,9 +222,9 @@
             }
           },
           "reasoning": "Ruka 10,5,4 (avg 6.3, w 5.8) vs 16,9,3 (avg 9.3, w 7.8), H2H 2-1.",
-          "result": null,
-          "pick_rank": null,
-          "opponent_rank": null
+          "result": "win",
+          "pick_rank": 9,
+          "opponent_rank": 13
         },
         {
           "pick": {
@@ -279,9 +279,9 @@
             }
           },
           "reasoning": "Ruka 3-0 (11,17,17 vs 27,22,20; avg 15.0 vs 23.0); Vassilyev 17. u Q1 unatoč najgorem vjetru u leđa (-0.74 m/s).",
-          "result": null,
-          "pick_rank": null,
-          "opponent_rank": null
+          "result": "loss",
+          "pick_rank": 29,
+          "opponent_rank": 25
         },
         {
           "pick": {
@@ -336,9 +336,9 @@
             }
           },
           "reasoning": "Ruka 2-0 (DNS,27,32 vs 56,29,35; avg 29.5 vs 40.0).",
-          "result": null,
-          "pick_rank": null,
-          "opponent_rank": null
+          "result": "win",
+          "pick_rank": 22,
+          "opponent_rank": 39
         }
       ]
     },
@@ -348,8 +348,8 @@
       "model": "pure_ruka_2026",
       "strategy": "pure_ruka_value",
       "combined_odds": 32.08,
-      "status": "pending",
-      "hits": null,
+      "status": "lost",
+      "hits": 2,
       "total_picks": 5,
       "picks": [
         {
@@ -405,9 +405,9 @@
             }
           },
           "reasoning": "Ruka 40,12,9 (w 17.5, 152.2 pt, rast iz serije u seriju) vs 15,4,45 (w 27.2, 120.6 pt).",
-          "result": null,
-          "pick_rank": null,
-          "opponent_rank": null
+          "result": "loss",
+          "pick_rank": 19,
+          "opponent_rank": 18
         },
         {
           "pick": {
@@ -459,9 +459,9 @@
             "opp_ruka_2526": null
           },
           "reasoning": "Ruka 7,24,22 (avg 17.7, w 18.8) vs 21,15,36 (avg 24.0, w 27.0), H2H 2-1.",
-          "result": null,
-          "pick_rank": null,
-          "opponent_rank": null
+          "result": "loss",
+          "pick_rank": 26,
+          "opponent_rank": 8
         },
         {
           "pick": {
@@ -516,9 +516,9 @@
             }
           },
           "reasoning": "Ruka 22,20,11 (w 16.0, trend rasta) vs 12,28,14 (w 17.0), H2H 2-1.",
-          "result": null,
-          "pick_rank": null,
-          "opponent_rank": null
+          "result": "loss",
+          "pick_rank": 33,
+          "opponent_rank": 7
         },
         {
           "pick": {
@@ -573,9 +573,9 @@
             }
           },
           "reasoning": "Ruka 26,22,21 (w 22.5, 138.6 pt) vs 18,18,37 (w 27.5, 125.3 pt).",
-          "result": null,
-          "pick_rank": null,
-          "opponent_rank": null
+          "result": "win",
+          "pick_rank": 20,
+          "opponent_rank": 23
         },
         {
           "pick": {
@@ -630,9 +630,9 @@
             }
           },
           "reasoning": "Ruka 3-0 (27,22,20 vs 29,26,25; avg 23.0 vs 26.7).",
-          "result": null,
-          "pick_rank": null,
-          "opponent_rank": null
+          "result": "win",
+          "pick_rank": 25,
+          "opponent_rank": 28
         }
       ]
     },
@@ -642,8 +642,8 @@
       "model": "combined_75_25",
       "strategy": "combined_convergence",
       "combined_odds": 14.04,
-      "status": "pending",
-      "hits": null,
+      "status": "lost",
+      "hits": 4,
       "total_picks": 5,
       "picks": [
         {
@@ -696,9 +696,9 @@
             "opp_ruka_2526": null
           },
           "reasoning": "Ruka 3-0 (1,3,7 vs 4,8,8), Lil C (5/1 vs 9/3), Blend 4.1 vs 6.8.",
-          "result": null,
-          "pick_rank": null,
-          "opponent_rank": null
+          "result": "win",
+          "pick_rank": 14,
+          "opponent_rank": 30
         },
         {
           "pick": {
@@ -750,9 +750,9 @@
             }
           },
           "reasoning": "Ruka (9,10,2 vs 6,7,18), Lil C (14/10 vs 37/19), Blend 7.3 vs 16.2.",
-          "result": null,
-          "pick_rank": null,
-          "opponent_rank": null
+          "result": "win",
+          "pick_rank": 2,
+          "opponent_rank": 6
         },
         {
           "pick": {
@@ -807,9 +807,9 @@
             }
           },
           "reasoning": "Ruka 2-1 (10,5,4 vs 16,9,3), Blend 6.2 vs 7.3, Ruka 25/26 (12. vs 35.).",
-          "result": null,
-          "pick_rank": null,
-          "opponent_rank": null
+          "result": "win",
+          "pick_rank": 9,
+          "opponent_rank": 13
         },
         {
           "pick": {
@@ -864,9 +864,9 @@
             }
           },
           "reasoning": "Ruka 3-0 (11,17,17 vs 27,22,20), Lil C (19/29 vs DNQ/DNQ), Blend 17.6 vs 30.4.",
-          "result": null,
-          "pick_rank": null,
-          "opponent_rank": null
+          "result": "loss",
+          "pick_rank": 29,
+          "opponent_rank": 25
         },
         {
           "pick": {
@@ -921,9 +921,9 @@
             }
           },
           "reasoning": "Ruka 2-0, Lil C (18/35 vs 49/39), Blend 29.1 vs 40.1, Ruka 25/26 (9. vs 46.).",
-          "result": null,
-          "pick_rank": null,
-          "opponent_rank": null
+          "result": "win",
+          "pick_rank": 22,
+          "opponent_rank": 39
         }
       ]
     },
@@ -933,8 +933,8 @@
       "model": "combined_75_25",
       "strategy": "combined_raceday_value",
       "combined_odds": 20.87,
-      "status": "pending",
-      "hits": null,
+      "status": "lost",
+      "hits": 1,
       "total_picks": 5,
       "picks": [
         {
@@ -990,9 +990,9 @@
             }
           },
           "reasoning": "Ruka (w 17.5 vs 27.2), Lil C (17/7 vs 50/8), Blend 16.1 vs 27.7, Ruka 25/26 (1. vs 3.).",
-          "result": null,
-          "pick_rank": null,
-          "opponent_rank": null
+          "result": "loss",
+          "pick_rank": 19,
+          "opponent_rank": 18
         },
         {
           "pick": {
@@ -1047,9 +1047,9 @@
             }
           },
           "reasoning": "Kombinirani flip: Lil C (8/13 vs 46/27 — Tomasiak pada u 2-round utrkama), Blend 18.4 vs 20.9, Ruka 25/26 (5. vs 18.).",
-          "result": null,
-          "pick_rank": null,
-          "opponent_rank": null
+          "result": "loss",
+          "pick_rank": 17,
+          "opponent_rank": 15
         },
         {
           "pick": {
@@ -1104,9 +1104,9 @@
             }
           },
           "reasoning": "Kombinirani flip: Granerud T1=5, T2=5 (Q1=27 u -0.42 vjetru) + Lil C (2/4 vs 37/19), Blend 12.8 vs 16.2.",
-          "result": null,
-          "pick_rank": null,
-          "opponent_rank": null
+          "result": "loss",
+          "pick_rank": 9,
+          "opponent_rank": 6
         },
         {
           "pick": {
@@ -1161,9 +1161,9 @@
             }
           },
           "reasoning": "Ruka (w 22.5 vs 27.5), Blend 24.1 vs 27.8, Ruka 25/26 (4. vs 38.).",
-          "result": null,
-          "pick_rank": null,
-          "opponent_rank": null
+          "result": "win",
+          "pick_rank": 20,
+          "opponent_rank": 23
         },
         {
           "pick": {
@@ -1212,11 +1212,864 @@
             "opp_ruka_2526": null
           },
           "reasoning": "Ruka 2-1 (30,32,41 vs 36,30,45), Lil C (32/42 vs 44/44), Blend 36.2 vs 40.2.",
-          "result": null,
-          "pick_rank": null,
-          "opponent_rank": null
+          "result": "loss",
+          "pick_rank": 46,
+          "opponent_rank": 38
         }
       ]
     }
-  ]
+  ],
+  "insights": [
+    {
+      "tone": "positive",
+      "label": "Primarno: Ruka 2026 (75–100%)",
+      "text": "Već imamo 3 svježa skoka (T1 + T2 + Q1) na istoj skakaonici. Sami T1+T2 nadmašili su kladionice (54.5% vs 50.0%)."
+    },
+    {
+      "tone": "caution",
+      "label": "Sekundarno: Lillehammer C1+C2 (25%)",
+      "text": "Podigao je korelaciju (0.746 → 0.755) i štiti u 2-round utrkama od jednoskoknih Q-specijalista (Tomasiak, Nikaido) i vjetrovnih outliera (Granerud Q1 -0.42 m/s)."
+    },
+    {
+      "tone": "negative",
+      "label": "Ne oslanjati se: Ruka 2025/26",
+      "text": "Samo 1 vjetrovita utrka lani (rho 0.314, 43.8% H2H). Koristi se isključivo kao kontekst / tie-breaker kad je sve ostalo egal."
+    }
+  ],
+  "key_flips": [
+    {
+      "title": "#34 Kobayashi (1.94) vs Tomasiak",
+      "body": "Čista Ruka vuče Tomasiaka, ali u Lillehammer utrkama pao je na 46./27., dok je Kobayashi 8./13. → Blend okreće na Kobayashija."
+    },
+    {
+      "title": "#33 Lanisek (1.55) vs Tomasiak",
+      "body": "Lanisek ima 17./7. u Lillehammeru + rast u Ruki (40→12→9) i pobjedu lani → Blend okreće na Laniseka."
+    },
+    {
+      "title": "#18 Granerud (1.78) vs Nikaido",
+      "body": "Granerud je bio 5./5. na treninzima pa ulovio -0.42 m/s u Q1, a u Lillehammeru je 2./4. vs Nikaido 37./19. → Blend okreće na Graneruda."
+    },
+    {
+      "title": "#1 Lindvik (1.68) vs Embacher",
+      "body": "Čista Ruka je jasno Lindvik (3,1,1), ali Embacherov Lillehammer (1./5.) izjednačava Blend (3.8 vs 3.9) → u Blendu preskok."
+    }
+  ],
+  "duels": [
+    {
+      "index": 1,
+      "a_name": "Lindvik M.",
+      "a_odds": 1.68,
+      "a_ruka": "3/1/1 (1.5)",
+      "a_lil_c": "13/9",
+      "a_blend": 3.9,
+      "b_name": "Embacher S.",
+      "b_odds": 2.03,
+      "b_ruka": "2/2/6 (4.0)",
+      "b_lil_c": "1/5",
+      "b_blend": 3.8,
+      "verdict_pure": "Lindvik",
+      "verdict_combined": "Preskok (Embacher)",
+      "tag": "flip",
+      "is_value": true
+    },
+    {
+      "index": 2,
+      "a_name": "Lindvik M.",
+      "a_odds": 1.6,
+      "a_ruka": "3/1/1 (1.5)",
+      "a_lil_c": "13/9",
+      "a_blend": 3.9,
+      "b_name": "Sundal K.E.",
+      "b_odds": 2.16,
+      "b_ruka": "1/3/7 (4.5)",
+      "b_lil_c": "5/1",
+      "b_blend": 4.1,
+      "verdict_pure": "Lindvik",
+      "verdict_combined": "Blago Lindvik",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 3,
+      "a_name": "Lindvik M.",
+      "a_odds": 1.38,
+      "a_ruka": "3/1/1 (1.5)",
+      "a_lil_c": "13/9",
+      "a_blend": 3.9,
+      "b_name": "Hoerl J.",
+      "b_odds": 2.76,
+      "b_ruka": "16/9/3 (7.8)",
+      "b_lil_c": "6/6",
+      "b_blend": 7.3,
+      "verdict_pure": "Lindvik (<1.40)",
+      "verdict_combined": "Lindvik (<1.40)",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 4,
+      "a_name": "Embacher S.",
+      "a_odds": 1.75,
+      "a_ruka": "2/2/6 (4.0)",
+      "a_lil_c": "1/5",
+      "a_blend": 3.8,
+      "b_name": "Sundal K.E.",
+      "b_odds": 1.94,
+      "b_ruka": "1/3/7 (4.5)",
+      "b_lil_c": "5/1",
+      "b_blend": 4.1,
+      "verdict_pure": "Blago Embacher",
+      "verdict_combined": "Blago Embacher",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 5,
+      "a_name": "Embacher S.",
+      "a_odds": 1.4,
+      "a_ruka": "2/2/6 (4.0)",
+      "a_lil_c": "1/5",
+      "a_blend": 3.8,
+      "b_name": "Hoerl J.",
+      "b_odds": 2.68,
+      "b_ruka": "16/9/3 (7.8)",
+      "b_lil_c": "6/6",
+      "b_blend": 7.3,
+      "verdict_pure": "Embacher",
+      "verdict_combined": "Embacher",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 6,
+      "a_name": "Embacher S.",
+      "a_odds": 1.4,
+      "a_ruka": "2/2/6 (4.0)",
+      "a_lil_c": "1/5",
+      "a_blend": 3.8,
+      "b_name": "Tschofenig D.",
+      "b_odds": 2.68,
+      "b_ruka": "10/5/4 (5.8)",
+      "b_lil_c": "4/11",
+      "b_blend": 6.2,
+      "verdict_pure": "Embacher",
+      "verdict_combined": "Embacher",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 7,
+      "a_name": "Sundal K.E.",
+      "a_odds": 1.6,
+      "a_ruka": "1/3/7 (4.5)",
+      "a_lil_c": "5/1",
+      "a_blend": 4.1,
+      "b_name": "Hoerl J.",
+      "b_odds": 2.16,
+      "b_ruka": "16/9/3 (7.8)",
+      "b_lil_c": "6/6",
+      "b_blend": 7.3,
+      "verdict_pure": "Sundal",
+      "verdict_combined": "Sundal",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 8,
+      "a_name": "Sundal K.E.",
+      "a_odds": 1.5,
+      "a_ruka": "1/3/7 (4.5)",
+      "a_lil_c": "5/1",
+      "a_blend": 4.1,
+      "b_name": "Tschofenig D.",
+      "b_odds": 2.38,
+      "b_ruka": "10/5/4 (5.8)",
+      "b_lil_c": "4/11",
+      "b_blend": 6.2,
+      "verdict_pure": "Sundal",
+      "verdict_combined": "Sundal",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 9,
+      "a_name": "Sundal K.E.",
+      "a_odds": 1.45,
+      "a_ruka": "1/3/7 (4.5)",
+      "a_lil_c": "5/1",
+      "a_blend": 4.1,
+      "b_name": "Langmo I.A.",
+      "b_odds": 2.52,
+      "b_ruka": "4/8/8 (7.0)",
+      "b_lil_c": "9/3",
+      "b_blend": 6.8,
+      "verdict_pure": "Sundal (3–0)",
+      "verdict_combined": "Sundal",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 10,
+      "a_name": "Hoerl J.",
+      "a_odds": 1.75,
+      "a_ruka": "16/9/3 (7.8)",
+      "a_lil_c": "6/6",
+      "a_blend": 7.3,
+      "b_name": "Tschofenig D.",
+      "b_odds": 1.94,
+      "b_ruka": "10/5/4 (5.8)",
+      "b_lil_c": "4/11",
+      "b_blend": 6.2,
+      "verdict_pure": "Tschofenig",
+      "verdict_combined": "Tschofenig",
+      "tag": "agree",
+      "is_value": true
+    },
+    {
+      "index": 11,
+      "a_name": "Hoerl J.",
+      "a_odds": 1.67,
+      "a_ruka": "16/9/3 (7.8)",
+      "a_lil_c": "6/6",
+      "a_blend": 7.3,
+      "b_name": "Langmo I.A.",
+      "b_odds": 2.05,
+      "b_ruka": "4/8/8 (7.0)",
+      "b_lil_c": "9/3",
+      "b_blend": 6.8,
+      "verdict_pure": "Value Langmo",
+      "verdict_combined": "Value Langmo",
+      "tag": "agree",
+      "is_value": true
+    },
+    {
+      "index": 12,
+      "a_name": "Hoerl J.",
+      "a_odds": 1.55,
+      "a_ruka": "16/9/3 (7.8)",
+      "a_lil_c": "6/6",
+      "a_blend": 7.3,
+      "b_name": "Granerud H.E.",
+      "b_odds": 2.26,
+      "b_ruka": "5/5/27 (16.0)",
+      "b_lil_c": "2/4",
+      "b_blend": 12.8,
+      "verdict_pure": "Hoerl (oprez vjetar)",
+      "verdict_combined": "Preskok",
+      "tag": "split",
+      "is_value": false
+    },
+    {
+      "index": 13,
+      "a_name": "Tschofenig D.",
+      "a_odds": 1.75,
+      "a_ruka": "10/5/4 (5.8)",
+      "a_lil_c": "4/11",
+      "a_blend": 6.2,
+      "b_name": "Langmo I.A.",
+      "b_odds": 1.94,
+      "b_ruka": "4/8/8 (7.0)",
+      "b_lil_c": "9/3",
+      "b_blend": 6.8,
+      "verdict_pure": "Tschofenig",
+      "verdict_combined": "Tschofenig",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 14,
+      "a_name": "Tschofenig D.",
+      "a_odds": 1.65,
+      "a_ruka": "10/5/4 (5.8)",
+      "a_lil_c": "4/11",
+      "a_blend": 6.2,
+      "b_name": "Granerud H.E.",
+      "b_odds": 2.08,
+      "b_ruka": "5/5/27 (16.0)",
+      "b_lil_c": "2/4",
+      "b_blend": 12.8,
+      "verdict_pure": "Tschofenig",
+      "verdict_combined": "Blago Tschofenig",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 15,
+      "a_name": "Langmo I.A.",
+      "a_odds": 1.7,
+      "a_ruka": "4/8/8 (7.0)",
+      "a_lil_c": "9/3",
+      "a_blend": 6.8,
+      "b_name": "Granerud H.E.",
+      "b_odds": 2.01,
+      "b_ruka": "5/5/27 (16.0)",
+      "b_lil_c": "2/4",
+      "b_blend": 12.8,
+      "verdict_pure": "Langmo",
+      "verdict_combined": "Preskok (Q1 vjetar)",
+      "tag": "split",
+      "is_value": false
+    },
+    {
+      "index": 16,
+      "a_name": "Langmo I.A.",
+      "a_odds": 1.6,
+      "a_ruka": "4/8/8 (7.0)",
+      "a_lil_c": "9/3",
+      "a_blend": 6.8,
+      "b_name": "Nikaido R.",
+      "b_odds": 2.16,
+      "b_ruka": "6/7/18 (12.2)",
+      "b_lil_c": "37/19",
+      "b_blend": 16.1,
+      "verdict_pure": "Langmo",
+      "verdict_combined": "Langmo",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 17,
+      "a_name": "Langmo I.A.",
+      "a_odds": 1.6,
+      "a_ruka": "4/8/8 (7.0)",
+      "a_lil_c": "9/3",
+      "a_blend": 6.8,
+      "b_name": "Hauswirth S.",
+      "b_odds": 2.16,
+      "b_ruka": "9/10/2 (5.8)",
+      "b_lil_c": "14/10",
+      "b_blend": 7.3,
+      "verdict_pure": "Value Hauswirth",
+      "verdict_combined": "Preskok",
+      "tag": "flip",
+      "is_value": true
+    },
+    {
+      "index": 18,
+      "a_name": "Granerud H.E.",
+      "a_odds": 1.78,
+      "a_ruka": "5/5/27 (16.0)",
+      "a_lil_c": "2/4",
+      "a_blend": 12.8,
+      "b_name": "Nikaido R.",
+      "b_odds": 1.9,
+      "b_ruka": "6/7/18 (12.2)",
+      "b_lil_c": "37/19",
+      "b_blend": 16.1,
+      "verdict_pure": "Nikaido",
+      "verdict_combined": "Granerud (flip!)",
+      "tag": "flip",
+      "is_value": true
+    },
+    {
+      "index": 19,
+      "a_name": "Granerud H.E.",
+      "a_odds": 1.75,
+      "a_ruka": "5/5/27 (16.0)",
+      "a_lil_c": "2/4",
+      "a_blend": 12.8,
+      "b_name": "Hauswirth S.",
+      "b_odds": 1.94,
+      "b_ruka": "9/10/2 (5.8)",
+      "b_lil_c": "14/10",
+      "b_blend": 7.3,
+      "verdict_pure": "Hauswirth",
+      "verdict_combined": "Hauswirth",
+      "tag": "agree",
+      "is_value": true
+    },
+    {
+      "index": 20,
+      "a_name": "Granerud H.E.",
+      "a_odds": 1.65,
+      "a_ruka": "5/5/27 (16.0)",
+      "a_lil_c": "2/4",
+      "a_blend": 12.8,
+      "b_name": "Prevc D.",
+      "b_odds": 2.08,
+      "b_ruka": "15/4/45 (27.2)",
+      "b_lil_c": "50/8",
+      "b_blend": 27.6,
+      "verdict_pure": "Granerud",
+      "verdict_combined": "Granerud",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 21,
+      "a_name": "Granerud H.E.",
+      "a_odds": 1.6,
+      "a_ruka": "5/5/27 (16.0)",
+      "a_lil_c": "2/4",
+      "a_blend": 12.8,
+      "b_name": "Lanisek A.",
+      "b_odds": 2.16,
+      "b_ruka": "40/12/9 (17.5)",
+      "b_lil_c": "17/7",
+      "b_blend": 16.1,
+      "verdict_pure": "Preskok",
+      "verdict_combined": "Blago Granerud",
+      "tag": "split",
+      "is_value": false
+    },
+    {
+      "index": 22,
+      "a_name": "Nikaido R.",
+      "a_odds": 1.84,
+      "a_ruka": "6/7/18 (12.2)",
+      "a_lil_c": "37/19",
+      "a_blend": 16.1,
+      "b_name": "Hauswirth S.",
+      "b_odds": 1.84,
+      "b_ruka": "9/10/2 (5.8)",
+      "b_lil_c": "14/10",
+      "b_blend": 7.3,
+      "verdict_pure": "Hauswirth",
+      "verdict_combined": "Hauswirth",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 23,
+      "a_name": "Nikaido R.",
+      "a_odds": 1.7,
+      "a_ruka": "6/7/18 (12.2)",
+      "a_lil_c": "37/19",
+      "a_blend": 16.1,
+      "b_name": "Prevc D.",
+      "b_odds": 2.01,
+      "b_ruka": "15/4/45 (27.2)",
+      "b_lil_c": "50/8",
+      "b_blend": 27.6,
+      "verdict_pure": "Nikaido",
+      "verdict_combined": "Nikaido",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 24,
+      "a_name": "Nikaido R.",
+      "a_odds": 1.65,
+      "a_ruka": "6/7/18 (12.2)",
+      "a_lil_c": "37/19",
+      "a_blend": 16.1,
+      "b_name": "Lanisek A.",
+      "b_odds": 2.08,
+      "b_ruka": "40/12/9 (17.5)",
+      "b_lil_c": "17/7",
+      "b_blend": 16.1,
+      "verdict_pure": "Nikaido",
+      "verdict_combined": "Value Lanisek (flip!)",
+      "tag": "flip",
+      "is_value": true
+    },
+    {
+      "index": 25,
+      "a_name": "Hauswirth S.",
+      "a_odds": 1.7,
+      "a_ruka": "9/10/2 (5.8)",
+      "a_lil_c": "14/10",
+      "a_blend": 7.3,
+      "b_name": "Prevc D.",
+      "b_odds": 2.01,
+      "b_ruka": "15/4/45 (27.2)",
+      "b_lil_c": "50/8",
+      "b_blend": 27.6,
+      "verdict_pure": "Hauswirth",
+      "verdict_combined": "Hauswirth",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 26,
+      "a_name": "Hauswirth S.",
+      "a_odds": 1.65,
+      "a_ruka": "9/10/2 (5.8)",
+      "a_lil_c": "14/10",
+      "a_blend": 7.3,
+      "b_name": "Lanisek A.",
+      "b_odds": 2.08,
+      "b_ruka": "40/12/9 (17.5)",
+      "b_lil_c": "17/7",
+      "b_blend": 16.1,
+      "verdict_pure": "Hauswirth (3–0)",
+      "verdict_combined": "Hauswirth",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 27,
+      "a_name": "Hauswirth S.",
+      "a_odds": 1.3,
+      "a_ruka": "9/10/2 (5.8)",
+      "a_lil_c": "14/10",
+      "a_blend": 7.3,
+      "b_name": "Kobayashi R.",
+      "b_odds": 3.15,
+      "b_ruka": "25/33/13 (21.0)",
+      "b_lil_c": "8/13",
+      "b_blend": 18.4,
+      "verdict_pure": "Hauswirth (<1.40)",
+      "verdict_combined": "Hauswirth (<1.40)",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 28,
+      "a_name": "Hauswirth S.",
+      "a_odds": 1.35,
+      "a_ruka": "9/10/2 (5.8)",
+      "a_lil_c": "14/10",
+      "a_blend": 7.3,
+      "b_name": "Tomasiak K.",
+      "b_odds": 2.89,
+      "b_ruka": "32/11/10 (15.8)",
+      "b_lil_c": "46/27",
+      "b_blend": 21.0,
+      "verdict_pure": "Hauswirth (<1.40)",
+      "verdict_combined": "Hauswirth (<1.40)",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 29,
+      "a_name": "Prevc D.",
+      "a_odds": 1.7,
+      "a_ruka": "15/4/45 (27.2)",
+      "a_lil_c": "50/8",
+      "a_blend": 27.6,
+      "b_name": "Lanisek A.",
+      "b_odds": 2.01,
+      "b_ruka": "40/12/9 (17.5)",
+      "b_lil_c": "17/7",
+      "b_blend": 16.1,
+      "verdict_pure": "Lanisek",
+      "verdict_combined": "Lanisek",
+      "tag": "agree",
+      "is_value": true
+    },
+    {
+      "index": 30,
+      "a_name": "Prevc D.",
+      "a_odds": 1.6,
+      "a_ruka": "15/4/45 (27.2)",
+      "a_lil_c": "50/8",
+      "a_blend": 27.6,
+      "b_name": "Kobayashi R.",
+      "b_odds": 2.16,
+      "b_ruka": "25/33/13 (21.0)",
+      "b_lil_c": "8/13",
+      "b_blend": 18.4,
+      "verdict_pure": "Value Kobayashi",
+      "verdict_combined": "Kobayashi",
+      "tag": "agree",
+      "is_value": true
+    },
+    {
+      "index": 31,
+      "a_name": "Prevc D.",
+      "a_odds": 1.6,
+      "a_ruka": "15/4/45 (27.2)",
+      "a_lil_c": "50/8",
+      "a_blend": 27.6,
+      "b_name": "Tomasiak K.",
+      "b_odds": 2.16,
+      "b_ruka": "32/11/10 (15.8)",
+      "b_lil_c": "46/27",
+      "b_blend": 21.0,
+      "verdict_pure": "Value Tomasiak",
+      "verdict_combined": "Blago Tomasiak",
+      "tag": "agree",
+      "is_value": true
+    },
+    {
+      "index": 32,
+      "a_name": "Lanisek A.",
+      "a_odds": 1.55,
+      "a_ruka": "40/12/9 (17.5)",
+      "a_lil_c": "17/7",
+      "a_blend": 16.1,
+      "b_name": "Kobayashi R.",
+      "b_odds": 2.26,
+      "b_ruka": "25/33/13 (21.0)",
+      "b_lil_c": "8/13",
+      "b_blend": 18.4,
+      "verdict_pure": "Lanisek",
+      "verdict_combined": "Lanisek",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 33,
+      "a_name": "Lanisek A.",
+      "a_odds": 1.55,
+      "a_ruka": "40/12/9 (17.5)",
+      "a_lil_c": "17/7",
+      "a_blend": 16.1,
+      "b_name": "Tomasiak K.",
+      "b_odds": 2.26,
+      "b_ruka": "32/11/10 (15.8)",
+      "b_lil_c": "46/27",
+      "b_blend": 21.0,
+      "verdict_pure": "Value Tomasiak",
+      "verdict_combined": "Lanisek (flip!)",
+      "tag": "flip",
+      "is_value": true
+    },
+    {
+      "index": 34,
+      "a_name": "Kobayashi R.",
+      "a_odds": 1.94,
+      "a_ruka": "25/33/13 (21.0)",
+      "a_lil_c": "8/13",
+      "a_blend": 18.4,
+      "b_name": "Tomasiak K.",
+      "b_odds": 1.75,
+      "b_ruka": "32/11/10 (15.8)",
+      "b_lil_c": "46/27",
+      "b_blend": 21.0,
+      "verdict_pure": "Tomasiak",
+      "verdict_combined": "Kobayashi (flip!)",
+      "tag": "flip",
+      "is_value": true
+    },
+    {
+      "index": 35,
+      "a_name": "Zimmermann R.",
+      "a_odds": 1.55,
+      "a_ruka": "21/15/36 (27.0)",
+      "a_lil_c": "3/2",
+      "a_blend": 20.9,
+      "b_name": "Zajc T.",
+      "b_odds": 2.26,
+      "b_ruka": "7/24/22 (18.8)",
+      "b_lil_c": "29/14",
+      "b_blend": 19.5,
+      "verdict_pure": "Zajc (2.26)",
+      "verdict_combined": "Blago Zajc (oprez Lil)",
+      "tag": "agree",
+      "is_value": true
+    },
+    {
+      "index": 36,
+      "a_name": "Zajc T.",
+      "a_odds": 1.65,
+      "a_ruka": "7/24/22 (18.8)",
+      "a_lil_c": "29/14",
+      "a_blend": 19.5,
+      "b_name": "Nakamura N.",
+      "b_odds": 2.08,
+      "b_ruka": "8/DNS/29 (20.6)",
+      "b_lil_c": "11/15",
+      "b_blend": 18.7,
+      "verdict_pure": "Blago Zajc (2–0)",
+      "verdict_combined": "Preskok",
+      "tag": "flip",
+      "is_value": true
+    },
+    {
+      "index": 37,
+      "a_name": "Deschwanden G.",
+      "a_odds": 1.65,
+      "a_ruka": "12/28/14 (17.0)",
+      "a_lil_c": "16/18",
+      "a_blend": 17.0,
+      "b_name": "Raimund P.",
+      "b_odds": 2.08,
+      "b_ruka": "22/20/11 (16.0)",
+      "b_lil_c": "15/20",
+      "b_blend": 16.4,
+      "verdict_pure": "Raimund (2.08)",
+      "verdict_combined": "Value Raimund",
+      "tag": "agree",
+      "is_value": true
+    },
+    {
+      "index": 38,
+      "a_name": "Kraft S.",
+      "a_odds": 1.84,
+      "a_ruka": "23/35/15 (22.0)",
+      "a_lil_c": "30/38",
+      "a_blend": 25.0,
+      "b_name": "Forfang J.A.",
+      "b_odds": 1.84,
+      "b_ruka": "17/14/34 (24.8)",
+      "b_lil_c": "45/DNQ",
+      "b_blend": 31.1,
+      "verdict_pure": "Blago Kraft",
+      "verdict_combined": "Kraft",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 39,
+      "a_name": "Frantz T.",
+      "a_odds": 1.75,
+      "a_ruka": "18/18/37 (27.5)",
+      "a_lil_c": "35/22",
+      "a_blend": 27.8,
+      "b_name": "Zografski V.",
+      "b_odds": 1.94,
+      "b_ruka": "26/22/21 (22.5)",
+      "b_lil_c": "28/30",
+      "b_blend": 24.1,
+      "verdict_pure": "Zografski",
+      "verdict_combined": "Zografski",
+      "tag": "agree",
+      "is_value": true
+    },
+    {
+      "index": 40,
+      "a_name": "Wasek P.",
+      "a_odds": 2.26,
+      "a_ruka": "27/22/20 (22.2)",
+      "a_lil_c": "DNQ/DNQ",
+      "a_blend": 30.4,
+      "b_name": "Aalto A.",
+      "b_odds": 1.55,
+      "b_ruka": "20/21/24 (22.2)",
+      "b_lil_c": "22/17",
+      "b_blend": 21.5,
+      "verdict_pure": "Egal (22.2 vs 22.2)",
+      "verdict_combined": "Aalto",
+      "tag": "flip",
+      "is_value": true
+    },
+    {
+      "index": 41,
+      "a_name": "Wasek P.",
+      "a_odds": 2.26,
+      "a_ruka": "27/22/20 (22.2)",
+      "a_lil_c": "DNQ/DNQ",
+      "a_blend": 30.4,
+      "b_name": "Vassilyev D.",
+      "b_odds": 1.55,
+      "b_ruka": "11/17/17 (15.5)",
+      "b_lil_c": "19/29",
+      "b_blend": 17.6,
+      "verdict_pure": "Vassilyev (3–0)",
+      "verdict_combined": "Vassilyev",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 42,
+      "a_name": "Wasek P.",
+      "a_odds": 1.75,
+      "a_ruka": "27/22/20 (22.2)",
+      "a_lil_c": "DNQ/DNQ",
+      "a_blend": 30.4,
+      "b_name": "Kytosaho N.",
+      "b_odds": 1.94,
+      "b_ruka": "29/26/25 (26.2)",
+      "b_lil_c": "36/43",
+      "b_blend": 29.5,
+      "verdict_pure": "Wasek (3–0)",
+      "verdict_combined": "Preskok (flip!)",
+      "tag": "flip",
+      "is_value": true
+    },
+    {
+      "index": 43,
+      "a_name": "Kot M.",
+      "a_odds": 1.75,
+      "a_ruka": "30/32/41 (36.0)",
+      "a_lil_c": "32/42",
+      "a_blend": 36.2,
+      "b_name": "Koudelka R.",
+      "b_odds": 1.94,
+      "b_ruka": "42/37/32 (35.8)",
+      "b_lil_c": "DNQ/DNQ",
+      "b_blend": 40.6,
+      "verdict_pure": "Preskok",
+      "verdict_combined": "Blago Kot",
+      "tag": "flip",
+      "is_value": false
+    },
+    {
+      "index": 44,
+      "a_name": "Kot M.",
+      "a_odds": 1.55,
+      "a_ruka": "30/32/41 (36.0)",
+      "a_lil_c": "32/42",
+      "a_blend": 36.2,
+      "b_name": "Valto K.",
+      "b_odds": 2.26,
+      "b_ruka": "36/30/45 (39.0)",
+      "b_lil_c": "44/44",
+      "b_blend": 40.2,
+      "verdict_pure": "Kot",
+      "verdict_combined": "Kot",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 45,
+      "a_name": "Wellinger A.",
+      "a_odds": 1.7,
+      "a_ruka": "44/25/26 (30.2)",
+      "a_lil_c": "DNQ/41",
+      "a_blend": 34.6,
+      "b_name": "Bickner K.",
+      "b_odds": 2.01,
+      "b_ruka": "32/44/23 (30.5)",
+      "b_lil_c": "DNQ/28",
+      "b_blend": 33.2,
+      "verdict_pure": "Preskok",
+      "verdict_combined": "Preskok",
+      "tag": "flip",
+      "is_value": false
+    },
+    {
+      "index": 46,
+      "a_name": "Paschke P.",
+      "a_odds": 1.75,
+      "a_ruka": "DNS/27/32 (30.0)",
+      "a_lil_c": "18/35",
+      "a_blend": 29.1,
+      "b_name": "Mizernykh I.",
+      "b_odds": 1.94,
+      "b_ruka": "56/29/35 (38.8)",
+      "b_lil_c": "49/39",
+      "b_blend": 40.1,
+      "verdict_pure": "Paschke (2–0)",
+      "verdict_combined": "Paschke",
+      "tag": "agree",
+      "is_value": false
+    },
+    {
+      "index": 47,
+      "a_name": "Nousiainen E.",
+      "a_odds": 1.84,
+      "a_ruka": "34/51/39 (40.8)",
+      "a_lil_c": "-/-",
+      "a_blend": 40.8,
+      "b_name": "Palosaari V.",
+      "b_odds": 1.84,
+      "b_ruka": "31/39/48 (41.5)",
+      "b_lil_c": "-/-",
+      "b_blend": 41.5,
+      "verdict_pure": "Preskok",
+      "verdict_combined": "Preskok",
+      "tag": "split",
+      "is_value": false
+    }
+  ],
+  "post_race_backtest": {
+    "bookmaker_favorite": {
+      "wins": 23,
+      "total": 43,
+      "pct": 53.5
+    },
+    "pure_ruka_2026": {
+      "wins": 31,
+      "total": 45,
+      "pct": 68.9
+    },
+    "combined_75_25": {
+      "wins": 25,
+      "total": 45,
+      "pct": 55.6
+    }
+  }
 }

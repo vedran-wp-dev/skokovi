@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skokovi — Duel Predikcije</title>
+  <link rel="stylesheet" href="../styles/tokens.css">
+  <link rel="stylesheet" href="../styles/layout.css">
+  <link rel="stylesheet" href="../styles/components.css">
+  <link rel="stylesheet" href="../styles/predictions.css">
+  <script defer src="../js/predictions-data.js"></script>
+  <script defer src="../js/prediction-report.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="topbar__inner">
+        <div class="topbar__brand">
+          <h1 class="topbar__title">Skokovi — Duel Predikcije &amp; Listići</h1>
+          <p class="topbar__subtitle">FIS Ski Jumping World Cup 2026/27 · Dinamički prikaz iz predictions/*.json</p>
+        </div>
+        <div class="pred-topbar__controls">
+          <select id="report-select" class="pred-topbar__select" aria-label="Odaberi predikciju"></select>
+          <button type="button" id="copy-link-btn" class="share-btn" title="Kopiraj link na ovu predikciju">Copy Link</button>
+          <a href="../index.html" class="pred-topbar__link">← 3-Season Analytics</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="report-root" class="app__main"></main>
+  </div>
+</body>
+</html>
