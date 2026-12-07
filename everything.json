@@ -6,8 +6,8 @@
     ],
     "country": "NOR",
     "fis_code": "219702",
-    "wc_points": 170,
-    "wc_position": 4,
+    "wc_points": 232,
+    "wc_position": 7,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -180,6 +180,91 @@
             "diff": -3.0
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 3,
+            "bib": 4,
+            "speed": 87.4,
+            "wind": 0.84,
+            "wind_comp": -9.1,
+            "gate": 10,
+            "gate_comp": 28.9,
+            "distance": 135.5,
+            "total_points": 107.7
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 8,
+            "bib": 4,
+            "speed": 87.5,
+            "wind": 0.28,
+            "wind_comp": -3.0,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 129.5,
+            "total_points": 81.3
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 12,
+            "qualified": true,
+            "bib": 4,
+            "distance": 129.5,
+            "total_points": 133.8,
+            "diff": -9.8
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 12,
+            "bib": 12,
+            "rounds": {
+              "round_1": {
+                "rank": 12,
+                "distance": 130.5,
+                "total_points": 142.4
+              },
+              "round_2": {
+                "rank": 14,
+                "distance": 130.0,
+                "total_points": 136.9
+              }
+            },
+            "total_points": 279.3,
+            "diff": -20.3
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 5,
+            "qualified": true,
+            "bib": 12,
+            "distance": 134.0,
+            "total_points": 148.5,
+            "diff": -6.6
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 6,
+            "bib": 12,
+            "rounds": {
+              "round_1": {
+                "rank": 6,
+                "distance": 131.0,
+                "total_points": 145.9
+              },
+              "round_2": {
+                "rank": 6,
+                "distance": 131.0,
+                "total_points": 144.5
+              }
+            },
+            "total_points": 290.4,
+            "diff": -19.0
+          }
+        }
       }
     }
   },
@@ -190,8 +275,8 @@
     ],
     "country": "NOR",
     "fis_code": "8021",
-    "wc_points": 213,
-    "wc_position": 2,
+    "wc_points": 237,
+    "wc_position": 5,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -364,6 +449,91 @@
             "diff": -11.7
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 4,
+            "bib": 2,
+            "speed": 87.3,
+            "wind": 0.68,
+            "wind_comp": -7.3,
+            "gate": 9,
+            "gate_comp": 32.6,
+            "distance": 131.0,
+            "total_points": 105.1
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 4,
+            "bib": 2,
+            "speed": 87.6,
+            "wind": 0.35,
+            "wind_comp": -3.8,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 131.0,
+            "total_points": 83.2
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 4,
+            "qualified": true,
+            "bib": 2,
+            "distance": 133.0,
+            "total_points": 139.0,
+            "diff": -4.6
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 22,
+            "bib": 4,
+            "rounds": {
+              "round_1": {
+                "rank": 16,
+                "distance": 128.0,
+                "total_points": 138.2
+              },
+              "round_2": {
+                "rank": 24,
+                "distance": 125.5,
+                "total_points": 128.8
+              }
+            },
+            "total_points": 267.0,
+            "diff": -32.6
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 16,
+            "qualified": true,
+            "bib": 22,
+            "distance": 128.5,
+            "total_points": 138.1,
+            "diff": -17.0
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 16,
+            "bib": 22,
+            "rounds": {
+              "round_1": {
+                "rank": 13,
+                "distance": 129.0,
+                "total_points": 138.2
+              },
+              "round_2": {
+                "rank": 21,
+                "distance": 126.5,
+                "total_points": 133.7
+              }
+            },
+            "total_points": 271.9,
+            "diff": -37.5
+          }
+        }
       }
     }
   },
@@ -374,8 +544,8 @@
     ],
     "country": "NOR",
     "fis_code": "6734",
-    "wc_points": 149,
-    "wc_position": 7,
+    "wc_points": 223,
+    "wc_position": 8,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -548,6 +718,91 @@
             "diff": -12.5
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 6,
+            "bib": 7,
+            "speed": 87.7,
+            "wind": 0.75,
+            "wind_comp": -8.1,
+            "gate": 11,
+            "gate_comp": 25.3,
+            "distance": 133.0,
+            "total_points": 100.6
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 11,
+            "bib": 7,
+            "speed": 87.2,
+            "wind": 0.76,
+            "wind_comp": -8.2,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 131.5,
+            "total_points": 79.7
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 2,
+            "qualified": true,
+            "bib": 7,
+            "distance": 133.0,
+            "total_points": 140.9,
+            "diff": -2.7
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 4,
+            "bib": 2,
+            "rounds": {
+              "round_1": {
+                "rank": 7,
+                "distance": 132.5,
+                "total_points": 145.7
+              },
+              "round_2": {
+                "rank": 2,
+                "distance": 135.0,
+                "total_points": 145.5
+              }
+            },
+            "total_points": 291.2,
+            "diff": -8.4
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 3,
+            "qualified": true,
+            "bib": 4,
+            "distance": 129.0,
+            "total_points": 149.7,
+            "diff": -5.4
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 11,
+            "bib": 4,
+            "rounds": {
+              "round_1": {
+                "rank": 10,
+                "distance": 125.5,
+                "total_points": 141.8
+              },
+              "round_2": {
+                "rank": 12,
+                "distance": 128.5,
+                "total_points": 139.1
+              }
+            },
+            "total_points": 280.9,
+            "diff": -28.5
+          }
+        }
       }
     }
   },
@@ -558,8 +813,8 @@
     ],
     "country": "POL",
     "fis_code": "8585",
-    "wc_points": 20,
-    "wc_position": 28,
+    "wc_points": 91,
+    "wc_position": 17,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -724,6 +979,91 @@
             "diff": -170.4
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 13,
+            "bib": 28,
+            "speed": 89.1,
+            "wind": -0.12,
+            "wind_comp": 1.9,
+            "gate": 14,
+            "gate_comp": 14.5,
+            "distance": 129.0,
+            "total_points": 92.6
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 6,
+            "bib": 28,
+            "speed": 88.1,
+            "wind": 0.67,
+            "wind_comp": -7.2,
+            "gate": 11,
+            "gate_comp": 3.6,
+            "distance": 134.0,
+            "total_points": 81.6
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 6,
+            "qualified": true,
+            "bib": 28,
+            "distance": 133.0,
+            "total_points": 138.4,
+            "diff": -5.2
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 10,
+            "bib": 6,
+            "rounds": {
+              "round_1": {
+                "rank": 10,
+                "distance": 131.0,
+                "total_points": 143.1
+              },
+              "round_2": {
+                "rank": 8,
+                "distance": 131.5,
+                "total_points": 140.3
+              }
+            },
+            "total_points": 283.4,
+            "diff": -16.2
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 6,
+            "qualified": true,
+            "bib": 10,
+            "distance": 133.0,
+            "total_points": 145.9,
+            "diff": -9.2
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 5,
+            "bib": 10,
+            "rounds": {
+              "round_1": {
+                "rank": 5,
+                "distance": 133.0,
+                "total_points": 146.7
+              },
+              "round_2": {
+                "rank": 4,
+                "distance": 129.5,
+                "total_points": 146.6
+              }
+            },
+            "total_points": 293.3,
+            "diff": -16.1
+          }
+        }
       }
     }
   },
@@ -734,8 +1074,8 @@
     ],
     "country": "JPN",
     "fis_code": "7305",
-    "wc_points": 78,
-    "wc_position": 14,
+    "wc_points": 198,
+    "wc_position": 9,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -904,6 +1244,93 @@
             "diff": -20.9
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "status": "DNS",
+            "rank": null,
+            "bib": 14,
+            "speed": null,
+            "wind": null,
+            "wind_comp": null,
+            "gate": null,
+            "gate_comp": null,
+            "distance": null,
+            "total_points": null
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "status": "DNS",
+            "rank": null,
+            "bib": 14,
+            "speed": null,
+            "wind": null,
+            "wind_comp": null,
+            "gate": null,
+            "gate_comp": null,
+            "distance": null,
+            "total_points": null
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 10,
+            "qualified": true,
+            "bib": 14,
+            "distance": 129.5,
+            "total_points": 135.7,
+            "diff": -7.9
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 6,
+            "bib": 10,
+            "rounds": {
+              "round_1": {
+                "rank": 5,
+                "distance": 131.5,
+                "total_points": 146.6
+              },
+              "round_2": {
+                "rank": 7,
+                "distance": 131.0,
+                "total_points": 141.4
+              }
+            },
+            "total_points": 288.0,
+            "diff": -11.6
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 24,
+            "qualified": true,
+            "bib": 6,
+            "distance": 124.5,
+            "total_points": 133.0,
+            "diff": -22.1
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 2,
+            "bib": 6,
+            "rounds": {
+              "round_1": {
+                "rank": 1,
+                "distance": 134.5,
+                "total_points": 155.0
+              },
+              "round_2": {
+                "rank": 5,
+                "distance": 130.0,
+                "total_points": 146.2
+              }
+            },
+            "total_points": 301.2,
+            "diff": -8.2
+          }
+        }
       }
     }
   },
@@ -914,8 +1341,8 @@
     ],
     "country": "SLO",
     "fis_code": "7091",
-    "wc_points": 74,
-    "wc_position": 17,
+    "wc_points": 103,
+    "wc_position": 15,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -1084,6 +1511,73 @@
             "diff": -15.8
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 2,
+            "bib": 17,
+            "speed": 88.1,
+            "wind": 0.48,
+            "wind_comp": -5.2,
+            "gate": 12,
+            "gate_comp": 21.7,
+            "distance": 138.5,
+            "total_points": 109.8
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 2,
+            "bib": 17,
+            "speed": 87.5,
+            "wind": 0.62,
+            "wind_comp": -6.7,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 133.0,
+            "total_points": 83.9
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 28,
+            "qualified": true,
+            "bib": 17,
+            "distance": 124.5,
+            "total_points": 123.5,
+            "diff": -20.1
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 9,
+            "bib": 28,
+            "rounds": {
+              "round_1": {
+                "rank": 8,
+                "distance": 134.0,
+                "total_points": 145.6
+              },
+              "round_2": {
+                "rank": 12,
+                "distance": 128.0,
+                "total_points": 138.4
+              }
+            },
+            "total_points": 284.0,
+            "diff": -15.6
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "status": "DSQ",
+            "rank": null,
+            "qualified": false,
+            "bib": 9,
+            "distance": null,
+            "total_points": null,
+            "diff": null
+          }
+        }
       }
     }
   },
@@ -1094,8 +1588,8 @@
     ],
     "country": "JPN",
     "fis_code": "6288",
-    "wc_points": 82,
-    "wc_position": 12,
+    "wc_points": 114,
+    "wc_position": 14,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -1268,17 +1762,96 @@
             "diff": -29.6
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 28,
+            "bib": 12,
+            "speed": 87.9,
+            "wind": 0.46,
+            "wind_comp": -5.0,
+            "gate": 11,
+            "gate_comp": 25.3,
+            "distance": 121.5,
+            "total_points": 83.0
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 21,
+            "bib": 12,
+            "speed": 87.7,
+            "wind": 0.88,
+            "wind_comp": -9.5,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 129.0,
+            "total_points": 73.9
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 4,
+            "qualified": true,
+            "bib": 12,
+            "distance": 132.0,
+            "total_points": 139.0,
+            "diff": -4.6
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 8,
+            "bib": 5,
+            "rounds": {
+              "round_1": {
+                "rank": 6,
+                "distance": 134.5,
+                "total_points": 146.0
+              },
+              "round_2": {
+                "rank": 9,
+                "distance": 135.0,
+                "total_points": 138.9
+              }
+            },
+            "total_points": 284.9,
+            "diff": -14.7
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 3,
+            "qualified": true,
+            "bib": 8,
+            "distance": 128.0,
+            "total_points": 149.7,
+            "diff": -5.4
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "status": "DSQ",
+            "rank": null,
+            "bib": 8,
+            "rounds": {
+              "round_1": null,
+              "round_2": null
+            },
+            "total_points": null,
+            "diff": null
+          }
+        }
       }
     }
   },
   "Yukiya Sato": {
     "aliases": [
-      "SATO Yukiya"
+      "SATO Yukiya",
+      "Sato Y."
     ],
     "country": "JPN",
     "fis_code": "6151",
     "wc_points": 8,
-    "wc_position": 36,
+    "wc_position": 38,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -1439,6 +2012,83 @@
             "diff": -177.6
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 44,
+            "bib": 36,
+            "speed": 89.6,
+            "wind": -0.5,
+            "wind_comp": 8.1,
+            "gate": 16,
+            "gate_comp": 7.2,
+            "distance": 119.0,
+            "total_points": 73.5
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 45,
+            "bib": 36,
+            "speed": 88.2,
+            "wind": 0.69,
+            "wind_comp": -7.5,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 122.0,
+            "total_points": 56.1
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 43,
+            "qualified": true,
+            "bib": 36,
+            "distance": 122.5,
+            "total_points": 113.5,
+            "diff": -30.1
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 43,
+            "bib": 43,
+            "rounds": {
+              "round_1": {
+                "rank": 43,
+                "distance": 124.0,
+                "total_points": 122.6
+              },
+              "round_2": null
+            },
+            "total_points": 122.6,
+            "diff": -177.0
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 46,
+            "qualified": true,
+            "bib": 43,
+            "distance": 120.0,
+            "total_points": 122.7,
+            "diff": -32.4
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 47,
+            "bib": 43,
+            "rounds": {
+              "round_1": {
+                "rank": 47,
+                "distance": 115.5,
+                "total_points": 116.2
+              },
+              "round_2": null
+            },
+            "total_points": 116.2,
+            "diff": -193.2
+          }
+        }
       }
     }
   },
@@ -1449,8 +2099,8 @@
     ],
     "country": "SUI",
     "fis_code": "5435",
-    "wc_points": 79,
-    "wc_position": 13,
+    "wc_points": 102,
+    "wc_position": 16,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -1623,6 +2273,91 @@
             "diff": -31.0
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 11,
+            "bib": 13,
+            "speed": 88.3,
+            "wind": 0.48,
+            "wind_comp": -5.2,
+            "gate": 11,
+            "gate_comp": 25.3,
+            "distance": 128.0,
+            "total_points": 94.5
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 13,
+            "bib": 13,
+            "speed": 88.0,
+            "wind": 1.05,
+            "wind_comp": -11.3,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 131.5,
+            "total_points": 76.6
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 9,
+            "qualified": true,
+            "bib": 13,
+            "distance": 130.5,
+            "total_points": 135.8,
+            "diff": -7.8
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 20,
+            "bib": 9,
+            "rounds": {
+              "round_1": {
+                "rank": 19,
+                "distance": 124.5,
+                "total_points": 136.2
+              },
+              "round_2": {
+                "rank": 20,
+                "distance": 127.5,
+                "total_points": 132.5
+              }
+            },
+            "total_points": 268.7,
+            "diff": -30.9
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 28,
+            "qualified": true,
+            "bib": 20,
+            "distance": 127.0,
+            "total_points": 130.7,
+            "diff": -24.4
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 19,
+            "bib": 20,
+            "rounds": {
+              "round_1": {
+                "rank": 20,
+                "distance": 126.5,
+                "total_points": 133.5
+              },
+              "round_2": {
+                "rank": 18,
+                "distance": 127.5,
+                "total_points": 136.6
+              }
+            },
+            "total_points": 270.1,
+            "diff": -39.3
+          }
+        }
       }
     }
   },
@@ -1633,8 +2368,8 @@
     ],
     "country": "AUT",
     "fis_code": "7450",
-    "wc_points": 160,
-    "wc_position": 5,
+    "wc_points": 270,
+    "wc_position": 2,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -1808,6 +2543,91 @@
             "diff": -7.0
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 7,
+            "bib": 5,
+            "speed": 87.2,
+            "wind": 1.01,
+            "wind_comp": -10.9,
+            "gate": 10,
+            "gate_comp": 28.9,
+            "distance": 132.0,
+            "total_points": 99.6
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 5,
+            "bib": 5,
+            "speed": 87.2,
+            "wind": 0.57,
+            "wind_comp": -6.2,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 131.5,
+            "total_points": 81.7
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 13,
+            "qualified": true,
+            "bib": 5,
+            "distance": 130.0,
+            "total_points": 133.2,
+            "diff": -10.4
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 3,
+            "bib": 13,
+            "rounds": {
+              "round_1": {
+                "rank": 3,
+                "distance": 136.0,
+                "total_points": 151.6
+              },
+              "round_2": {
+                "rank": 5,
+                "distance": 132.5,
+                "total_points": 144.6
+              }
+            },
+            "total_points": 296.2,
+            "diff": -3.4
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 8,
+            "qualified": true,
+            "bib": 3,
+            "distance": 128.0,
+            "total_points": 144.5,
+            "diff": -10.6
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 4,
+            "bib": 3,
+            "rounds": {
+              "round_1": {
+                "rank": 4,
+                "distance": 130.0,
+                "total_points": 147.4
+              },
+              "round_2": {
+                "rank": 2,
+                "distance": 134.0,
+                "total_points": 148.8
+              }
+            },
+            "total_points": 296.2,
+            "diff": -13.2
+          }
+        }
       }
     }
   },
@@ -1818,8 +2638,8 @@
     ],
     "country": "NOR",
     "fis_code": "6880",
-    "wc_points": 159,
-    "wc_position": 6,
+    "wc_points": 187,
+    "wc_position": 10,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -1988,6 +2808,91 @@
             "diff": -175.5
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 5,
+            "bib": 6,
+            "speed": 87.9,
+            "wind": 0.9,
+            "wind_comp": -9.7,
+            "gate": 11,
+            "gate_comp": 25.3,
+            "distance": 134.5,
+            "total_points": 101.7
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 12,
+            "bib": 6,
+            "speed": 87.6,
+            "wind": 0.59,
+            "wind_comp": -6.4,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 129.5,
+            "total_points": 77.9
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 15,
+            "qualified": true,
+            "bib": 6,
+            "distance": 127.0,
+            "total_points": 130.9,
+            "diff": -12.7
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 16,
+            "bib": 15,
+            "rounds": {
+              "round_1": {
+                "rank": 14,
+                "distance": 129.5,
+                "total_points": 138.5
+              },
+              "round_2": {
+                "rank": 19,
+                "distance": 127.0,
+                "total_points": 134.0
+              }
+            },
+            "total_points": 272.5,
+            "diff": -27.1
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 11,
+            "qualified": true,
+            "bib": 16,
+            "distance": 128.5,
+            "total_points": 142.2,
+            "diff": -12.9
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 18,
+            "bib": 16,
+            "rounds": {
+              "round_1": {
+                "rank": 24,
+                "distance": 127.5,
+                "total_points": 132.5
+              },
+              "round_2": {
+                "rank": 14,
+                "distance": 128.0,
+                "total_points": 138.9
+              }
+            },
+            "total_points": 271.4,
+            "diff": -38.0
+          }
+        }
       }
     }
   },
@@ -1998,8 +2903,8 @@
     ],
     "country": "AUT",
     "fis_code": "7617",
-    "wc_points": 172,
-    "wc_position": 3,
+    "wc_points": 240,
+    "wc_position": 4,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -2154,6 +3059,91 @@
             "diff": -104.8
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 22,
+            "bib": 3,
+            "speed": 87.0,
+            "wind": 0.66,
+            "wind_comp": -7.1,
+            "gate": 9,
+            "gate_comp": 32.6,
+            "distance": 119.5,
+            "total_points": 84.6
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 32,
+            "bib": 3,
+            "speed": 87.4,
+            "wind": 0.16,
+            "wind_comp": -1.7,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 120.5,
+            "total_points": 66.4
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 21,
+            "qualified": true,
+            "bib": 3,
+            "distance": 126.5,
+            "total_points": 125.8,
+            "diff": -17.8
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 7,
+            "bib": 21,
+            "rounds": {
+              "round_1": {
+                "rank": 13,
+                "distance": 131.0,
+                "total_points": 140.5
+              },
+              "round_2": {
+                "rank": 3,
+                "distance": 132.5,
+                "total_points": 145.4
+              }
+            },
+            "total_points": 285.9,
+            "diff": -13.7
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 12,
+            "qualified": true,
+            "bib": 7,
+            "distance": 125.5,
+            "total_points": 141.3,
+            "diff": -13.8
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 8,
+            "bib": 7,
+            "rounds": {
+              "round_1": {
+                "rank": 8,
+                "distance": 130.0,
+                "total_points": 142.4
+              },
+              "round_2": {
+                "rank": 9,
+                "distance": 131.0,
+                "total_points": 142.3
+              }
+            },
+            "total_points": 284.7,
+            "diff": -24.7
+          }
+        }
       }
     }
   },
@@ -2164,7 +3154,7 @@
     ],
     "country": "AUT",
     "fis_code": "8281",
-    "wc_points": 345,
+    "wc_points": 490,
     "wc_position": 1,
     "events": {
       "lillehammer": {
@@ -2339,6 +3329,91 @@
             "diff": null
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 1,
+            "bib": 1,
+            "speed": 86.8,
+            "wind": 0.6,
+            "wind_comp": -6.5,
+            "gate": 9,
+            "gate_comp": 32.6,
+            "distance": 134.0,
+            "total_points": 111.3
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 1,
+            "bib": 1,
+            "speed": 87.5,
+            "wind": 0.42,
+            "wind_comp": -4.5,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 138.0,
+            "total_points": 95.1
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 1,
+            "qualified": true,
+            "bib": 1,
+            "distance": 135.0,
+            "total_points": 143.6,
+            "diff": null
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 5,
+            "bib": 1,
+            "rounds": {
+              "round_1": {
+                "rank": 2,
+                "distance": 134.0,
+                "total_points": 152.3
+              },
+              "round_2": {
+                "rank": 10,
+                "distance": 129.0,
+                "total_points": 138.8
+              }
+            },
+            "total_points": 291.1,
+            "diff": -8.5
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 2,
+            "qualified": true,
+            "bib": 5,
+            "distance": 132.0,
+            "total_points": 153.8,
+            "diff": -1.3
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 1,
+            "bib": 5,
+            "rounds": {
+              "round_1": {
+                "rank": 2,
+                "distance": 132.0,
+                "total_points": 152.9
+              },
+              "round_2": {
+                "rank": 1,
+                "distance": 135.0,
+                "total_points": 156.5
+              }
+            },
+            "total_points": 309.4,
+            "diff": null
+          }
+        }
       }
     }
   },
@@ -2349,8 +3424,8 @@
     ],
     "country": "GER",
     "fis_code": "2171",
-    "wc_points": 67,
-    "wc_position": 18,
+    "wc_points": 82,
+    "wc_position": 20,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -2520,6 +3595,87 @@
             "diff": -12.2
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 34,
+            "bib": 18,
+            "speed": 87.7,
+            "wind": 0.65,
+            "wind_comp": -7.0,
+            "gate": 12,
+            "gate_comp": 21.7,
+            "distance": 123.0,
+            "total_points": 80.1
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 24,
+            "bib": 18,
+            "speed": 87.0,
+            "wind": 0.76,
+            "wind_comp": -8.2,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 127.0,
+            "total_points": 71.6
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 35,
+            "qualified": true,
+            "bib": 18,
+            "distance": 122.5,
+            "total_points": 119.2,
+            "diff": -24.4
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 35,
+            "bib": 35,
+            "rounds": {
+              "round_1": {
+                "rank": 35,
+                "distance": 126.5,
+                "total_points": 128.0
+              },
+              "round_2": null
+            },
+            "total_points": 128.0,
+            "diff": -171.6
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 14,
+            "qualified": true,
+            "bib": 35,
+            "distance": 132.5,
+            "total_points": 140.9,
+            "diff": -14.2
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 16,
+            "bib": 35,
+            "rounds": {
+              "round_1": {
+                "rank": 19,
+                "distance": 125.0,
+                "total_points": 134.2
+              },
+              "round_2": {
+                "rank": 15,
+                "distance": 128.0,
+                "total_points": 137.7
+              }
+            },
+            "total_points": 271.9,
+            "diff": -37.5
+          }
+        }
       }
     }
   },
@@ -2530,8 +3686,8 @@
     ],
     "country": "AUT",
     "fis_code": "7395",
-    "wc_points": 127,
-    "wc_position": 10,
+    "wc_points": 163,
+    "wc_position": 12,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -2704,6 +3860,91 @@
             "diff": -22.7
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 9,
+            "bib": 10,
+            "speed": 87.9,
+            "wind": 0.53,
+            "wind_comp": -5.7,
+            "gate": 11,
+            "gate_comp": 25.3,
+            "distance": 130.0,
+            "total_points": 97.6
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 8,
+            "bib": 10,
+            "speed": 88.0,
+            "wind": 0.69,
+            "wind_comp": -7.5,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 132.0,
+            "total_points": 81.3
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 3,
+            "qualified": true,
+            "bib": 10,
+            "distance": 133.0,
+            "total_points": 139.3,
+            "diff": -4.3
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 14,
+            "bib": 3,
+            "rounds": {
+              "round_1": {
+                "rank": 17,
+                "distance": 129.0,
+                "total_points": 138.0
+              },
+              "round_2": {
+                "rank": 11,
+                "distance": 130.5,
+                "total_points": 138.6
+              }
+            },
+            "total_points": 276.6,
+            "diff": -23.0
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 13,
+            "qualified": true,
+            "bib": 14,
+            "distance": 127.0,
+            "total_points": 141.1,
+            "diff": -14.0
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 14,
+            "bib": 14,
+            "rounds": {
+              "round_1": {
+                "rank": 12,
+                "distance": 130.5,
+                "total_points": 138.6
+              },
+              "round_2": {
+                "rank": 17,
+                "distance": 129.0,
+                "total_points": 137.3
+              }
+            },
+            "total_points": 275.9,
+            "diff": -33.5
+          }
+        }
       }
     }
   },
@@ -2714,8 +3955,8 @@
     ],
     "country": "AUT",
     "fis_code": "5497",
-    "wc_points": 22,
-    "wc_position": 27,
+    "wc_points": 46,
+    "wc_position": 24,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -2884,6 +4125,91 @@
             "diff": -53.4
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 20,
+            "bib": 27,
+            "speed": 88.8,
+            "wind": 0.71,
+            "wind_comp": -7.7,
+            "gate": 13,
+            "gate_comp": 18.1,
+            "distance": 129.5,
+            "total_points": 87.5
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 28,
+            "bib": 27,
+            "speed": 87.8,
+            "wind": 0.58,
+            "wind_comp": -6.3,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 124.5,
+            "total_points": 69.0
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 18,
+            "qualified": true,
+            "bib": 27,
+            "distance": 128.0,
+            "total_points": 128.5,
+            "diff": -15.1
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 18,
+            "bib": 18,
+            "rounds": {
+              "round_1": {
+                "rank": 20,
+                "distance": 129.0,
+                "total_points": 134.9
+              },
+              "round_2": {
+                "rank": 14,
+                "distance": 129.0,
+                "total_points": 136.9
+              }
+            },
+            "total_points": 271.8,
+            "diff": -27.8
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 23,
+            "qualified": true,
+            "bib": 18,
+            "distance": 127.0,
+            "total_points": 133.5,
+            "diff": -21.6
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 20,
+            "bib": 18,
+            "rounds": {
+              "round_1": {
+                "rank": 14,
+                "distance": 128.5,
+                "total_points": 137.3
+              },
+              "round_2": {
+                "rank": 25,
+                "distance": 125.0,
+                "total_points": 132.7
+              }
+            },
+            "total_points": 270.0,
+            "diff": -39.4
+          }
+        }
       }
     }
   },
@@ -2895,7 +4221,7 @@
     "country": "KAZ",
     "fis_code": "7888",
     "wc_points": 24,
-    "wc_position": 26,
+    "wc_position": 33,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -3068,6 +4394,85 @@
             "diff": -40.0
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "status": "DNS",
+            "rank": null,
+            "bib": 26,
+            "speed": null,
+            "wind": null,
+            "wind_comp": null,
+            "gate": null,
+            "gate_comp": null,
+            "distance": null,
+            "total_points": null
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "status": "DNS",
+            "rank": null,
+            "bib": 26,
+            "speed": null,
+            "wind": null,
+            "wind_comp": null,
+            "gate": null,
+            "gate_comp": null,
+            "distance": null,
+            "total_points": null
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 42,
+            "qualified": true,
+            "bib": 26,
+            "distance": 123.0,
+            "total_points": 114.1,
+            "diff": -29.5
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 32,
+            "bib": 42,
+            "rounds": {
+              "round_1": {
+                "rank": 32,
+                "distance": 126.5,
+                "total_points": 129.2
+              },
+              "round_2": null
+            },
+            "total_points": 129.2,
+            "diff": -170.4
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 27,
+            "qualified": true,
+            "bib": 32,
+            "distance": 126.0,
+            "total_points": 130.8,
+            "diff": -24.3
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 43,
+            "bib": 32,
+            "rounds": {
+              "round_1": {
+                "rank": 43,
+                "distance": 121.0,
+                "total_points": 120.0
+              },
+              "round_2": null
+            },
+            "total_points": 120.0,
+            "diff": -189.4
+          }
+        }
       }
     }
   },
@@ -3078,8 +4483,8 @@
     ],
     "country": "SUI",
     "fis_code": "6999",
-    "wc_points": 144,
-    "wc_position": 8,
+    "wc_points": 186,
+    "wc_position": 11,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -3252,6 +4657,91 @@
             "diff": -25.1
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 12,
+            "bib": 8,
+            "speed": 88.2,
+            "wind": 0.61,
+            "wind_comp": -6.6,
+            "gate": 11,
+            "gate_comp": 25.3,
+            "distance": 128.0,
+            "total_points": 93.1
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 19,
+            "bib": 8,
+            "speed": 88.0,
+            "wind": 0.62,
+            "wind_comp": -6.7,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 127.5,
+            "total_points": 74.0
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 8,
+            "qualified": true,
+            "bib": 8,
+            "distance": 131.5,
+            "total_points": 136.0,
+            "diff": -7.6
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 13,
+            "bib": 8,
+            "rounds": {
+              "round_1": {
+                "rank": 11,
+                "distance": 129.5,
+                "total_points": 142.8
+              },
+              "round_2": {
+                "rank": 16,
+                "distance": 130.0,
+                "total_points": 136.3
+              }
+            },
+            "total_points": 279.1,
+            "diff": -20.5
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 15,
+            "qualified": true,
+            "bib": 13,
+            "distance": 128.0,
+            "total_points": 140.7,
+            "diff": -14.4
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 12,
+            "bib": 13,
+            "rounds": {
+              "round_1": {
+                "rank": 15,
+                "distance": 125.5,
+                "total_points": 137.2
+              },
+              "round_2": {
+                "rank": 11,
+                "distance": 130.5,
+                "total_points": 140.3
+              }
+            },
+            "total_points": 277.5,
+            "diff": -31.9
+          }
+        }
       }
     }
   },
@@ -3262,7 +4752,7 @@
     "country": "EST",
     "fis_code": "8546",
     "wc_points": 6,
-    "wc_position": 38,
+    "wc_position": 41,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -3423,6 +4913,83 @@
             "diff": -175.6
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 46,
+            "bib": 37,
+            "speed": 89.7,
+            "wind": -0.3,
+            "wind_comp": 4.9,
+            "gate": 16,
+            "gate_comp": 7.2,
+            "distance": 119.5,
+            "total_points": 71.2
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 48,
+            "bib": 37,
+            "speed": 88.5,
+            "wind": 0.59,
+            "wind_comp": -6.4,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 119.5,
+            "total_points": 52.7
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 40,
+            "qualified": true,
+            "bib": 37,
+            "distance": 124.5,
+            "total_points": 115.4,
+            "diff": -28.2
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 31,
+            "bib": 40,
+            "rounds": {
+              "round_1": {
+                "rank": 31,
+                "distance": 127.5,
+                "total_points": 129.5
+              },
+              "round_2": null
+            },
+            "total_points": 129.5,
+            "diff": -170.1
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 30,
+            "qualified": true,
+            "bib": 31,
+            "distance": 127.0,
+            "total_points": 130.5,
+            "diff": -24.6
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 44,
+            "bib": 31,
+            "rounds": {
+              "round_1": {
+                "rank": 44,
+                "distance": 120.0,
+                "total_points": 119.6
+              },
+              "round_2": null
+            },
+            "total_points": 119.6,
+            "diff": -189.8
+          }
+        }
       }
     }
   },
@@ -3433,8 +5000,8 @@
     ],
     "country": "USA",
     "fis_code": "220183",
-    "wc_points": 17,
-    "wc_position": 31,
+    "wc_points": 30,
+    "wc_position": 28,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -3599,6 +5166,91 @@
             "diff": -176.4
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 18,
+            "bib": 32,
+            "speed": 89.9,
+            "wind": 0.1,
+            "wind_comp": -1.1,
+            "gate": 16,
+            "gate_comp": 7.2,
+            "distance": 132.0,
+            "total_points": 87.7
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 15,
+            "bib": 32,
+            "speed": 88.8,
+            "wind": 0.83,
+            "wind_comp": -9.0,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 134.0,
+            "total_points": 76.2
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 25,
+            "qualified": true,
+            "bib": 32,
+            "distance": 129.0,
+            "total_points": 124.3,
+            "diff": -19.3
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 27,
+            "bib": 25,
+            "rounds": {
+              "round_1": {
+                "rank": 29,
+                "distance": 127.5,
+                "total_points": 131.6
+              },
+              "round_2": {
+                "rank": 26,
+                "distance": 126.0,
+                "total_points": 125.1
+              }
+            },
+            "total_points": 256.7,
+            "diff": -42.9
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 17,
+            "qualified": true,
+            "bib": 27,
+            "distance": 128.0,
+            "total_points": 136.7,
+            "diff": -18.4
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 22,
+            "bib": 27,
+            "rounds": {
+              "round_1": {
+                "rank": 22,
+                "distance": 127.0,
+                "total_points": 133.1
+              },
+              "round_2": {
+                "rank": 22,
+                "distance": 126.5,
+                "total_points": 133.3
+              }
+            },
+            "total_points": 266.4,
+            "diff": -43.0
+          }
+        }
       }
     }
   },
@@ -3609,8 +5261,8 @@
     ],
     "country": "SLO",
     "fis_code": "7147",
-    "wc_points": 29,
-    "wc_position": 24,
+    "wc_points": 31,
+    "wc_position": 27,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -3783,6 +5435,87 @@
             "diff": -60.4
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 10,
+            "bib": 24,
+            "speed": 88.4,
+            "wind": 0.78,
+            "wind_comp": -8.4,
+            "gate": 13,
+            "gate_comp": 18.1,
+            "distance": 135.0,
+            "total_points": 96.7
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 16,
+            "bib": 24,
+            "speed": 87.6,
+            "wind": 0.51,
+            "wind_comp": -5.5,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 128.0,
+            "total_points": 76.1
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 14,
+            "qualified": true,
+            "bib": 24,
+            "distance": 130.0,
+            "total_points": 132.0,
+            "diff": -11.6
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 29,
+            "bib": 14,
+            "rounds": {
+              "round_1": {
+                "rank": 28,
+                "distance": 127.0,
+                "total_points": 132.5
+              },
+              "round_2": {
+                "rank": 29,
+                "distance": 123.0,
+                "total_points": 119.3
+              }
+            },
+            "total_points": 251.8,
+            "diff": -47.8
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 10,
+            "qualified": true,
+            "bib": 29,
+            "distance": 130.0,
+            "total_points": 142.7,
+            "diff": -12.4
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 40,
+            "bib": 29,
+            "rounds": {
+              "round_1": {
+                "rank": 40,
+                "distance": 122.0,
+                "total_points": 123.6
+              },
+              "round_2": null
+            },
+            "total_points": 123.6,
+            "diff": -185.8
+          }
+        }
       }
     }
   },
@@ -3793,8 +5526,8 @@
     ],
     "country": "AUT",
     "fis_code": "7763",
-    "wc_points": 141,
-    "wc_position": 9,
+    "wc_points": 257,
+    "wc_position": 3,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -3967,6 +5700,91 @@
             "diff": -12.5
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 16,
+            "bib": 9,
+            "speed": 88.0,
+            "wind": 0.64,
+            "wind_comp": -6.9,
+            "gate": 11,
+            "gate_comp": 25.3,
+            "distance": 126.0,
+            "total_points": 89.2
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 14,
+            "bib": 9,
+            "speed": 87.8,
+            "wind": 0.66,
+            "wind_comp": -7.1,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 129.0,
+            "total_points": 76.3
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 11,
+            "qualified": true,
+            "bib": 9,
+            "distance": 130.0,
+            "total_points": 134.0,
+            "diff": -9.6
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 2,
+            "bib": 11,
+            "rounds": {
+              "round_1": {
+                "rank": 1,
+                "distance": 135.0,
+                "total_points": 156.0
+              },
+              "round_2": {
+                "rank": 6,
+                "distance": 131.0,
+                "total_points": 141.8
+              }
+            },
+            "total_points": 297.8,
+            "diff": -1.8
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 9,
+            "qualified": true,
+            "bib": 2,
+            "distance": 126.5,
+            "total_points": 142.9,
+            "diff": -12.2
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 7,
+            "bib": 2,
+            "rounds": {
+              "round_1": {
+                "rank": 7,
+                "distance": 127.0,
+                "total_points": 143.2
+              },
+              "round_2": {
+                "rank": 8,
+                "distance": 130.0,
+                "total_points": 142.4
+              }
+            },
+            "total_points": 285.6,
+            "diff": -23.8
+          }
+        }
       }
     }
   },
@@ -3977,8 +5795,8 @@
     ],
     "country": "FRA",
     "fis_code": "7856",
-    "wc_points": 47,
-    "wc_position": 19,
+    "wc_points": 48,
+    "wc_position": 23,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -4147,17 +5965,99 @@
             "diff": -26.4
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 32,
+            "bib": 19,
+            "speed": 87.6,
+            "wind": 0.71,
+            "wind_comp": -7.7,
+            "gate": 12,
+            "gate_comp": 21.7,
+            "distance": 123.5,
+            "total_points": 80.3
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 37,
+            "bib": 19,
+            "speed": 87.4,
+            "wind": 0.82,
+            "wind_comp": -8.9,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 121.0,
+            "total_points": 60.1
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 37,
+            "qualified": true,
+            "bib": 19,
+            "distance": 122.0,
+            "total_points": 118.8,
+            "diff": -24.8
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 40,
+            "bib": 37,
+            "rounds": {
+              "round_1": {
+                "rank": 40,
+                "distance": 124.0,
+                "total_points": 124.0
+              },
+              "round_2": null
+            },
+            "total_points": 124.0,
+            "diff": -175.6
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 42,
+            "qualified": true,
+            "bib": 40,
+            "distance": 124.5,
+            "total_points": 125.8,
+            "diff": -29.3
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 30,
+            "bib": 40,
+            "rounds": {
+              "round_1": {
+                "rank": 29,
+                "distance": 125.0,
+                "total_points": 130.0
+              },
+              "round_2": {
+                "rank": 29,
+                "distance": 124.0,
+                "total_points": 129.0
+              }
+            },
+            "total_points": 259.0,
+            "diff": -50.4
+          }
+        }
       }
     }
   },
   "Henry Loher": {
     "aliases": [
-      "LOHER Henry"
+      "LOHER Henry",
+      "Loher H."
     ],
     "country": "USA",
     "fis_code": "220341",
-    "wc_points": 31,
-    "wc_position": 23,
+    "wc_points": 34,
+    "wc_position": 25,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -4321,6 +6221,87 @@
             },
             "total_points": 244.7,
             "diff": -24.7
+          }
+        }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 23,
+            "bib": 23,
+            "speed": 88.9,
+            "wind": 0.42,
+            "wind_comp": -4.5,
+            "gate": 14,
+            "gate_comp": 14.5,
+            "distance": 128.0,
+            "total_points": 84.4
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 6,
+            "bib": 23,
+            "speed": 87.7,
+            "wind": 0.58,
+            "wind_comp": -6.3,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 131.5,
+            "total_points": 81.6
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 33,
+            "qualified": true,
+            "bib": 23,
+            "distance": 125.0,
+            "total_points": 121.1,
+            "diff": -22.5
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 28,
+            "bib": 33,
+            "rounds": {
+              "round_1": {
+                "rank": 27,
+                "distance": 131.5,
+                "total_points": 132.7
+              },
+              "round_2": {
+                "rank": 28,
+                "distance": 125.0,
+                "total_points": 121.8
+              }
+            },
+            "total_points": 254.5,
+            "diff": -45.1
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 38,
+            "qualified": true,
+            "bib": 28,
+            "distance": 123.0,
+            "total_points": 128.1,
+            "diff": -27.0
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 34,
+            "bib": 28,
+            "rounds": {
+              "round_1": {
+                "rank": 34,
+                "distance": 123.5,
+                "total_points": 126.1
+              },
+              "round_2": null
+            },
+            "total_points": 126.1,
+            "diff": -183.3
           }
         }
       }
@@ -4491,6 +6472,83 @@
             "diff": -212.3
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 35,
+            "bib": 60,
+            "speed": 89.7,
+            "wind": 0.68,
+            "wind_comp": -7.3,
+            "gate": 16,
+            "gate_comp": 7.2,
+            "distance": 131.0,
+            "total_points": 79.7
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 29,
+            "bib": 60,
+            "speed": 88.5,
+            "wind": 0.66,
+            "wind_comp": -7.1,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 128.0,
+            "total_points": 67.3
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 36,
+            "qualified": true,
+            "bib": 60,
+            "distance": 125.0,
+            "total_points": 119.1,
+            "diff": -24.5
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 41,
+            "bib": 36,
+            "rounds": {
+              "round_1": {
+                "rank": 41,
+                "distance": 125.5,
+                "total_points": 123.7
+              },
+              "round_2": null
+            },
+            "total_points": 123.7,
+            "diff": -175.9
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 36,
+            "qualified": true,
+            "bib": 41,
+            "distance": 125.5,
+            "total_points": 128.6,
+            "diff": -26.5
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 32,
+            "bib": 41,
+            "rounds": {
+              "round_1": {
+                "rank": 32,
+                "distance": 125.0,
+                "total_points": 127.2
+              },
+              "round_2": null
+            },
+            "total_points": 127.2,
+            "diff": -182.2
+          }
+        }
       }
     }
   },
@@ -4501,8 +6559,8 @@
     ],
     "country": "SUI",
     "fis_code": "7657",
-    "wc_points": 46,
-    "wc_position": 20,
+    "wc_points": 78,
+    "wc_position": 21,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -4671,6 +6729,91 @@
             "diff": -38.3
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 49,
+            "bib": 20,
+            "speed": 88.2,
+            "wind": 0.59,
+            "wind_comp": -6.4,
+            "gate": 13,
+            "gate_comp": 18.1,
+            "distance": 117.0,
+            "total_points": 66.3
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 18,
+            "bib": 20,
+            "speed": 87.6,
+            "wind": 0.75,
+            "wind_comp": -8.1,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 129.0,
+            "total_points": 75.3
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 16,
+            "qualified": true,
+            "bib": 20,
+            "distance": 127.5,
+            "total_points": 129.8,
+            "diff": -13.8
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 15,
+            "bib": 16,
+            "rounds": {
+              "round_1": {
+                "rank": 9,
+                "distance": 133.0,
+                "total_points": 144.0
+              },
+              "round_2": {
+                "rank": 21,
+                "distance": 128.0,
+                "total_points": 132.4
+              }
+            },
+            "total_points": 276.4,
+            "diff": -23.2
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 19,
+            "qualified": true,
+            "bib": 15,
+            "distance": 125.0,
+            "total_points": 135.5,
+            "diff": -19.6
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 15,
+            "bib": 15,
+            "rounds": {
+              "round_1": {
+                "rank": 17,
+                "distance": 130.0,
+                "total_points": 136.9
+              },
+              "round_2": {
+                "rank": 16,
+                "distance": 128.0,
+                "total_points": 137.4
+              }
+            },
+            "total_points": 274.3,
+            "diff": -35.1
+          }
+        }
       }
     }
   },
@@ -4681,7 +6824,7 @@
     ],
     "country": "FIN",
     "fis_code": "6996",
-    "wc_points": 34,
+    "wc_points": 52,
     "wc_position": 22,
     "events": {
       "lillehammer": {
@@ -4851,6 +6994,91 @@
             "diff": -36.1
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 29,
+            "bib": 22,
+            "speed": 88.6,
+            "wind": 0.81,
+            "wind_comp": -8.7,
+            "gate": 12,
+            "gate_comp": 21.7,
+            "distance": 125.5,
+            "total_points": 82.9
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 31,
+            "bib": 22,
+            "speed": 88.1,
+            "wind": 0.77,
+            "wind_comp": -8.3,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 124.5,
+            "total_points": 67.0
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 20,
+            "qualified": true,
+            "bib": 22,
+            "distance": 127.0,
+            "total_points": 126.0,
+            "diff": -17.6
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 23,
+            "bib": 20,
+            "rounds": {
+              "round_1": {
+                "rank": 22,
+                "distance": 129.5,
+                "total_points": 134.5
+              },
+              "round_2": {
+                "rank": 22,
+                "distance": 129.5,
+                "total_points": 130.8
+              }
+            },
+            "total_points": 265.3,
+            "diff": -34.3
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 18,
+            "qualified": true,
+            "bib": 23,
+            "distance": 129.0,
+            "total_points": 135.8,
+            "diff": -19.3
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 21,
+            "bib": 23,
+            "rounds": {
+              "round_1": {
+                "rank": 23,
+                "distance": 124.0,
+                "total_points": 132.7
+              },
+              "round_2": {
+                "rank": 19,
+                "distance": 129.0,
+                "total_points": 135.7
+              }
+            },
+            "total_points": 268.4,
+            "diff": -41.0
+          }
+        }
       }
     }
   },
@@ -4862,7 +7090,7 @@
     "country": "SLO",
     "fis_code": "7537",
     "wc_points": 10,
-    "wc_position": 35,
+    "wc_position": 37,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -5012,6 +7240,83 @@
             "diff": -167.0
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 26,
+            "bib": 35,
+            "speed": 89.7,
+            "wind": -0.52,
+            "wind_comp": 8.4,
+            "gate": 16,
+            "gate_comp": 7.2,
+            "distance": 124.5,
+            "total_points": 83.7
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 36,
+            "bib": 35,
+            "speed": 88.4,
+            "wind": 0.68,
+            "wind_comp": -7.3,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 125.5,
+            "total_points": 62.6
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 48,
+            "qualified": true,
+            "bib": 35,
+            "distance": 121.0,
+            "total_points": 110.7,
+            "diff": -32.9
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 36,
+            "bib": 48,
+            "rounds": {
+              "round_1": {
+                "rank": 36,
+                "distance": 124.5,
+                "total_points": 127.2
+              },
+              "round_2": null
+            },
+            "total_points": 127.2,
+            "diff": -172.4
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 39,
+            "qualified": true,
+            "bib": 36,
+            "distance": 126.0,
+            "total_points": 127.6,
+            "diff": -27.5
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 35,
+            "bib": 36,
+            "rounds": {
+              "round_1": {
+                "rank": 35,
+                "distance": 120.0,
+                "total_points": 125.1
+              },
+              "round_2": null
+            },
+            "total_points": 125.1,
+            "diff": -184.3
+          }
+        }
       }
     }
   },
@@ -5022,8 +7327,8 @@
     ],
     "country": "SUI",
     "fis_code": "6235",
-    "wc_points": 4,
-    "wc_position": 39,
+    "wc_points": 8,
+    "wc_position": 38,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -5184,6 +7489,87 @@
             "diff": -167.5
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 32,
+            "bib": 38,
+            "speed": 90.4,
+            "wind": -0.53,
+            "wind_comp": 8.6,
+            "gate": 16,
+            "gate_comp": 7.2,
+            "distance": 122.5,
+            "total_points": 80.3
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 44,
+            "bib": 38,
+            "speed": 88.9,
+            "wind": 0.65,
+            "wind_comp": -7.0,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 122.5,
+            "total_points": 57.5
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 23,
+            "qualified": true,
+            "bib": 38,
+            "distance": 128.0,
+            "total_points": 125.0,
+            "diff": -18.6
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 45,
+            "bib": 23,
+            "rounds": {
+              "round_1": {
+                "rank": 45,
+                "distance": 123.5,
+                "total_points": 121.7
+              },
+              "round_2": null
+            },
+            "total_points": 121.7,
+            "diff": -177.9
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 32,
+            "qualified": true,
+            "bib": 45,
+            "distance": 124.0,
+            "total_points": 130.3,
+            "diff": -24.8
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 27,
+            "bib": 45,
+            "rounds": {
+              "round_1": {
+                "rank": 21,
+                "distance": 125.0,
+                "total_points": 133.4
+              },
+              "round_2": {
+                "rank": 28,
+                "distance": 124.5,
+                "total_points": 129.4
+              }
+            },
+            "total_points": 262.8,
+            "diff": -46.6
+          }
+        }
       }
     }
   },
@@ -5194,7 +7580,7 @@
     "country": "NOR",
     "fis_code": "8233",
     "wc_points": 7,
-    "wc_position": 37,
+    "wc_position": 40,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -5401,6 +7787,83 @@
             "diff": null
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 15,
+            "bib": 51,
+            "speed": 89.9,
+            "wind": 0.79,
+            "wind_comp": -8.5,
+            "gate": 15,
+            "gate_comp": 10.9,
+            "distance": 135.0,
+            "total_points": 89.4
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 25,
+            "bib": 51,
+            "speed": 88.7,
+            "wind": 0.78,
+            "wind_comp": -8.4,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 130.5,
+            "total_points": 70.5
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 24,
+            "qualified": true,
+            "bib": 51,
+            "distance": 129.0,
+            "total_points": 124.9,
+            "diff": -18.7
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 44,
+            "bib": 24,
+            "rounds": {
+              "round_1": {
+                "rank": 44,
+                "distance": 124.0,
+                "total_points": 122.0
+              },
+              "round_2": null
+            },
+            "total_points": 122.0,
+            "diff": -177.6
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 35,
+            "qualified": true,
+            "bib": 44,
+            "distance": 123.0,
+            "total_points": 129.7,
+            "diff": -25.4
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 37,
+            "bib": 44,
+            "rounds": {
+              "round_1": {
+                "rank": 37,
+                "distance": 122.5,
+                "total_points": 124.3
+              },
+              "round_2": null
+            },
+            "total_points": 124.3,
+            "diff": -185.1
+          }
+        }
       }
     }
   },
@@ -5568,6 +8031,68 @@
             "diff": -170.7
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 59,
+            "bib": 58,
+            "speed": 89.2,
+            "wind": 0.63,
+            "wind_comp": -6.8,
+            "gate": 15,
+            "gate_comp": 10.9,
+            "distance": 112.0,
+            "total_points": 49.7
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 60,
+            "bib": 58,
+            "speed": 88.3,
+            "wind": 0.73,
+            "wind_comp": -7.9,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 109.5,
+            "total_points": 33.2
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 54,
+            "qualified": false,
+            "bib": 58,
+            "distance": 116.0,
+            "total_points": 99.8,
+            "diff": -43.8
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 47,
+            "qualified": true,
+            "bib": 53,
+            "distance": 122.0,
+            "total_points": 120.9,
+            "diff": -34.2
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 48,
+            "bib": 53,
+            "rounds": {
+              "round_1": {
+                "rank": 48,
+                "distance": 118.0,
+                "total_points": 114.7
+              },
+              "round_2": null
+            },
+            "total_points": 114.7,
+            "diff": -194.7
+          }
+        }
       }
     }
   },
@@ -5578,8 +8103,8 @@
     ],
     "country": "GER",
     "fis_code": "7349",
-    "wc_points": 27,
-    "wc_position": 25,
+    "wc_points": 30,
+    "wc_position": 28,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -5744,6 +8269,87 @@
             "diff": -168.4
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 36,
+            "bib": 25,
+            "speed": 89.2,
+            "wind": 0.21,
+            "wind_comp": -2.3,
+            "gate": 14,
+            "gate_comp": 14.5,
+            "distance": 124.0,
+            "total_points": 79.4
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 17,
+            "bib": 25,
+            "speed": 88.1,
+            "wind": 0.49,
+            "wind_comp": -5.3,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 127.5,
+            "total_points": 75.4
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 32,
+            "qualified": true,
+            "bib": 25,
+            "distance": 125.5,
+            "total_points": 121.5,
+            "diff": -22.1
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 49,
+            "bib": 32,
+            "rounds": {
+              "round_1": {
+                "rank": 49,
+                "distance": 124.5,
+                "total_points": 118.9
+              },
+              "round_2": null
+            },
+            "total_points": 118.9,
+            "diff": -180.7
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 32,
+            "qualified": true,
+            "bib": 48,
+            "distance": 123.5,
+            "total_points": 130.3,
+            "diff": -24.8
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 28,
+            "bib": 48,
+            "rounds": {
+              "round_1": {
+                "rank": 30,
+                "distance": 124.5,
+                "total_points": 128.5
+              },
+              "round_2": {
+                "rank": 20,
+                "distance": 127.0,
+                "total_points": 134.1
+              }
+            },
+            "total_points": 262.6,
+            "diff": -46.8
+          }
+        }
       }
     }
   },
@@ -5754,8 +8360,8 @@
     ],
     "country": "JPN",
     "fis_code": "6392",
-    "wc_points": 77,
-    "wc_position": 15,
+    "wc_points": 85,
+    "wc_position": 18,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -5930,6 +8536,91 @@
             "diff": -33.3
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 27,
+            "bib": 15,
+            "speed": 87.6,
+            "wind": 0.6,
+            "wind_comp": -6.5,
+            "gate": 11,
+            "gate_comp": 25.3,
+            "distance": 122.5,
+            "total_points": 83.3
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 23,
+            "bib": 15,
+            "speed": 87.4,
+            "wind": 0.89,
+            "wind_comp": -9.6,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 128.0,
+            "total_points": 72.0
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 27,
+            "qualified": true,
+            "bib": 15,
+            "distance": 121.5,
+            "total_points": 123.7,
+            "diff": -19.9
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 25,
+            "bib": 27,
+            "rounds": {
+              "round_1": {
+                "rank": 18,
+                "distance": 130.0,
+                "total_points": 137.1
+              },
+              "round_2": {
+                "rank": 25,
+                "distance": 128.0,
+                "total_points": 126.1
+              }
+            },
+            "total_points": 263.2,
+            "diff": -36.4
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 21,
+            "qualified": true,
+            "bib": 25,
+            "distance": 126.5,
+            "total_points": 134.5,
+            "diff": -20.6
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 29,
+            "bib": 25,
+            "rounds": {
+              "round_1": {
+                "rank": 18,
+                "distance": 127.0,
+                "total_points": 136.5
+              },
+              "round_2": {
+                "rank": 30,
+                "distance": 124.5,
+                "total_points": 125.4
+              }
+            },
+            "total_points": 261.9,
+            "diff": -47.5
+          }
+        }
       }
     }
   },
@@ -5940,8 +8631,8 @@
     ],
     "country": "BUL",
     "fis_code": "5168",
-    "wc_points": 18,
-    "wc_position": 29,
+    "wc_points": 25,
+    "wc_position": 32,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -6112,6 +8803,87 @@
             },
             "total_points": 191.3,
             "diff": -78.1
+          }
+        }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 17,
+            "bib": 30,
+            "speed": 89.5,
+            "wind": 0.17,
+            "wind_comp": -1.8,
+            "gate": 16,
+            "gate_comp": 7.2,
+            "distance": 132.5,
+            "total_points": 87.9
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 42,
+            "bib": 30,
+            "speed": 87.7,
+            "wind": 1.02,
+            "wind_comp": -11.0,
+            "gate": 11,
+            "gate_comp": 3.6,
+            "distance": 123.5,
+            "total_points": 58.9
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 22,
+            "qualified": true,
+            "bib": 30,
+            "distance": 127.0,
+            "total_points": 125.2,
+            "diff": -18.4
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 34,
+            "bib": 22,
+            "rounds": {
+              "round_1": {
+                "rank": 34,
+                "distance": 127.0,
+                "total_points": 128.1
+              },
+              "round_2": null
+            },
+            "total_points": 128.1,
+            "diff": -171.5
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 43,
+            "qualified": true,
+            "bib": 34,
+            "distance": 123.0,
+            "total_points": 125.7,
+            "diff": -29.4
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 24,
+            "bib": 34,
+            "rounds": {
+              "round_1": {
+                "rank": 28,
+                "distance": 125.0,
+                "total_points": 130.8
+              },
+              "round_2": {
+                "rank": 24,
+                "distance": 129.5,
+                "total_points": 132.9
+              }
+            },
+            "total_points": 263.7,
+            "diff": -45.7
           }
         }
       }
@@ -6364,6 +9136,53 @@
             "diff": -138.1
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 55,
+            "bib": 57,
+            "speed": 88.8,
+            "wind": 0.03,
+            "wind_comp": -0.3,
+            "gate": 15,
+            "gate_comp": 10.9,
+            "distance": 114.0,
+            "total_points": 59.8
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 55,
+            "bib": 57,
+            "speed": 88.0,
+            "wind": 0.59,
+            "wind_comp": -6.4,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 114.5,
+            "total_points": 43.7
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 52,
+            "qualified": false,
+            "bib": 57,
+            "distance": 117.5,
+            "total_points": 104.4,
+            "diff": -39.2
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 59,
+            "qualified": false,
+            "bib": 51,
+            "distance": 107.5,
+            "total_points": 101.7,
+            "diff": -53.4
+          }
+        }
       }
     }
   },
@@ -6502,6 +9321,68 @@
             "diff": -214.2
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 50,
+            "bib": 45,
+            "speed": 89.5,
+            "wind": -0.44,
+            "wind_comp": 7.1,
+            "gate": 16,
+            "gate_comp": 7.2,
+            "distance": 115.5,
+            "total_points": 66.2
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 40,
+            "bib": 45,
+            "speed": 88.2,
+            "wind": 0.67,
+            "wind_comp": -7.2,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 123.5,
+            "total_points": 59.1
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 44,
+            "qualified": true,
+            "bib": 45,
+            "distance": 124.0,
+            "total_points": 113.4,
+            "diff": -30.2
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 48,
+            "bib": 44,
+            "rounds": {
+              "round_1": {
+                "rank": 48,
+                "distance": 120.0,
+                "total_points": 119.8
+              },
+              "round_2": null
+            },
+            "total_points": 119.8,
+            "diff": -179.8
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 54,
+            "qualified": false,
+            "bib": 47,
+            "distance": 118.0,
+            "total_points": 112.6,
+            "diff": -42.5
+          }
+        }
       }
     }
   },
@@ -6513,7 +9394,7 @@
     "country": "POL",
     "fis_code": "5298",
     "wc_points": 2,
-    "wc_position": 42,
+    "wc_position": 43,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -6674,6 +9555,83 @@
             "diff": -82.4
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 45,
+            "bib": 41,
+            "speed": 90.0,
+            "wind": -0.43,
+            "wind_comp": 7.0,
+            "gate": 16,
+            "gate_comp": 7.2,
+            "distance": 119.0,
+            "total_points": 72.4
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 46,
+            "bib": 41,
+            "speed": 88.4,
+            "wind": 0.6,
+            "wind_comp": -6.5,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 121.0,
+            "total_points": 55.3
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 45,
+            "qualified": true,
+            "bib": 41,
+            "distance": 123.5,
+            "total_points": 113.0,
+            "diff": -30.6
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 38,
+            "bib": 45,
+            "rounds": {
+              "round_1": {
+                "rank": 38,
+                "distance": 123.5,
+                "total_points": 125.4
+              },
+              "round_2": null
+            },
+            "total_points": 125.4,
+            "diff": -174.2
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 50,
+            "qualified": true,
+            "bib": 38,
+            "distance": 121.5,
+            "total_points": 119.6,
+            "diff": -35.5
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 38,
+            "bib": 38,
+            "rounds": {
+              "round_1": {
+                "rank": 38,
+                "distance": 119.5,
+                "total_points": 124.2
+              },
+              "round_2": null
+            },
+            "total_points": 124.2,
+            "diff": -185.2
+          }
+        }
       }
     }
   },
@@ -6826,6 +9784,83 @@
             "diff": -177.4
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 37,
+            "bib": 43,
+            "speed": 89.5,
+            "wind": -0.86,
+            "wind_comp": 13.9,
+            "gate": 16,
+            "gate_comp": 7.2,
+            "distance": 119.0,
+            "total_points": 79.3
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 39,
+            "bib": 43,
+            "speed": 88.2,
+            "wind": 0.66,
+            "wind_comp": -7.1,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 123.5,
+            "total_points": 59.2
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 47,
+            "qualified": true,
+            "bib": 43,
+            "distance": 122.5,
+            "total_points": 111.0,
+            "diff": -32.6
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 39,
+            "bib": 47,
+            "rounds": {
+              "round_1": {
+                "rank": 39,
+                "distance": 122.5,
+                "total_points": 124.5
+              },
+              "round_2": null
+            },
+            "total_points": 124.5,
+            "diff": -175.1
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 37,
+            "qualified": true,
+            "bib": 39,
+            "distance": 126.0,
+            "total_points": 128.3,
+            "diff": -26.8
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 42,
+            "bib": 39,
+            "rounds": {
+              "round_1": {
+                "rank": 42,
+                "distance": 119.0,
+                "total_points": 120.6
+              },
+              "round_2": null
+            },
+            "total_points": 120.6,
+            "diff": -188.8
+          }
+        }
       }
     }
   },
@@ -6837,7 +9872,7 @@
     "country": "FIN",
     "fis_code": "6912",
     "wc_points": 3,
-    "wc_position": 40,
+    "wc_position": 42,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -6983,17 +10018,95 @@
             "diff": -94.2
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 38,
+            "bib": 39,
+            "speed": 89.7,
+            "wind": -0.57,
+            "wind_comp": 9.2,
+            "gate": 16,
+            "gate_comp": 7.2,
+            "distance": 121.5,
+            "total_points": 79.1
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 43,
+            "bib": 39,
+            "speed": 88.1,
+            "wind": 0.63,
+            "wind_comp": -6.8,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 123.0,
+            "total_points": 58.6
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 46,
+            "qualified": true,
+            "bib": 39,
+            "distance": 121.0,
+            "total_points": 112.6,
+            "diff": -31.0
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 37,
+            "bib": 46,
+            "rounds": {
+              "round_1": {
+                "rank": 37,
+                "distance": 123.0,
+                "total_points": 126.5
+              },
+              "round_2": null
+            },
+            "total_points": 126.5,
+            "diff": -173.1
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 22,
+            "qualified": true,
+            "bib": 37,
+            "distance": 129.0,
+            "total_points": 133.9,
+            "diff": -21.2
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 31,
+            "bib": 37,
+            "rounds": {
+              "round_1": {
+                "rank": 31,
+                "distance": 122.0,
+                "total_points": 127.5
+              },
+              "round_2": null
+            },
+            "total_points": 127.5,
+            "diff": -181.9
+          }
+        }
       }
     }
   },
   "Artti Aigro": {
     "aliases": [
-      "AIGRO Artti"
+      "AIGRO Artti",
+      "Aigro A."
     ],
     "country": "EST",
     "fis_code": "6918",
-    "wc_points": 41,
-    "wc_position": 21,
+    "wc_points": 84,
+    "wc_position": 19,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -7162,6 +10275,91 @@
             "diff": -176.1
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 18,
+            "bib": 21,
+            "speed": 87.9,
+            "wind": 0.94,
+            "wind_comp": -10.2,
+            "gate": 13,
+            "gate_comp": 18.1,
+            "distance": 131.0,
+            "total_points": 87.7
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 10,
+            "bib": 21,
+            "speed": 87.2,
+            "wind": 0.73,
+            "wind_comp": -7.9,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 132.0,
+            "total_points": 80.9
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 17,
+            "qualified": true,
+            "bib": 21,
+            "distance": 128.0,
+            "total_points": 129.3,
+            "diff": -14.3
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 17,
+            "bib": 17,
+            "rounds": {
+              "round_1": {
+                "rank": 23,
+                "distance": 130.5,
+                "total_points": 134.3
+              },
+              "round_2": {
+                "rank": 13,
+                "distance": 132.5,
+                "total_points": 137.8
+              }
+            },
+            "total_points": 272.1,
+            "diff": -27.5
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 6,
+            "qualified": true,
+            "bib": 17,
+            "distance": 133.5,
+            "total_points": 145.9,
+            "diff": -9.2
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 9,
+            "bib": 17,
+            "rounds": {
+              "round_1": {
+                "rank": 11,
+                "distance": 131.5,
+                "total_points": 140.9
+              },
+              "round_2": {
+                "rank": 7,
+                "distance": 131.5,
+                "total_points": 143.0
+              }
+            },
+            "total_points": 283.9,
+            "diff": -25.5
+          }
+        }
       }
     }
   },
@@ -7283,6 +10481,53 @@
             "distance": 105.0,
             "total_points": 60.8,
             "diff": -96.9
+          }
+        }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 40,
+            "bib": 48,
+            "speed": 89.1,
+            "wind": 0.23,
+            "wind_comp": -2.5,
+            "gate": 14,
+            "gate_comp": 14.5,
+            "distance": 123.0,
+            "total_points": 77.4
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 52,
+            "bib": 48,
+            "speed": 88.5,
+            "wind": 0.82,
+            "wind_comp": -8.9,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 117.5,
+            "total_points": 46.6
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 58,
+            "qualified": false,
+            "bib": 48,
+            "distance": 113.5,
+            "total_points": 97.0,
+            "diff": -46.6
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 60,
+            "qualified": false,
+            "bib": 56,
+            "distance": 107.5,
+            "total_points": 98.9,
+            "diff": -56.2
           }
         }
       }
@@ -7438,6 +10683,53 @@
             "diff": -203.1
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 56,
+            "bib": 59,
+            "speed": 89.0,
+            "wind": 0.81,
+            "wind_comp": -8.7,
+            "gate": 15,
+            "gate_comp": 10.9,
+            "distance": 118.0,
+            "total_points": 58.6
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 56,
+            "bib": 59,
+            "speed": 88.0,
+            "wind": 0.7,
+            "wind_comp": -7.6,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 115.0,
+            "total_points": 43.4
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 57,
+            "qualified": false,
+            "bib": 59,
+            "distance": 114.0,
+            "total_points": 97.4,
+            "diff": -46.2
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 58,
+            "qualified": false,
+            "bib": 55,
+            "distance": 114.5,
+            "total_points": 104.5,
+            "diff": -50.6
+          }
+        }
       }
     }
   },
@@ -7448,8 +10740,8 @@
     ],
     "country": "SLO",
     "fis_code": "6437",
-    "wc_points": 76,
-    "wc_position": 16,
+    "wc_points": 236,
+    "wc_position": 6,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -7620,6 +10912,91 @@
             },
             "total_points": 236.5,
             "diff": -32.9
+          }
+        }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 14,
+            "bib": 16,
+            "speed": 87.9,
+            "wind": 0.43,
+            "wind_comp": -4.6,
+            "gate": 11,
+            "gate_comp": 25.3,
+            "distance": 125.0,
+            "total_points": 89.7
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 3,
+            "bib": 16,
+            "speed": 87.8,
+            "wind": 0.64,
+            "wind_comp": -6.9,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 133.0,
+            "total_points": 83.7
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 7,
+            "qualified": true,
+            "bib": 16,
+            "distance": 129.0,
+            "total_points": 136.7,
+            "diff": -6.9
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 1,
+            "bib": 7,
+            "rounds": {
+              "round_1": {
+                "rank": 4,
+                "distance": 138.0,
+                "total_points": 150.1
+              },
+              "round_2": {
+                "rank": 1,
+                "distance": 132.5,
+                "total_points": 149.5
+              }
+            },
+            "total_points": 299.6,
+            "diff": null
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 1,
+            "qualified": true,
+            "bib": 1,
+            "distance": 132.0,
+            "total_points": 155.1,
+            "diff": null
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 3,
+            "bib": 1,
+            "rounds": {
+              "round_1": {
+                "rank": 3,
+                "distance": 131.0,
+                "total_points": 149.8
+              },
+              "round_2": {
+                "rank": 3,
+                "distance": 132.0,
+                "total_points": 147.6
+              }
+            },
+            "total_points": 297.4,
+            "diff": -12.0
           }
         }
       }
@@ -7908,8 +11285,8 @@
     ],
     "country": "USA",
     "fis_code": "219795",
-    "wc_points": 15,
-    "wc_position": 33,
+    "wc_points": 20,
+    "wc_position": 34,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -8074,6 +11451,87 @@
             "diff": -38.6
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 40,
+            "bib": 33,
+            "speed": 89.4,
+            "wind": -0.02,
+            "wind_comp": 0.3,
+            "gate": 16,
+            "gate_comp": 7.2,
+            "distance": 125.5,
+            "total_points": 77.4
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 33,
+            "bib": 33,
+            "speed": 88.1,
+            "wind": 0.86,
+            "wind_comp": -9.3,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 128.5,
+            "total_points": 66.0
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 34,
+            "qualified": true,
+            "bib": 33,
+            "distance": 125.5,
+            "total_points": 120.1,
+            "diff": -23.5
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 26,
+            "bib": 34,
+            "rounds": {
+              "round_1": {
+                "rank": 14,
+                "distance": 134.5,
+                "total_points": 138.5
+              },
+              "round_2": {
+                "rank": 27,
+                "distance": 124.0,
+                "total_points": 124.6
+              }
+            },
+            "total_points": 263.1,
+            "diff": -36.5
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 41,
+            "qualified": true,
+            "bib": 26,
+            "distance": 123.5,
+            "total_points": 126.8,
+            "diff": -28.3
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 33,
+            "bib": 26,
+            "rounds": {
+              "round_1": {
+                "rank": 33,
+                "distance": 124.5,
+                "total_points": 126.8
+              },
+              "round_2": null
+            },
+            "total_points": 126.8,
+            "diff": -182.6
+          }
+        }
       }
     }
   },
@@ -8085,7 +11543,7 @@
     "country": "NOR",
     "fis_code": "6100",
     "wc_points": 12,
-    "wc_position": 34,
+    "wc_position": 36,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -8236,17 +11694,95 @@
             "diff": -55.4
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 24,
+            "bib": 34,
+            "speed": 89.4,
+            "wind": -0.25,
+            "wind_comp": 4.0,
+            "gate": 16,
+            "gate_comp": 7.2,
+            "distance": 127.0,
+            "total_points": 83.8
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 27,
+            "bib": 34,
+            "speed": 88.3,
+            "wind": 0.75,
+            "wind_comp": -8.1,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 130.0,
+            "total_points": 69.9
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 39,
+            "qualified": true,
+            "bib": 34,
+            "distance": 122.5,
+            "total_points": 115.6,
+            "diff": -28.0
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 50,
+            "bib": 39,
+            "rounds": {
+              "round_1": {
+                "rank": 50,
+                "distance": 120.0,
+                "total_points": 117.4
+              },
+              "round_2": null
+            },
+            "total_points": 117.4,
+            "diff": -182.2
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 34,
+            "qualified": true,
+            "bib": 49,
+            "distance": 125.0,
+            "total_points": 130.2,
+            "diff": -24.9
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 41,
+            "bib": 49,
+            "rounds": {
+              "round_1": {
+                "rank": 41,
+                "distance": 124.0,
+                "total_points": 123.0
+              },
+              "round_2": null
+            },
+            "total_points": 123.0,
+            "diff": -186.4
+          }
+        }
       }
     }
   },
   "Clemens Aigner": {
     "aliases": [
-      "AIGNER Clemens"
+      "AIGNER Clemens",
+      "Aigner C."
     ],
     "country": "AUT",
     "fis_code": "5518",
-    "wc_points": 104,
-    "wc_position": 11,
+    "wc_points": 154,
+    "wc_position": 13,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -8417,6 +11953,91 @@
             },
             "total_points": 254.3,
             "diff": -15.1
+          }
+        }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 8,
+            "bib": 11,
+            "speed": 88.2,
+            "wind": 0.47,
+            "wind_comp": -5.1,
+            "gate": 11,
+            "gate_comp": 25.3,
+            "distance": 130.0,
+            "total_points": 98.2
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 19,
+            "bib": 11,
+            "speed": 87.6,
+            "wind": 0.79,
+            "wind_comp": -8.5,
+            "gate": 10,
+            "gate_comp": 7.2,
+            "distance": 128.5,
+            "total_points": 74.0
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 31,
+            "qualified": true,
+            "bib": 11,
+            "distance": 123.5,
+            "total_points": 121.7,
+            "diff": -21.9
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 11,
+            "bib": 31,
+            "rounds": {
+              "round_1": {
+                "rank": 20,
+                "distance": 131.5,
+                "total_points": 134.9
+              },
+              "round_2": {
+                "rank": 4,
+                "distance": 136.0,
+                "total_points": 144.9
+              }
+            },
+            "total_points": 279.8,
+            "diff": -19.8
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 25,
+            "qualified": true,
+            "bib": 11,
+            "distance": 125.5,
+            "total_points": 132.2,
+            "diff": -22.9
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 10,
+            "bib": 11,
+            "rounds": {
+              "round_1": {
+                "rank": 9,
+                "distance": 132.0,
+                "total_points": 142.0
+              },
+              "round_2": {
+                "rank": 10,
+                "distance": 130.0,
+                "total_points": 141.0
+              }
+            },
+            "total_points": 283.0,
+            "diff": -26.4
           }
         }
       }
@@ -8800,8 +12421,8 @@
     ],
     "country": "GER",
     "fis_code": "6696",
-    "wc_points": 17,
-    "wc_position": 31,
+    "wc_points": 33,
+    "wc_position": 26,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -8951,6 +12572,91 @@
             "diff": -53.2
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 30,
+            "bib": 31,
+            "speed": 90.5,
+            "wind": 0.26,
+            "wind_comp": -2.8,
+            "gate": 16,
+            "gate_comp": 7.2,
+            "distance": 129.5,
+            "total_points": 81.5
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 34,
+            "bib": 31,
+            "speed": 88.7,
+            "wind": 1.04,
+            "wind_comp": -11.2,
+            "gate": 11,
+            "gate_comp": 3.6,
+            "distance": 127.5,
+            "total_points": 65.9
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 19,
+            "qualified": true,
+            "bib": 31,
+            "distance": 130.0,
+            "total_points": 127.3,
+            "diff": -16.3
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 21,
+            "bib": 19,
+            "rounds": {
+              "round_1": {
+                "rank": 25,
+                "distance": 127.5,
+                "total_points": 132.9
+              },
+              "round_2": {
+                "rank": 18,
+                "distance": 129.5,
+                "total_points": 134.2
+              }
+            },
+            "total_points": 267.1,
+            "diff": -32.5
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 30,
+            "qualified": true,
+            "bib": 21,
+            "distance": 126.0,
+            "total_points": 130.5,
+            "diff": -24.6
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 25,
+            "bib": 21,
+            "rounds": {
+              "round_1": {
+                "rank": 24,
+                "distance": 126.5,
+                "total_points": 132.5
+              },
+              "round_2": {
+                "rank": 27,
+                "distance": 126.5,
+                "total_points": 131.1
+              }
+            },
+            "total_points": 263.6,
+            "diff": -45.8
+          }
+        }
       }
     }
   },
@@ -8961,8 +12667,8 @@
     ],
     "country": "POL",
     "fis_code": "6987",
-    "wc_points": 18,
-    "wc_position": 29,
+    "wc_points": 26,
+    "wc_position": 31,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -9095,6 +12801,87 @@
             },
             "total_points": 233.4,
             "diff": -36.0
+          }
+        }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 24,
+            "bib": 29,
+            "speed": 89.3,
+            "wind": 0.14,
+            "wind_comp": -1.5,
+            "gate": 14,
+            "gate_comp": 14.5,
+            "distance": 126.0,
+            "total_points": 83.8
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 22,
+            "bib": 29,
+            "speed": 88.3,
+            "wind": 0.78,
+            "wind_comp": -8.4,
+            "gate": 11,
+            "gate_comp": 3.6,
+            "distance": 129.5,
+            "total_points": 72.3
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 29,
+            "qualified": true,
+            "bib": 29,
+            "distance": 124.0,
+            "total_points": 123.0,
+            "diff": -20.6
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 46,
+            "bib": 29,
+            "rounds": {
+              "round_1": {
+                "rank": 46,
+                "distance": 124.0,
+                "total_points": 121.5
+              },
+              "round_2": null
+            },
+            "total_points": 121.5,
+            "diff": -178.1
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 29,
+            "qualified": true,
+            "bib": 46,
+            "distance": 127.0,
+            "total_points": 130.6,
+            "diff": -24.5
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 23,
+            "bib": 46,
+            "rounds": {
+              "round_1": {
+                "rank": 26,
+                "distance": 122.5,
+                "total_points": 131.9
+              },
+              "round_2": {
+                "rank": 23,
+                "distance": 127.5,
+                "total_points": 133.2
+              }
+            },
+            "total_points": 265.1,
+            "diff": -44.3
           }
         }
       }
@@ -9235,6 +13022,53 @@
             "diff": -241.0
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 39,
+            "bib": 50,
+            "speed": 89.4,
+            "wind": 0.81,
+            "wind_comp": -8.7,
+            "gate": 14,
+            "gate_comp": 14.5,
+            "distance": 127.0,
+            "total_points": 78.4
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 49,
+            "bib": 50,
+            "speed": 88.6,
+            "wind": 0.83,
+            "wind_comp": -9.0,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 120.5,
+            "total_points": 51.9
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 51,
+            "qualified": false,
+            "bib": 50,
+            "distance": 121.5,
+            "total_points": 106.0,
+            "diff": -37.6
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 53,
+            "qualified": false,
+            "bib": 50,
+            "distance": 120.0,
+            "total_points": 115.4,
+            "diff": -39.7
+          }
+        }
       }
     }
   },
@@ -9286,6 +13120,53 @@
             "distance": 99.0,
             "total_points": 55.5,
             "diff": -81.3
+          }
+        }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 62,
+            "bib": 46,
+            "speed": 89.1,
+            "wind": 0.15,
+            "wind_comp": -1.6,
+            "gate": 14,
+            "gate_comp": 14.5,
+            "distance": 94.0,
+            "total_points": 26.1
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 58,
+            "bib": 46,
+            "speed": 88.3,
+            "wind": 0.64,
+            "wind_comp": -6.9,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 113.0,
+            "total_points": 40.5
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 64,
+            "qualified": false,
+            "bib": 46,
+            "distance": 106.0,
+            "total_points": 77.1,
+            "diff": -66.5
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 52,
+            "qualified": false,
+            "bib": 61,
+            "distance": 120.0,
+            "total_points": 115.5,
+            "diff": -39.6
           }
         }
       }
@@ -9440,7 +13321,7 @@
     "country": "JPN",
     "fis_code": "8533",
     "wc_points": 1,
-    "wc_position": 43,
+    "wc_position": 44,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -9554,6 +13435,68 @@
             },
             "total_points": 159.9,
             "diff": -109.5
+          }
+        }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 54,
+            "bib": 42,
+            "speed": 89.7,
+            "wind": -0.5,
+            "wind_comp": 8.1,
+            "gate": 16,
+            "gate_comp": 7.2,
+            "distance": 112.0,
+            "total_points": 60.9
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 53,
+            "bib": 42,
+            "speed": 88.3,
+            "wind": 0.56,
+            "wind_comp": -6.0,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 115.5,
+            "total_points": 45.9
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 55,
+            "qualified": false,
+            "bib": 42,
+            "distance": 116.5,
+            "total_points": 99.2,
+            "diff": -44.4
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 48,
+            "qualified": true,
+            "bib": 54,
+            "distance": 121.0,
+            "total_points": 120.7,
+            "diff": -34.4
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 49,
+            "bib": 54,
+            "rounds": {
+              "round_1": {
+                "rank": 49,
+                "distance": 116.0,
+                "total_points": 108.8
+              },
+              "round_2": null
+            },
+            "total_points": 108.8,
+            "diff": -200.6
           }
         }
       }
@@ -9708,6 +13651,45 @@
             "diff": -197.6
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 53,
+            "bib": 53,
+            "speed": 88.8,
+            "wind": 0.26,
+            "wind_comp": -2.8,
+            "gate": 15,
+            "gate_comp": 10.9,
+            "distance": 117.0,
+            "total_points": 62.7
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 51,
+            "bib": 53,
+            "speed": 87.7,
+            "wind": 0.72,
+            "wind_comp": -7.8,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 117.0,
+            "total_points": 46.8
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "status": "DSQ",
+            "rank": null,
+            "qualified": false,
+            "bib": 53,
+            "distance": null,
+            "total_points": null,
+            "diff": null
+          }
+        }
       }
     }
   },
@@ -9718,8 +13700,8 @@
     ],
     "country": "CZE",
     "fis_code": "4801",
-    "wc_points": 0,
-    "wc_position": null,
+    "wc_points": 27,
+    "wc_position": 30,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -9846,6 +13828,91 @@
             "diff": -203.0
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 42,
+            "bib": 49,
+            "speed": 88.6,
+            "wind": 0.74,
+            "wind_comp": -8.0,
+            "gate": 14,
+            "gate_comp": 14.5,
+            "distance": 126.0,
+            "total_points": 77.3
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 30,
+            "bib": 49,
+            "speed": 88.3,
+            "wind": 0.67,
+            "wind_comp": -7.2,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 128.0,
+            "total_points": 67.2
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 26,
+            "qualified": true,
+            "bib": 49,
+            "distance": 128.0,
+            "total_points": 123.8,
+            "diff": -19.8
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 24,
+            "bib": 26,
+            "rounds": {
+              "round_1": {
+                "rank": 24,
+                "distance": 128.5,
+                "total_points": 134.2
+              },
+              "round_2": {
+                "rank": 23,
+                "distance": 129.5,
+                "total_points": 130.7
+              }
+            },
+            "total_points": 264.9,
+            "diff": -34.7
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 26,
+            "qualified": true,
+            "bib": 24,
+            "distance": 126.0,
+            "total_points": 132.1,
+            "diff": -23.0
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 13,
+            "bib": 24,
+            "rounds": {
+              "round_1": {
+                "rank": 16,
+                "distance": 129.0,
+                "total_points": 137.0
+              },
+              "round_2": {
+                "rank": 12,
+                "distance": 128.5,
+                "total_points": 139.1
+              }
+            },
+            "total_points": 276.1,
+            "diff": -33.3
+          }
+        }
       }
     }
   },
@@ -9856,8 +13923,8 @@
     ],
     "country": "USA",
     "fis_code": "6671",
-    "wc_points": 3,
-    "wc_position": 40,
+    "wc_points": 20,
+    "wc_position": 34,
     "events": {
       "lillehammer": {
         "type": "hs140",
@@ -10003,6 +14070,91 @@
             "diff": -207.5
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 51,
+            "bib": 40,
+            "speed": 90.6,
+            "wind": -0.31,
+            "wind_comp": 5.0,
+            "gate": 16,
+            "gate_comp": 7.2,
+            "distance": 116.0,
+            "total_points": 65.0
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 47,
+            "bib": 40,
+            "speed": 89.1,
+            "wind": 0.57,
+            "wind_comp": -6.2,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 120.0,
+            "total_points": 53.8
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 30,
+            "qualified": true,
+            "bib": 40,
+            "distance": 128.0,
+            "total_points": 122.7,
+            "diff": -20.9
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 19,
+            "bib": 30,
+            "rounds": {
+              "round_1": {
+                "rank": 25,
+                "distance": 129.5,
+                "total_points": 132.9
+              },
+              "round_2": {
+                "rank": 17,
+                "distance": 131.5,
+                "total_points": 135.9
+              }
+            },
+            "total_points": 268.8,
+            "diff": -30.8
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 40,
+            "qualified": true,
+            "bib": 19,
+            "distance": 125.0,
+            "total_points": 127.0,
+            "diff": -28.1
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 26,
+            "bib": 19,
+            "rounds": {
+              "round_1": {
+                "rank": 27,
+                "distance": 124.0,
+                "total_points": 131.4
+              },
+              "round_2": {
+                "rank": 26,
+                "distance": 129.0,
+                "total_points": 132.1
+              }
+            },
+            "total_points": 263.5,
+            "diff": -45.9
+          }
+        }
       }
     }
   },
@@ -10108,6 +14260,53 @@
             "distance": 85.0,
             "total_points": 14.5,
             "diff": -143.2
+          }
+        }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 61,
+            "bib": 61,
+            "speed": 88.5,
+            "wind": 0.63,
+            "wind_comp": -6.8,
+            "gate": 16,
+            "gate_comp": 7.2,
+            "distance": 108.0,
+            "total_points": 38.8
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 63,
+            "bib": 61,
+            "speed": 87.3,
+            "wind": 0.84,
+            "wind_comp": -9.1,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 98.5,
+            "total_points": 12.2
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 63,
+            "qualified": false,
+            "bib": 61,
+            "distance": 105.0,
+            "total_points": 78.6,
+            "diff": -65.0
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 63,
+            "qualified": false,
+            "bib": 60,
+            "distance": 87.5,
+            "total_points": 49.3,
+            "diff": -105.8
           }
         }
       }
@@ -10270,6 +14469,53 @@
             "diff": -103.5
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 63,
+            "bib": 56,
+            "speed": 88.6,
+            "wind": 0.23,
+            "wind_comp": -2.5,
+            "gate": 15,
+            "gate_comp": 10.9,
+            "distance": 87.5,
+            "total_points": 9.9
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 62,
+            "bib": 56,
+            "speed": 87.8,
+            "wind": 0.64,
+            "wind_comp": -6.9,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 99.0,
+            "total_points": 15.3
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 61,
+            "qualified": false,
+            "bib": 56,
+            "distance": 111.0,
+            "total_points": 88.8,
+            "diff": -54.8
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 62,
+            "qualified": false,
+            "bib": 58,
+            "distance": 94.5,
+            "total_points": 67.7,
+            "diff": -87.4
+          }
+        }
       }
     }
   },
@@ -10321,6 +14567,53 @@
             "distance": 110.0,
             "total_points": 74.4,
             "diff": -62.4
+          }
+        }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 58,
+            "bib": 52,
+            "speed": 89.2,
+            "wind": 0.51,
+            "wind_comp": -5.5,
+            "gate": 15,
+            "gate_comp": 10.9,
+            "distance": 112.5,
+            "total_points": 51.9
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 59,
+            "bib": 52,
+            "speed": 88.2,
+            "wind": 0.82,
+            "wind_comp": -8.9,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 110.5,
+            "total_points": 34.0
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 59,
+            "qualified": false,
+            "bib": 52,
+            "distance": 113.0,
+            "total_points": 94.9,
+            "diff": -48.7
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 57,
+            "qualified": false,
+            "bib": 57,
+            "distance": 117.5,
+            "total_points": 107.4,
+            "diff": -47.7
           }
         }
       }
@@ -10597,6 +14890,68 @@
             "diff": -189.0
           }
         }
+      },
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 57,
+            "bib": 55,
+            "speed": 89.5,
+            "wind": -0.04,
+            "wind_comp": 0.6,
+            "gate": 15,
+            "gate_comp": 10.9,
+            "distance": 111.0,
+            "total_points": 55.3
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 54,
+            "bib": 55,
+            "speed": 88.8,
+            "wind": 0.77,
+            "wind_comp": -8.3,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 116.5,
+            "total_points": 45.4
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 41,
+            "qualified": true,
+            "bib": 55,
+            "distance": 123.5,
+            "total_points": 115.1,
+            "diff": -28.5
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 42,
+            "bib": 41,
+            "rounds": {
+              "round_1": {
+                "rank": 42,
+                "distance": 124.0,
+                "total_points": 122.7
+              },
+              "round_2": null
+            },
+            "total_points": 122.7,
+            "diff": -176.9
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 56,
+            "qualified": false,
+            "bib": 42,
+            "distance": 116.5,
+            "total_points": 110.5,
+            "diff": -44.6
+          }
+        }
       }
     }
   },
@@ -10725,6 +15080,523 @@
             "distance": 101.5,
             "total_points": 79.5,
             "diff": -90.0
+          }
+        }
+      }
+    }
+  },
+  "Daniel Andrei Cacina": {
+    "aliases": [
+      "CACINA Daniel Andrei"
+    ],
+    "country": "ROU",
+    "fis_code": "7048",
+    "wc_points": 0,
+    "wc_position": null,
+    "events": {
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 60,
+            "bib": 44,
+            "speed": 90.2,
+            "wind": -0.57,
+            "wind_comp": 9.2,
+            "gate": 16,
+            "gate_comp": 7.2,
+            "distance": 103.5,
+            "total_points": 46.7
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 61,
+            "bib": 44,
+            "speed": 88.5,
+            "wind": 0.79,
+            "wind_comp": -8.5,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 107.5,
+            "total_points": 29.0
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 62,
+            "qualified": false,
+            "bib": 44,
+            "distance": 108.5,
+            "total_points": 82.8,
+            "diff": -60.8
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 61,
+            "qualified": false,
+            "bib": 59,
+            "distance": 100.5,
+            "total_points": 79.9,
+            "diff": -75.2
+          }
+        }
+      }
+    }
+  },
+  "Luca Roth": {
+    "aliases": [
+      "ROTH Luca"
+    ],
+    "country": "GER",
+    "fis_code": "7155",
+    "wc_points": 0,
+    "wc_position": null,
+    "events": {
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 31,
+            "bib": 47,
+            "speed": 89.6,
+            "wind": 0.2,
+            "wind_comp": -2.2,
+            "gate": 14,
+            "gate_comp": 14.5,
+            "distance": 124.5,
+            "total_points": 80.4
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 26,
+            "bib": 47,
+            "speed": 89.0,
+            "wind": 0.63,
+            "wind_comp": -6.8,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 129.5,
+            "total_points": 70.3
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 38,
+            "qualified": true,
+            "bib": 47,
+            "distance": 123.0,
+            "total_points": 116.9,
+            "diff": -26.7
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 33,
+            "bib": 38,
+            "rounds": {
+              "round_1": {
+                "rank": 33,
+                "distance": 125.0,
+                "total_points": 128.8
+              },
+              "round_2": null
+            },
+            "total_points": 128.8,
+            "diff": -170.8
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 19,
+            "qualified": true,
+            "bib": 33,
+            "distance": 128.0,
+            "total_points": 135.5,
+            "diff": -19.6
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 39,
+            "bib": 33,
+            "rounds": {
+              "round_1": {
+                "rank": 39,
+                "distance": 120.5,
+                "total_points": 124.1
+              },
+              "round_2": null
+            },
+            "total_points": 124.1,
+            "diff": -185.3
+          }
+        }
+      }
+    }
+  },
+  "Karl Geiger": {
+    "aliases": [
+      "GEIGER Karl"
+    ],
+    "country": "GER",
+    "fis_code": "5567",
+    "wc_points": 0,
+    "wc_position": null,
+    "events": {
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 48,
+            "bib": 54,
+            "speed": 89.4,
+            "wind": 0.11,
+            "wind_comp": -1.2,
+            "gate": 15,
+            "gate_comp": 10.9,
+            "distance": 118.5,
+            "total_points": 67.0
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 50,
+            "bib": 54,
+            "speed": 88.7,
+            "wind": 0.61,
+            "wind_comp": -6.6,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 118.0,
+            "total_points": 49.8
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 53,
+            "qualified": false,
+            "bib": 54,
+            "distance": 116.0,
+            "total_points": 102.9,
+            "diff": -40.7
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 44,
+            "qualified": true,
+            "bib": 52,
+            "distance": 118.5,
+            "total_points": 125.5,
+            "diff": -29.6
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 45,
+            "bib": 52,
+            "rounds": {
+              "round_1": {
+                "rank": 45,
+                "distance": 122.0,
+                "total_points": 118.7
+              },
+              "round_2": null
+            },
+            "total_points": 118.7,
+            "diff": -190.7
+          }
+        }
+      }
+    }
+  },
+  "Piotr Zyla": {
+    "aliases": [
+      "ZYLA Piotr"
+    ],
+    "country": "POL",
+    "fis_code": "4325",
+    "wc_points": 0,
+    "wc_position": null,
+    "events": {
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 21,
+            "bib": 62,
+            "speed": 89.5,
+            "wind": 0.64,
+            "wind_comp": -6.9,
+            "gate": 16,
+            "gate_comp": 7.2,
+            "distance": 135.0,
+            "total_points": 87.3
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 57,
+            "bib": 62,
+            "speed": 87.8,
+            "wind": 0.81,
+            "wind_comp": -8.7,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 115.0,
+            "total_points": 42.3
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 60,
+            "qualified": false,
+            "bib": 62,
+            "distance": 110.5,
+            "total_points": 90.4,
+            "diff": -53.2
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 49,
+            "qualified": true,
+            "bib": 64,
+            "distance": 119.0,
+            "total_points": 119.9,
+            "diff": -35.2
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 46,
+            "bib": 64,
+            "rounds": {
+              "round_1": {
+                "rank": 46,
+                "distance": 121.5,
+                "total_points": 116.7
+              },
+              "round_2": null
+            },
+            "total_points": 116.7,
+            "diff": -192.7
+          }
+        }
+      }
+    }
+  },
+  "Aleksander Zniszczol": {
+    "aliases": [
+      "ZNISZCZOL Aleksander",
+      "Zniszczol A."
+    ],
+    "country": "POL",
+    "fis_code": "5494",
+    "wc_points": 1,
+    "wc_position": 44,
+    "events": {
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 43,
+            "bib": 63,
+            "speed": 89.5,
+            "wind": 0.57,
+            "wind_comp": -6.2,
+            "gate": 16,
+            "gate_comp": 7.2,
+            "distance": 127.0,
+            "total_points": 73.6
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 35,
+            "bib": 63,
+            "speed": 88.2,
+            "wind": 0.71,
+            "wind_comp": -7.7,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 126.0,
+            "total_points": 63.1
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 49,
+            "qualified": true,
+            "bib": 63,
+            "distance": 123.0,
+            "total_points": 109.7,
+            "diff": -33.9
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 30,
+            "bib": 49,
+            "rounds": {
+              "round_1": {
+                "rank": 30,
+                "distance": 124.0,
+                "total_points": 129.9
+              },
+              "round_2": {
+                "rank": 30,
+                "distance": 121.5,
+                "total_points": 116.2
+              }
+            },
+            "total_points": 246.1,
+            "diff": -53.5
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 45,
+            "qualified": true,
+            "bib": 30,
+            "distance": 123.0,
+            "total_points": 122.8,
+            "diff": -32.3
+          },
+          "competition_2": {
+            "date": "2026-12-06",
+            "rank": 36,
+            "bib": 30,
+            "rounds": {
+              "round_1": {
+                "rank": 36,
+                "distance": 124.0,
+                "total_points": 124.8
+              },
+              "round_2": null
+            },
+            "total_points": 124.8,
+            "diff": -184.6
+          }
+        }
+      }
+    }
+  },
+  "Szymon Sarniak": {
+    "aliases": [
+      "SARNIAK Szymon"
+    ],
+    "country": "POL",
+    "fis_code": "220307",
+    "wc_points": 0,
+    "wc_position": null,
+    "events": {
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 52,
+            "bib": 64,
+            "speed": 89.8,
+            "wind": 0.69,
+            "wind_comp": -7.5,
+            "gate": 18,
+            "gate_comp": 0.0,
+            "distance": 126.5,
+            "total_points": 64.2
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 40,
+            "bib": 64,
+            "speed": 87.9,
+            "wind": 0.83,
+            "wind_comp": -9.0,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 124.5,
+            "total_points": 59.1
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 56,
+            "qualified": false,
+            "bib": 64,
+            "distance": 117.0,
+            "total_points": 98.7,
+            "diff": -44.9
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 51,
+            "qualified": false,
+            "bib": 63,
+            "distance": 118.5,
+            "total_points": 115.6,
+            "diff": -39.5
+          }
+        }
+      }
+    }
+  },
+  "Kamil Waszek": {
+    "aliases": [
+      "WASZEK Kamil",
+      "Waszek K."
+    ],
+    "country": "POL",
+    "fis_code": "220096",
+    "wc_points": 0,
+    "wc_position": null,
+    "events": {
+      "wisla": {
+        "type": "hs134",
+        "competitions": {
+          "training_1": {
+            "date": "2026-12-04",
+            "rank": 47,
+            "bib": 65,
+            "speed": 90.0,
+            "wind": 0.9,
+            "wind_comp": -9.7,
+            "gate": 18,
+            "gate_comp": 0.0,
+            "distance": 131.0,
+            "total_points": 70.1
+          },
+          "training_2": {
+            "date": "2026-12-04",
+            "rank": 38,
+            "bib": 65,
+            "speed": 88.3,
+            "wind": 0.9,
+            "wind_comp": -9.7,
+            "gate": 12,
+            "gate_comp": 0.0,
+            "distance": 125.0,
+            "total_points": 59.3
+          },
+          "qualifying_1": {
+            "date": "2026-12-04",
+            "rank": 50,
+            "qualified": true,
+            "bib": 65,
+            "distance": 119.5,
+            "total_points": 108.3,
+            "diff": -35.3
+          },
+          "competition_1": {
+            "date": "2026-12-05",
+            "rank": 47,
+            "bib": 50,
+            "rounds": {
+              "round_1": {
+                "rank": 47,
+                "distance": 121.0,
+                "total_points": 120.1
+              },
+              "round_2": null
+            },
+            "total_points": 120.1,
+            "diff": -179.5
+          },
+          "qualifying_2": {
+            "date": "2026-12-06",
+            "rank": 55,
+            "qualified": false,
+            "bib": 62,
+            "distance": 114.0,
+            "total_points": 111.7,
+            "diff": -43.4
           }
         }
       }

@@ -173,11 +173,18 @@
             .join("")}</div>`
         : "";
 
+    const secTitle = bt
+      ? "Empirijska provjera signala (test na Ruka 2026 Q1)"
+      : "Ključne smjernice & što preskočiti";
+    const secDesc = bt
+      ? "Koliko dobro je svaki izvor predvidio jučerašnje kvalifikacije (65 skakača i 33 duela)."
+      : "Sažetak Day-2 modela i duela s rascjepom metrika koje preskačemo.";
+
     return `
       <section class="pred-section">
         <div class="pred-section__header">
-          <h3 class="pred-section__title">Empirijska provjera signala (test na Ruka 2026 Q1)</h3>
-          <p class="pred-section__desc">Koliko dobro je svaki izvor predvidio jučerašnje kvalifikacije (65 skakača i 33 duela).</p>
+          <h3 class="pred-section__title">${esc(secTitle)}</h3>
+          <p class="pred-section__desc">${esc(secDesc)}</p>
         </div>
         ${
           tableRows

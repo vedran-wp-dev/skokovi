@@ -1,0 +1,506 @@
+{
+  "date": "2026-12-06",
+  "event": "wisla",
+  "hill_type": "hs134",
+  "session": "competition_2",
+  "source_duel_file": "files/2026-12-06-ponuda-duel.html",
+  "basis": [
+    "2026/2027 Wisla HS134 (T1 + T2 + Q1 + C1; avg calc (no worst) & avg calc all 35%/65% convergence)",
+    "2026/2027 World Cup standings (After 5) & 3-year Wisla HS134 history"
+  ],
+  "rules": {
+    "min_odds": 1.4,
+    "disjoint_athletes_per_ticket": true
+  },
+  "tickets": [
+    {
+      "id": "listic_1_wisla_c2_main_5",
+      "label": "Listić 1 — Prošireni C2 (5 parova)",
+      "strategy": "balanced_main",
+      "combined_odds": 12.86,
+      "status": "lost",
+      "hits": 1,
+      "total_picks": 5,
+      "picks": [
+        {
+          "pick": {
+            "name": "Maximilian Ortner",
+            "sportsbook_name": "Ortner M.",
+            "fis_code": "7763",
+            "odds": 1.75
+          },
+          "opponent": {
+            "name": "Isak Andreas Langmo",
+            "sportsbook_name": "Langmo I.A.",
+            "fis_code": "219702",
+            "odds": 1.94
+          },
+          "metrics": {
+            "wisla_2026_h2h": "2-2",
+            "pick_wisla": {
+              "t1": 16,
+              "t2": 14,
+              "q1": 11,
+              "c1": 2,
+              "avg": 10.75,
+              "avg_all": 6.08,
+              "avg_no_worst": 5.67
+            },
+            "opp_wisla": {
+              "t1": 3,
+              "t2": 8,
+              "q1": 12,
+              "c1": 12,
+              "avg": 8.75,
+              "avg_all": 10.48,
+              "avg_no_worst": 7.67
+            },
+            "no_worst_diff": 2.0,
+            "avg_all_diff": 4.4
+          },
+          "reasoning": "U C1 #2 (R1:#1, R2:#6, 297.8p) vs #12 (279.3p, +18.5p); nw 5.67 vs 7.67, all 6.08 vs 10.48, WC #3 (221p) vs #7 (192p).",
+          "result": "loss",
+          "pick_rank": 7,
+          "opponent_rank": 6
+        },
+        {
+          "pick": {
+            "name": "Jan Hoerl",
+            "sportsbook_name": "Hoerl J.",
+            "fis_code": "7450",
+            "odds": 1.5
+          },
+          "opponent": {
+            "name": "Ren Nikaido",
+            "sportsbook_name": "Nikaido R.",
+            "fis_code": "7305",
+            "odds": 2.38
+          },
+          "metrics": {
+            "wisla_2026_h2h": "1-1",
+            "pick_wisla": {
+              "t1": 7,
+              "t2": 5,
+              "q1": 13,
+              "c1": 3,
+              "avg": 7.0,
+              "avg_all": 4.87,
+              "avg_no_worst": 4.05
+            },
+            "opp_wisla": {
+              "t1": "DNS",
+              "t2": "DNS",
+              "q1": 10,
+              "c1": 6,
+              "avg": 8.0,
+              "avg_all": 7.4,
+              "avg_no_worst": 7.4
+            },
+            "no_worst_diff": 3.35,
+            "avg_all_diff": 2.53
+          },
+          "reasoning": "U C1 #3 (296.2p, bolji u obje serije: 3/5 vs 5/7) vs #6 (288.0p, +8.2p); nw 4.05 vs 7.40, WC #4 (220p) vs #13 (118p).",
+          "result": "loss",
+          "pick_rank": 4,
+          "opponent_rank": 2
+        },
+        {
+          "pick": {
+            "name": "Halvor Egner Granerud",
+            "sportsbook_name": "Granerud H.E.",
+            "fis_code": "6880",
+            "odds": 1.6
+          },
+          "opponent": {
+            "name": "Artti Aigro",
+            "sportsbook_name": "Aigro A.",
+            "fis_code": "6918",
+            "odds": 2.16
+          },
+          "metrics": {
+            "wisla_2026_h2h": "3-1",
+            "pick_wisla": {
+              "t1": 5,
+              "t2": 12,
+              "q1": 15,
+              "c1": 16,
+              "avg": 12.0,
+              "avg_all": 14.13,
+              "avg_no_worst": 10.67
+            },
+            "opp_wisla": {
+              "t1": 18,
+              "t2": 10,
+              "q1": 17,
+              "c1": 17,
+              "avg": 15.5,
+              "avg_all": 16.3,
+              "avg_no_worst": 15.78
+            },
+            "no_worst_diff": 5.11,
+            "avg_all_diff": 2.17
+          },
+          "reasoning": "Wisla 3-1 H2H (5/12/15/16 vs 18/10/17/17); nw 10.67 vs 15.78 (Δ=5.11), all 14.13 vs 16.30, WC #9 (174p) vs #20 (55p).",
+          "result": "loss",
+          "pick_rank": 18,
+          "opponent_rank": 9
+        },
+        {
+          "pick": {
+            "name": "Roman Koudelka",
+            "sportsbook_name": "Koudelka R.",
+            "fis_code": "4801",
+            "odds": 1.75
+          },
+          "opponent": {
+            "name": "Jason Colby",
+            "sportsbook_name": "Colby J.",
+            "fis_code": "219795",
+            "odds": 1.94
+          },
+          "metrics": {
+            "wisla_2026_h2h": "3-1",
+            "pick_wisla": {
+              "t1": 42,
+              "t2": 30,
+              "q1": 26,
+              "c1": 24,
+              "avg": 30.5,
+              "avg_all": 27.03,
+              "avg_no_worst": 25.4
+            },
+            "opp_wisla": {
+              "t1": 40,
+              "t2": 33,
+              "q1": 34,
+              "c1": 26,
+              "avg": 33.25,
+              "avg_all": 29.38,
+              "avg_no_worst": 28.62
+            },
+            "no_worst_diff": 3.22,
+            "avg_all_diff": 2.35
+          },
+          "reasoning": "Wisla 3-1 H2H uz rast u svakoj seriji (42→30→26→24, R1:24/R2:23) vs Colby 40/33/34/26 (pad u R2 s 14. na 27.); nw 25.40 vs 28.62.",
+          "result": "win",
+          "pick_rank": 13,
+          "opponent_rank": 33
+        },
+        {
+          "pick": {
+            "name": "Domen Prevc",
+            "sportsbook_name": "Prevc D.",
+            "fis_code": "7091",
+            "odds": 1.75
+          },
+          "opponent": {
+            "name": "Daniel Tschofenig",
+            "sportsbook_name": "Tschofenig D.",
+            "fis_code": "7395",
+            "odds": 1.94
+          },
+          "metrics": {
+            "wisla_2026_h2h": "3-1",
+            "pick_wisla": {
+              "t1": 2,
+              "t2": 2,
+              "q1": 28,
+              "c1": 9,
+              "avg": 10.25,
+              "avg_all": 9.58,
+              "avg_no_worst": 6.55
+            },
+            "opp_wisla": {
+              "t1": 9,
+              "t2": 8,
+              "q1": 3,
+              "c1": 14,
+              "avg": 8.5,
+              "avg_all": 11.43,
+              "avg_no_worst": 6.67
+            },
+            "no_worst_diff": 0.12,
+            "avg_all_diff": 1.85
+          },
+          "reasoning": "Wisla 3-1 H2H (2/2/28/9 vs 9/8/3/14; +7.4p u C1: 284.0p vs 276.6p), all 9.58 vs 11.43, lani u Wisli dvostruki pobjednik (1., 1.).",
+          "result": "void",
+          "pick_rank": null,
+          "opponent_rank": 14
+        }
+      ]
+    },
+    {
+      "id": "listic_2_wisla_c2_value_dogs_5",
+      "label": "Listić 2 — Value / Underdogs 2.00+ (5 parova)",
+      "strategy": "pure_ruka_value",
+      "combined_odds": 36.36,
+      "status": "lost",
+      "hits": 2,
+      "total_picks": 5,
+      "picks": [
+        {
+          "pick": {
+            "name": "Anze Lanisek",
+            "sportsbook_name": "Lanisek A.",
+            "fis_code": "6437",
+            "odds": 2.01
+          },
+          "opponent": {
+            "name": "Marius Lindvik",
+            "sportsbook_name": "Lindvik M.",
+            "fis_code": "6734",
+            "odds": 1.7
+          },
+          "metrics": {
+            "wisla_2026_h2h": "2-2",
+            "pick_wisla": {
+              "t1": 14,
+              "t2": 3,
+              "q1": 7,
+              "c1": 1,
+              "avg": 6.25,
+              "avg_all": 3.45,
+              "avg_no_worst": 2.4
+            },
+            "opp_wisla": {
+              "t1": 6,
+              "t2": 11,
+              "q1": 2,
+              "c1": 4,
+              "avg": 5.75,
+              "avg_all": 4.82,
+              "avg_no_worst": 4.0
+            },
+            "no_worst_diff": 1.6,
+            "avg_all_diff": 1.37
+          },
+          "reasoning": "Pobjednik C1 (#1, 299.6p vs #4, 291.2p — bolji u obje serije C1: 4/1 vs 7/2); nw 2.40 vs 4.00, all 3.45 vs 4.82 i lani u Wisli 4. i 8.",
+          "result": "win",
+          "pick_rank": 3,
+          "opponent_rank": 11
+        },
+        {
+          "pick": {
+            "name": "Maximilian Ortner",
+            "sportsbook_name": "Ortner M.",
+            "fis_code": "7763",
+            "odds": 2.08
+          },
+          "opponent": {
+            "name": "Ren Nikaido",
+            "sportsbook_name": "Nikaido R.",
+            "fis_code": "7305",
+            "odds": 1.65
+          },
+          "metrics": {
+            "wisla_2026_h2h": "1-1",
+            "pick_wisla": {
+              "t1": 16,
+              "t2": 14,
+              "q1": 11,
+              "c1": 2,
+              "avg": 10.75,
+              "avg_all": 6.08,
+              "avg_no_worst": 5.67
+            },
+            "opp_wisla": {
+              "t1": "DNS",
+              "t2": "DNS",
+              "q1": 10,
+              "c1": 6,
+              "avg": 8.0,
+              "avg_all": 7.4,
+              "avg_no_worst": 7.4
+            },
+            "no_worst_diff": 1.73,
+            "avg_all_diff": 1.32
+          },
+          "reasoning": "U C1 #2 (R1:#1, R2:#6, 297.8p) vs #6 (5/7, 288.0p, +9.8p); nw 5.67 vs 7.40, all 6.08 vs 7.40 i #3 u SK-u (221p vs 118p) po kvoti 2.08.",
+          "result": "loss",
+          "pick_rank": 7,
+          "opponent_rank": 2
+        },
+        {
+          "pick": {
+            "name": "Andreas Wellinger",
+            "sportsbook_name": "Wellinger A.",
+            "fis_code": "6696",
+            "odds": 2.01
+          },
+          "opponent": {
+            "name": "Antti Aalto",
+            "sportsbook_name": "Aalto A.",
+            "fis_code": "6996",
+            "odds": 1.7
+          },
+          "metrics": {
+            "wisla_2026_h2h": "2-2",
+            "pick_wisla": {
+              "t1": 30,
+              "t2": 34,
+              "q1": 19,
+              "c1": 21,
+              "avg": 26.0,
+              "avg_all": 23.33,
+              "avg_no_worst": 22.23
+            },
+            "opp_wisla": {
+              "t1": 29,
+              "t2": 31,
+              "q1": 20,
+              "c1": 23,
+              "avg": 25.75,
+              "avg_all": 24.28,
+              "avg_no_worst": 23.52
+            },
+            "no_worst_diff": 1.29,
+            "avg_all_diff": 0.95
+          },
+          "reasoning": "Rekorder skakaonice u Wisli (144.5m); dobio Aalta i u Q1 (#19 vs #20) i u C1 (#21 s R2:#18 vs #23 s R2:#22); nw 22.23 vs 23.52.",
+          "result": "loss",
+          "pick_rank": 25,
+          "opponent_rank": 21
+        },
+        {
+          "pick": {
+            "name": "Tate Frantz",
+            "sportsbook_name": "Frantz T.",
+            "fis_code": "220183",
+            "odds": 2.08
+          },
+          "opponent": {
+            "name": "Jason Colby",
+            "sportsbook_name": "Colby J.",
+            "fis_code": "219795",
+            "odds": 1.65
+          },
+          "metrics": {
+            "wisla_2026_h2h": "3-1",
+            "pick_wisla": {
+              "t1": 18,
+              "t2": 15,
+              "q1": 25,
+              "c1": 27,
+              "avg": 21.25,
+              "avg_all": 24.32,
+              "avg_no_worst": 19.33
+            },
+            "opp_wisla": {
+              "t1": 40,
+              "t2": 33,
+              "q1": 34,
+              "c1": 26,
+              "avg": 33.25,
+              "avg_all": 29.38,
+              "avg_no_worst": 28.62
+            },
+            "no_worst_diff": 9.29,
+            "avg_all_diff": 5.06
+          },
+          "reasoning": "Wisla 3-1 H2H (18/15/25/27 vs 40/33/34/26, bolji i u C1 R2: #26 vs #27); ogromna prednost u nw (19.33 vs 28.62, Δ=9.29) i all (24.32 vs 29.38).",
+          "result": "win",
+          "pick_rank": 22,
+          "opponent_rank": 33
+        },
+        {
+          "pick": {
+            "name": "Timi Zajc",
+            "sportsbook_name": "Zajc T.",
+            "fis_code": "7147",
+            "odds": 2.08
+          },
+          "opponent": {
+            "name": "Naoki Nakamura",
+            "sportsbook_name": "Nakamura N.",
+            "fis_code": "6392",
+            "odds": 1.65
+          },
+          "metrics": {
+            "wisla_2026_h2h": "3-1",
+            "pick_wisla": {
+              "t1": 10,
+              "t2": 16,
+              "q1": 14,
+              "c1": 29,
+              "avg": 17.25,
+              "avg_all": 23.52,
+              "avg_no_worst": 13.33
+            },
+            "opp_wisla": {
+              "t1": 27,
+              "t2": 23,
+              "q1": 27,
+              "c1": 25,
+              "avg": 25.5,
+              "avg_all": 25.23,
+              "avg_no_worst": 25.0
+            },
+            "no_worst_diff": 11.67,
+            "avg_all_diff": 1.71
+          },
+          "reasoning": "Wisla 3-1 H2H (10/16/14/29 vs 27/23/27/25); najveći nw plus na ponudi (13.33 vs 25.00, Δ=11.67), bolji i po all (23.52 vs 25.23) i 3-god. Wisla prosjeku (17.0 vs 23.2).",
+          "result": "loss",
+          "pick_rank": 40,
+          "opponent_rank": 29
+        }
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "tone": "positive",
+      "label": "Model: Day-2 C2 konvergencija (nw + all + C1)",
+      "text": "Biramo isključivo parove gdje se slažu avg calc (no worst), avg calc all (35% T/Q + 65% C1) i jučerašnji 2-round C1 rezultat (78.4% / +41.4% ROI na Lillehammer C2)."
+    },
+    {
+      "tone": "caution",
+      "label": "Preskočiti: Dueli sa Sundalom (#17, #20, #22, #23)",
+      "text": "Velik rascjep između avg_nw (4.00 zbog 4/4/4 u petak) i jučerašnjeg pada u C1 (#22 s 16/24) protiv skakača koji su odradili top C1 (Ortner #2, Tomasiak #10, Aigner #11, Langmo #12)."
+    },
+    {
+      "tone": "negative",
+      "label": "Preskočiti: Tomasiak (1.50) vs Aigner (#27) & Lindvik vs Hoerl (#05)",
+      "text": "Aigner je u 2. seriji C1 skočio najduži skok finala (136.0m, #4 u R2) pa 1.50 na Tomasiaka nema vrijednost, dok su Lindvik i Hoerl potpuno izjednačeni (nw 4.00 vs 4.05, all 4.82 vs 4.87, H2H 2-2)."
+    }
+  ],
+  "post_race_backtest": {
+    "wisla_avg_calc_all_35_65": {
+      "wins": 26,
+      "total": 38,
+      "pct": 68.4,
+      "ge_140_wins": 25,
+      "ge_140_total": 35,
+      "ge_140_pct": 71.4,
+      "ge_140_roi_pct": 22.5
+    },
+    "bookmaker_favorite": {
+      "wins": 23,
+      "total": 37,
+      "pct": 62.2,
+      "ge_140_wins": 21,
+      "ge_140_total": 33,
+      "ge_140_pct": 63.6,
+      "ge_140_roi_pct": 0.8
+    },
+    "wisla_c1_only": {
+      "wins": 20,
+      "total": 38,
+      "pct": 52.6
+    },
+    "wisla_plain_avg": {
+      "wins": 20,
+      "total": 37,
+      "pct": 54.1
+    },
+    "wisla_avg_calc_no_worst_dropped_c1": {
+      "wins": 16,
+      "total": 38,
+      "pct": 42.1,
+      "ge_140_wins": 14,
+      "ge_140_total": 34,
+      "ge_140_pct": 41.2,
+      "ge_140_roi_pct": -32.5
+    }
+  },
+  "post_mortem": "Wisla avg calc all (35% T/Q + 65% C1) crushed the C2 market at 71.4% (25/35, +22.5% ROI on >=1.40; 8/9 = 88.9% when allΔ >= 4.0 and 5/5 = 100% when allΔ >= 5.0), whereas avg calc (no worst) collapsed to 41.2% because qa+ca=4 with COUNT(c)=1 allowed it to drop a jumper's sole 2-round C1 result (Sundal #22, Zajc #29, Wasek #46) and revert them to Friday training averages (avg_all won 12/14 = 85.7% of disagreements). Use pure avg calc all (35/65) with allΔ >= 3.0-4.0 on all future Day-2 C2 slates."
+}
