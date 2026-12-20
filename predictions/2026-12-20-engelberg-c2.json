@@ -1,0 +1,636 @@
+{
+  "date": "2026-12-20",
+  "event": "engelberg",
+  "hill_type": "hs140",
+  "session": "competition_2",
+  "source_duel_file": "files/2026-12-20-duel.html",
+  "basis": [
+    "2026/2027 Engelberg HS140 Day-2 Model (T1 + T2 + Q1 + C1; avg calc all 35%/65% & nw_keep_c keeping C1)",
+    "2026/2027 World Cup standings (After 9) & 3-year Engelberg HS140 history (2023/24–2025/26)"
+  ],
+  "rules": {
+    "min_odds": 1.4,
+    "disjoint_athletes_per_ticket": true
+  },
+  "insights": [
+    {
+      "label": "Čiste 5-0 i 4-0 metle 2-round finalista",
+      "tone": "positive",
+      "text": "Tschofenig vs Kobayashi (5-0 u skokovima, Δall +3.81 @1.55), Wasek vs Koudelka (5-0 u skokovima, Δall +3.75 @1.60) i Sundal vs Lanisek (4-0 u sesijama, Δall +6.90 @1.75)."
+    },
+    {
+      "label": "Wisla C2 zamka (sh_nw vs avg_all) — Sandro Hauswirth",
+      "tone": "warning",
+      "text": "Hauswirthov sh_nw (13.00) u Sheetu briše C1 #30 (R1 #26, R2 #30 — dva slaba skoka!), dok pravi avg_all (24.05 vs Raimund 14.58, Δ=+9.47 i +31.6p u C1) otkriva ogroman edge na Raimunda @1.44."
+    }
+  ],
+  "tickets": [
+    {
+      "id": "listic_1_engelberg_c2_core_5",
+      "label": "Listić 1 — Glavni Core C2 (5 parova · 100% 2-round finalisti)",
+      "strategy": "balanced_main",
+      "combined_odds": 12.12,
+      "status": "pending",
+      "hits": null,
+      "total_picks": 5,
+      "picks": [
+        {
+          "pick": {
+            "name": "Kristoffer Eriksen Sundal",
+            "sportsbook_name": "Sundal K.E.",
+            "fis_code": "8021",
+            "odds": 1.75
+          },
+          "opponent": {
+            "name": "Anze Lanisek",
+            "sportsbook_name": "Lanisek A.",
+            "fis_code": "6437",
+            "odds": 1.94
+          },
+          "metrics": {
+            "engelberg_2026_h2h": "4-0",
+            "pick_engelberg": {
+              "t1": 7,
+              "t2": 24,
+              "q1": 12,
+              "c1": 11,
+              "avg": 13.5,
+              "avg_all": 12.17,
+              "nw_keep_c": 10.47
+            },
+            "opp_engelberg": {
+              "t1": 27,
+              "t2": 37,
+              "q1": 27,
+              "c1": 13,
+              "avg": 26.0,
+              "avg_all": 19.07,
+              "nw_keep_c": 17.9
+            },
+            "avg_all_diff": 6.9,
+            "nw_keep_c_diff": 7.43
+          },
+          "reasoning": "Čista 4-0 metla u svim sesijama u Engelbergu (7/24/12/C1 #11 [289.7p, R2 #11 137.0m] vs 27/37/27/C1 #13 [288.5p, R2 #16 131.0m]); avg_all 12.17 vs 19.07 (Δ=+6.90), nw_keep_c 10.47 vs 17.90 (Δ=+7.43).",
+          "result": null,
+          "pick_rank": null,
+          "opponent_rank": null
+        },
+        {
+          "pick": {
+            "name": "Philipp Raimund",
+            "sportsbook_name": "Raimund P.",
+            "fis_code": "7349",
+            "odds": 1.44
+          },
+          "opponent": {
+            "name": "Sandro Hauswirth",
+            "sportsbook_name": "Hauswirth S.",
+            "fis_code": "6999",
+            "odds": 2.55
+          },
+          "metrics": {
+            "engelberg_2026_h2h": "3-1",
+            "pick_engelberg": {
+              "t1": 14,
+              "t2": 8,
+              "q1": 25,
+              "c1": 14,
+              "avg": 15.25,
+              "avg_all": 14.58,
+              "nw_keep_c": 12.95
+            },
+            "opp_engelberg": {
+              "t1": 17,
+              "t2": 14,
+              "q1": 8,
+              "c1": 30,
+              "avg": 17.25,
+              "avg_all": 24.05,
+              "nw_keep_c": 23.35
+            },
+            "avg_all_diff": 9.47,
+            "nw_keep_c_diff": 10.4
+          },
+          "reasoning": "4-1 u pojedinačnim skokovima i +31.6p u C1 (#14 [R1 #12, R2 #15, 287.7p] vs #30 [R1 #26, R2 #30, 256.1p]); avg_all 14.58 vs 24.05 (Δ=+9.47), lani u Engelbergu dva 4. mjesta (#4 i #4).",
+          "result": null,
+          "pick_rank": null,
+          "opponent_rank": null
+        },
+        {
+          "pick": {
+            "name": "Daniel Tschofenig",
+            "sportsbook_name": "Tschofenig D.",
+            "fis_code": "7395",
+            "odds": 1.55
+          },
+          "opponent": {
+            "name": "Ryoyu Kobayashi",
+            "sportsbook_name": "Kobayashi R.",
+            "fis_code": "6288",
+            "odds": 2.26
+          },
+          "metrics": {
+            "engelberg_2026_h2h": "4-0",
+            "pick_engelberg": {
+              "t1": 2,
+              "t2": 3,
+              "q1": 5,
+              "c1": 4,
+              "avg": 3.5,
+              "avg_all": 3.77,
+              "nw_keep_c": 3.48
+            },
+            "opp_engelberg": {
+              "t1": 16,
+              "t2": 4,
+              "q1": 6,
+              "c1": 7,
+              "avg": 8.25,
+              "avg_all": 7.58,
+              "nw_keep_c": 6.3
+            },
+            "avg_all_diff": 3.81,
+            "nw_keep_c_diff": 2.82
+          },
+          "reasoning": "5-0 metla u svih 5 skokova u Engelbergu (T1 #2<#16, T2 #3<#4, Q1 #5<#6, C1 R1 #4<#6, R2 #5<#7 → C1 #4 [308.8p] vs #7 [303.3p, +5.5p]); avg_all 3.77 vs 7.58 (Δ=+3.81), u Engelbergu 24/25 #2 i #1.",
+          "result": null,
+          "pick_rank": null,
+          "opponent_rank": null
+        },
+        {
+          "pick": {
+            "name": "Jan Hoerl",
+            "sportsbook_name": "Hoerl J.",
+            "fis_code": "7450",
+            "odds": 1.94
+          },
+          "opponent": {
+            "name": "Stephan Embacher",
+            "sportsbook_name": "Embacher S.",
+            "fis_code": "8281",
+            "odds": 1.75
+          },
+          "metrics": {
+            "engelberg_2026_h2h": "3-1",
+            "pick_engelberg": {
+              "t1": 6,
+              "t2": 12,
+              "q1": 15,
+              "c1": 6,
+              "avg": 9.75,
+              "avg_all": 7.75,
+              "nw_keep_c": 7.05
+            },
+            "opp_engelberg": {
+              "t1": 12,
+              "t2": 7,
+              "q1": 28,
+              "c1": 8,
+              "avg": 13.75,
+              "avg_all": 10.68,
+              "nw_keep_c": 8.53
+            },
+            "avg_all_diff": 2.93,
+            "nw_keep_c_diff": 1.48
+          },
+          "reasoning": "3-1 u sesijama (T1 #6<#12, Q1 #15<#28, C1 #6 [304.8p, R2 #4 151.5p] vs #8 [301.5p, R2 #9]); avg_all 7.75 vs 10.68 (Δ=+2.93) uz #1 3-god. Engelberg prosjek cijelog polja (7.0: 14, 2, 1, 2, 8, 15) naspram 29.2.",
+          "result": null,
+          "pick_rank": null,
+          "opponent_rank": null
+        },
+        {
+          "pick": {
+            "name": "Pawel Wasek",
+            "sportsbook_name": "Wasek P.",
+            "fis_code": "6987",
+            "odds": 1.6
+          },
+          "opponent": {
+            "name": "Roman Koudelka",
+            "sportsbook_name": "Koudelka R.",
+            "fis_code": "4801",
+            "odds": 2.16
+          },
+          "metrics": {
+            "engelberg_2026_h2h": "4-0",
+            "pick_engelberg": {
+              "t1": 34,
+              "t2": 18,
+              "q1": 17,
+              "c1": 19,
+              "avg": 22.0,
+              "avg_all": 20.4,
+              "nw_keep_c": 18.48
+            },
+            "opp_engelberg": {
+              "t1": 37,
+              "t2": 30,
+              "q1": 23,
+              "c1": 21,
+              "avg": 27.75,
+              "avg_all": 24.15,
+              "nw_keep_c": 22.92
+            },
+            "avg_all_diff": 3.75,
+            "nw_keep_c_diff": 4.44
+          },
+          "reasoning": "5-0 metla u svih 5 skokova u Engelbergu (34/18/17/C1 #19 [17/23, 275.5p] vs 37/30/23/C1 #21 [18/24, 272.6p]); avg_all 20.40 vs 24.15 (Δ=+3.75, nw_keep_c Δ=+4.44) i 3-god. Engelberg 23.2 vs 35.8.",
+          "result": null,
+          "pick_rank": null,
+          "opponent_rank": null
+        }
+      ]
+    },
+    {
+      "id": "listic_2_engelberg_c2_max_diff_5",
+      "label": "Listić 2 — Max Δall >= 3.81 Konvergencija (5 parova)",
+      "strategy": "combined_convergence",
+      "combined_odds": 10.42,
+      "status": "pending",
+      "hits": null,
+      "total_picks": 5,
+      "picks": [
+        {
+          "pick": {
+            "name": "Gregor Deschwanden",
+            "sportsbook_name": "Deschwanden G.",
+            "fis_code": "5435",
+            "odds": 1.45
+          },
+          "opponent": {
+            "name": "Domen Prevc",
+            "sportsbook_name": "Prevc D.",
+            "fis_code": "7091",
+            "odds": 2.52
+          },
+          "metrics": {
+            "engelberg_2026_h2h": "3-0",
+            "pick_engelberg": {
+              "t1": 3,
+              "t2": "DNS",
+              "q1": 7,
+              "c1": 5,
+              "avg": 5.0,
+              "avg_all": 5.0,
+              "nw_keep_c": 5.0
+            },
+            "opp_engelberg": {
+              "t1": 10,
+              "t2": 1,
+              "q1": 9,
+              "c1": 36,
+              "avg": 14.0,
+              "avg_all": 25.73,
+              "nw_keep_c": 25.15
+            },
+            "avg_all_diff": 20.73,
+            "nw_keep_c_diff": 20.15
+          },
+          "reasoning": "3-0 metla u svim zajedničkim sesijama (T1 #3<#10, Q1 #7<#9, C1 #5 [R1 #5, R2 #6, 307.1p] vs #36 [129.3p]); avg_all 5.00 vs 25.73 (Δ=+20.73).",
+          "result": null,
+          "pick_rank": null,
+          "opponent_rank": null
+        },
+        {
+          "pick": {
+            "name": "Philipp Raimund",
+            "sportsbook_name": "Raimund P.",
+            "fis_code": "7349",
+            "odds": 1.44
+          },
+          "opponent": {
+            "name": "Sandro Hauswirth",
+            "sportsbook_name": "Hauswirth S.",
+            "fis_code": "6999",
+            "odds": 2.55
+          },
+          "metrics": {
+            "engelberg_2026_h2h": "3-1",
+            "pick_engelberg": {
+              "t1": 14,
+              "t2": 8,
+              "q1": 25,
+              "c1": 14,
+              "avg": 15.25,
+              "avg_all": 14.58,
+              "nw_keep_c": 12.95
+            },
+            "opp_engelberg": {
+              "t1": 17,
+              "t2": 14,
+              "q1": 8,
+              "c1": 30,
+              "avg": 17.25,
+              "avg_all": 24.05,
+              "nw_keep_c": 23.35
+            },
+            "avg_all_diff": 9.47,
+            "nw_keep_c_diff": 10.4
+          },
+          "reasoning": "+31.6p u C1 (#14 vs #30; avg_all 14.58 vs 24.05, Δ=+9.47) i lani u Engelbergu #4 i #4.",
+          "result": null,
+          "pick_rank": null,
+          "opponent_rank": null
+        },
+        {
+          "pick": {
+            "name": "Kristoffer Eriksen Sundal",
+            "sportsbook_name": "Sundal K.E.",
+            "fis_code": "8021",
+            "odds": 1.75
+          },
+          "opponent": {
+            "name": "Anze Lanisek",
+            "sportsbook_name": "Lanisek A.",
+            "fis_code": "6437",
+            "odds": 1.94
+          },
+          "metrics": {
+            "engelberg_2026_h2h": "4-0",
+            "pick_engelberg": {
+              "t1": 7,
+              "t2": 24,
+              "q1": 12,
+              "c1": 11,
+              "avg": 13.5,
+              "avg_all": 12.17,
+              "nw_keep_c": 10.47
+            },
+            "opp_engelberg": {
+              "t1": 27,
+              "t2": 37,
+              "q1": 27,
+              "c1": 13,
+              "avg": 26.0,
+              "avg_all": 19.07,
+              "nw_keep_c": 17.9
+            },
+            "avg_all_diff": 6.9,
+            "nw_keep_c_diff": 7.43
+          },
+          "reasoning": "Čista 4-0 metla u svim sesijama (7/24/12/#11 vs 27/37/27/#13; avg_all 12.17 vs 19.07, Δ=+6.90).",
+          "result": null,
+          "pick_rank": null,
+          "opponent_rank": null
+        },
+        {
+          "pick": {
+            "name": "Roman Koudelka",
+            "sportsbook_name": "Koudelka R.",
+            "fis_code": "4801",
+            "odds": 1.84
+          },
+          "opponent": {
+            "name": "Remo Imhof",
+            "sportsbook_name": "Imhof R.",
+            "fis_code": "7657",
+            "odds": 1.84
+          },
+          "metrics": {
+            "engelberg_2026_h2h": "3-1",
+            "pick_engelberg": {
+              "t1": 37,
+              "t2": 30,
+              "q1": 23,
+              "c1": 21,
+              "avg": 27.75,
+              "avg_all": 24.15,
+              "nw_keep_c": 22.92
+            },
+            "opp_engelberg": {
+              "t1": 50,
+              "t2": 27,
+              "q1": 49,
+              "c1": 24,
+              "avg": 37.5,
+              "avg_all": 30.3,
+              "nw_keep_c": 28.9
+            },
+            "avg_all_diff": 6.15,
+            "nw_keep_c_diff": 5.98
+          },
+          "reasoning": "3-1 u sesijama (37/30/23/C1 #21 vs 50/27/49/C1 #24; avg_all 24.15 vs 30.30, Δ=+6.15) i 3-god. Engelberg 35.8 vs Imhof 48.0 (45, 51, 48).",
+          "result": null,
+          "pick_rank": null,
+          "opponent_rank": null
+        },
+        {
+          "pick": {
+            "name": "Daniel Tschofenig",
+            "sportsbook_name": "Tschofenig D.",
+            "fis_code": "7395",
+            "odds": 1.55
+          },
+          "opponent": {
+            "name": "Ryoyu Kobayashi",
+            "sportsbook_name": "Kobayashi R.",
+            "fis_code": "6288",
+            "odds": 2.26
+          },
+          "metrics": {
+            "engelberg_2026_h2h": "4-0",
+            "pick_engelberg": {
+              "t1": 2,
+              "t2": 3,
+              "q1": 5,
+              "c1": 4,
+              "avg": 3.5,
+              "avg_all": 3.77,
+              "nw_keep_c": 3.48
+            },
+            "opp_engelberg": {
+              "t1": 16,
+              "t2": 4,
+              "q1": 6,
+              "c1": 7,
+              "avg": 8.25,
+              "avg_all": 7.58,
+              "nw_keep_c": 6.3
+            },
+            "avg_all_diff": 3.81,
+            "nw_keep_c_diff": 2.82
+          },
+          "reasoning": "5-0 metla u svih 5 skokova u Engelbergu (2/3/5/#4 vs 16/4/6/#7; avg_all 3.77 vs 7.58, Δ=+3.81).",
+          "result": null,
+          "pick_rank": null,
+          "opponent_rank": null
+        }
+      ]
+    },
+    {
+      "id": "listic_3_engelberg_c2_value_dogs_4",
+      "label": "Listić 3 — Value / Underdogs 1.94–2.16 (4 para)",
+      "strategy": "pure_ruka_value",
+      "combined_odds": 17.56,
+      "status": "pending",
+      "hits": null,
+      "total_picks": 4,
+      "picks": [
+        {
+          "pick": {
+            "name": "Philipp Raimund",
+            "sportsbook_name": "Raimund P.",
+            "fis_code": "7349",
+            "odds": 2.16
+          },
+          "opponent": {
+            "name": "Anze Lanisek",
+            "sportsbook_name": "Lanisek A.",
+            "fis_code": "6437",
+            "odds": 1.6
+          },
+          "metrics": {
+            "engelberg_2026_h2h": "3-1",
+            "pick_engelberg": {
+              "t1": 14,
+              "t2": 8,
+              "q1": 25,
+              "c1": 14,
+              "avg": 15.25,
+              "avg_all": 14.58,
+              "nw_keep_c": 12.95
+            },
+            "opp_engelberg": {
+              "t1": 27,
+              "t2": 37,
+              "q1": 27,
+              "c1": 13,
+              "avg": 26.0,
+              "avg_all": 19.07,
+              "nw_keep_c": 17.9
+            },
+            "avg_all_diff": 4.49,
+            "nw_keep_c_diff": 4.95
+          },
+          "reasoning": "4-1 u pojedinačnim skokovima (14/8/25/C1 #14 [287.7p, bolji u R2] vs 27/37/27/C1 #13 [288.5p]); avg_all 14.58 vs 19.07 (Δ=+4.49, nw_keep_c Δ=+4.95) i lani u Engelbergu #4 i #4 po @2.16.",
+          "result": null,
+          "pick_rank": null,
+          "opponent_rank": null
+        },
+        {
+          "pick": {
+            "name": "Jan Hoerl",
+            "sportsbook_name": "Hoerl J.",
+            "fis_code": "7450",
+            "odds": 1.94
+          },
+          "opponent": {
+            "name": "Stephan Embacher",
+            "sportsbook_name": "Embacher S.",
+            "fis_code": "8281",
+            "odds": 1.75
+          },
+          "metrics": {
+            "engelberg_2026_h2h": "3-1",
+            "pick_engelberg": {
+              "t1": 6,
+              "t2": 12,
+              "q1": 15,
+              "c1": 6,
+              "avg": 9.75,
+              "avg_all": 7.75,
+              "nw_keep_c": 7.05
+            },
+            "opp_engelberg": {
+              "t1": 12,
+              "t2": 7,
+              "q1": 28,
+              "c1": 8,
+              "avg": 13.75,
+              "avg_all": 10.68,
+              "nw_keep_c": 8.53
+            },
+            "avg_all_diff": 2.93,
+            "nw_keep_c_diff": 1.48
+          },
+          "reasoning": "3-1 u sesijama (C1 #6 [304.8p, R2 #4] vs #8 [301.5p, R2 #9]; avg_all 7.75 vs 10.68, Δ=+2.93) i #1 3-god. Engelberg prosjek u polju (7.0 vs 29.2) po @1.94.",
+          "result": null,
+          "pick_rank": null,
+          "opponent_rank": null
+        },
+        {
+          "pick": {
+            "name": "Maximilian Ortner",
+            "sportsbook_name": "Ortner M.",
+            "fis_code": "7763",
+            "odds": 1.94
+          },
+          "opponent": {
+            "name": "Domen Prevc",
+            "sportsbook_name": "Prevc D.",
+            "fis_code": "7091",
+            "odds": 1.75
+          },
+          "metrics": {
+            "engelberg_2026_h2h": "2-2",
+            "pick_engelberg": {
+              "t1": 9,
+              "t2": 11,
+              "q1": 31,
+              "c1": 9,
+              "avg": 15.0,
+              "avg_all": 11.8,
+              "nw_keep_c": 9.35
+            },
+            "opp_engelberg": {
+              "t1": 10,
+              "t2": 1,
+              "q1": 9,
+              "c1": 36,
+              "avg": 14.0,
+              "avg_all": 25.73,
+              "nw_keep_c": 25.15
+            },
+            "avg_all_diff": 13.93,
+            "nw_keep_c_diff": 15.8
+          },
+          "reasoning": "WC #3 s 5 uzastopnih top-9 WC utrka (2, 7, 8, 2, 9), C1 #9 (294.5p) vs #36 (avg_all 11.80 vs 25.73, Δ=+13.93) i 3-god. Engelberg 7.5 (9., 6.) po @1.94.",
+          "result": null,
+          "pick_rank": null,
+          "opponent_rank": null
+        },
+        {
+          "pick": {
+            "name": "Kristoffer Eriksen Sundal",
+            "sportsbook_name": "Sundal K.E.",
+            "fis_code": "8021",
+            "odds": 2.16
+          },
+          "opponent": {
+            "name": "Raffael Zimmermann",
+            "sportsbook_name": "Zimmermann R.",
+            "fis_code": "7617",
+            "odds": 1.6
+          },
+          "metrics": {
+            "engelberg_2026_h2h": "3-1",
+            "pick_engelberg": {
+              "t1": 7,
+              "t2": 24,
+              "q1": 12,
+              "c1": 11,
+              "avg": 13.5,
+              "avg_all": 12.17,
+              "nw_keep_c": 10.47
+            },
+            "opp_engelberg": {
+              "t1": 18,
+              "t2": 9,
+              "q1": 13,
+              "c1": 12,
+              "avg": 13.0,
+              "avg_all": 12.47,
+              "nw_keep_c": 11.65
+            },
+            "avg_all_diff": 0.3,
+            "nw_keep_c_diff": 1.18
+          },
+          "reasoning": "3-1 u sesijama (7/24/12/C1 #11 vs 18/9/13/C1 #12), vodi po avg_all (12.17 vs 12.47) i nw_keep_c (10.47 vs 11.65, Δ=+1.18) uz 3-god. Engelberg 13.3 vs debi po @2.16.",
+          "result": null,
+          "pick_rank": null,
+          "opponent_rank": null
+        }
+      ]
+    }
+  ]
+}

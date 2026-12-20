@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-12",
+  "event": "titisee_neustadt",
+  "hill_type": "hs142",
+  "session": "competition_1",
+  "market": "round_1_duel",
+  "source_duel_file": "files/2026-12-12-duel.html",
+  "basis": [
+    "2026/2027 Titisee-Neustadt HS142 (T1 + T2 + TC1 R1/R2 + Q1; 1. vožnja duel)",
+    "2026/2027 World Cup standings (After 6) & 3-year Titisee-Neustadt HS142 history"
+  ],
+  "rules": {
+    "min_odds": 1.4,
+    "disjoint_athletes_per_ticket": true
+  },
+  "tickets": [
+    {
+      "id": "listic_1_titisee_c1_r1_main_5",
+      "label": "Listić 1 — Glavni C1 1. vožnja (5 parova)",
+      "strategy": "balanced_main",
+      "combined_odds": 15.4,
+      "status": "lost",
+      "hits": 3,
+      "total_picks": 5,
+      "picks": [
+        {
+          "pick": {
+            "name": "Clemens Aigner",
+            "sportsbook_name": "Aigner C.",
+            "fis_code": "5518",
+            "odds": 1.94
+          },
+          "opponent": {
+            "name": "Jan Hoerl",
+            "sportsbook_name": "Hoerl J.",
+            "fis_code": "7450",
+            "odds": 1.75
+          },
+          "metrics": {
+            "titisee_neustadt_2026_h2h": "3-0",
+            "pick_titisee_neustadt": {
+              "t1": 15,
+              "t2": 10,
+              "tc1": null,
+              "q1": 5,
+              "avg": 10.0,
+              "q1_weighted": 8.75,
+              "avg_all": 10.0
+            },
+            "opp_titisee_neustadt": {
+              "t1": 36,
+              "t2": 27,
+              "tc1": 14,
+              "q1": 7,
+              "avg": 23.33,
+              "q1_weighted": 19.25,
+              "avg_all": 17.27
+            },
+            "q1_weighted_gap": 10.5,
+            "avg_all_diff": 7.27
+          },
+          "reasoning": "Čista 3-0 metla u svim zajedničkim skokovima (T1 #15 vs #36, T2 #10 vs #27, Q1 #5 139.5p vs #7 137.7p; q1w 8.75 vs 19.25, Δ=+10.50).",
+          "result": "win",
+          "pick_rank": 9,
+          "opponent_rank": 35
+        },
+        {
+          "pick": {
+            "name": "Gregor Deschwanden",
+            "sportsbook_name": "Deschwanden G.",
+            "fis_code": "5435",
+            "odds": 1.75
+          },
+          "opponent": {
+            "name": "Ryoyu Kobayashi",
+            "sportsbook_name": "Kobayashi R.",
+            "fis_code": "6288",
+            "odds": 1.94
+          },
+          "metrics": {
+            "titisee_neustadt_2026_h2h": "3-1",
+            "pick_titisee_neustadt": {
+              "t1": 1,
+              "t2": "DNS",
+              "tc1": 8,
+              "q1": 6,
+              "avg": 3.5,
+              "q1_weighted": 3.5,
+              "avg_all": 6.42
+            },
+            "opp_titisee_neustadt": {
+              "t1": 3,
+              "t2": 15,
+              "tc1": 6,
+              "q1": 11,
+              "avg": 9.67,
+              "q1_weighted": 10.0,
+              "avg_all": 7.28
+            },
+            "q1_weighted_gap": 6.5,
+            "avg_all_diff": 0.86
+          },
+          "reasoning": "3-1 H2H (T1 #1 vs #3, TC1 R1 #7 vs #13, Q1 #6 139.2p vs #11 134.8p +4.4p; q1w 3.50 vs 10.00, 3-god. Titisee prosjek 6.0 vs 16.5).",
+          "result": "loss",
+          "pick_rank": 8,
+          "opponent_rank": 5
+        },
+        {
+          "pick": {
+            "name": "Naoki Nakamura",
+            "sportsbook_name": "Nakamura N.",
+            "fis_code": "6392",
+            "odds": 1.7
+          },
+          "opponent": {
+            "name": "Kristoffer Eriksen Sundal",
+            "sportsbook_name": "Sundal K.E.",
+            "fis_code": "8021",
+            "odds": 2.01
+          },
+          "metrics": {
+            "titisee_neustadt_2026_h2h": "3-2",
+            "pick_titisee_neustadt": {
+              "t1": 8,
+              "t2": 19,
+              "tc1": 3,
+              "q1": 14,
+              "avg": 13.67,
+              "q1_weighted": 13.75,
+              "avg_all": 6.73
+            },
+            "opp_titisee_neustadt": {
+              "t1": 53,
+              "t2": 8,
+              "tc1": 12,
+              "q1": 9,
+              "avg": 23.33,
+              "q1_weighted": 19.75,
+              "avg_all": 15.97
+            },
+            "q1_weighted_gap": 6.0,
+            "avg_all_diff": 9.24
+          },
+          "reasoning": "#3 pojedinačno u TC1 (R1 #2, R2 #5, 282.4p vs Sundal #12, 261.3p, +21.1p); avg_all 6.73 vs 15.97 (Δ=+9.24), 5J prosjek 9.60 vs 19.20.",
+          "result": "win",
+          "pick_rank": 4,
+          "opponent_rank": 17
+        },
+        {
+          "pick": {
+            "name": "Isak Andreas Langmo",
+            "sportsbook_name": "Langmo I.A.",
+            "fis_code": "219702",
+            "odds": 1.84
+          },
+          "opponent": {
+            "name": "Kacper Tomasiak",
+            "sportsbook_name": "Tomasiak K.",
+            "fis_code": "8585",
+            "odds": 1.84
+          },
+          "metrics": {
+            "titisee_neustadt_2026_h2h": "2-3",
+            "pick_titisee_neustadt": {
+              "t1": 12,
+              "t2": 3,
+              "tc1": 7,
+              "q1": 14,
+              "avg": 9.67,
+              "q1_weighted": 10.75,
+              "avg_all": 7.93
+            },
+            "opp_titisee_neustadt": {
+              "t1": 11,
+              "t2": 47,
+              "tc1": 5,
+              "q1": 10,
+              "avg": 22.67,
+              "q1_weighted": 19.5,
+              "avg_all": 11.18
+            },
+            "q1_weighted_gap": 8.75,
+            "avg_all_diff": 3.25
+          },
+          "reasoning": "Top-14 u svih 5 skokova (12, 3, 11, 7, 14) vs Tomasiak (11, 47, 12, 3, 10); q1w 10.75 vs 19.50 (Δ=+8.75), WC 232p vs 91p.",
+          "result": "loss",
+          "pick_rank": 14,
+          "opponent_rank": 7
+        },
+        {
+          "pick": {
+            "name": "Stephan Embacher",
+            "sportsbook_name": "Embacher S.",
+            "fis_code": "8281",
+            "odds": 1.45
+          },
+          "opponent": {
+            "name": "Marius Lindvik",
+            "sportsbook_name": "Lindvik M.",
+            "fis_code": "6734",
+            "odds": 2.52
+          },
+          "metrics": {
+            "titisee_neustadt_2026_h2h": "2-3",
+            "pick_titisee_neustadt": {
+              "t1": 10,
+              "t2": 7,
+              "tc1": 1,
+              "q1": 2,
+              "avg": 6.33,
+              "q1_weighted": 5.25,
+              "avg_all": 2.87
+            },
+            "opp_titisee_neustadt": {
+              "t1": 5,
+              "t2": 2,
+              "tc1": 10,
+              "q1": 1,
+              "avg": 2.67,
+              "q1_weighted": 2.25,
+              "avg_all": 7.43
+            },
+            "q1_weighted_gap": -3.0,
+            "avg_all_diff": 4.56
+          },
+          "reasoning": "#1 pojedinačno u TC1 (288.6p vs #10 261.9p, +26.7p), Q1 #2 (146.9p), avg_all 2.87 vs 7.43 (Δ=+4.56) i vodeći u WC-u (490p).",
+          "result": "win",
+          "pick_rank": 1,
+          "opponent_rank": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,648 @@
+{
+  "date": "2026-12-13",
+  "event": "titisee_neustadt",
+  "hill_type": "hs142",
+  "session": "competition_2",
+  "source_duel_file": "files/2026-12-13-duel.html",
+  "basis": [
+    "2026/2027 Titisee-Neustadt HS142 (T1 + T2 + TC1 + Q1 + C1; avg calc all 35%/65% & nw_keep_c keeping C1)",
+    "2026/2027 World Cup standings (After 7) & 3-year Titisee-Neustadt HS142 history"
+  ],
+  "rules": {
+    "min_odds": 1.4,
+    "disjoint_athletes_per_ticket": true
+  },
+  "tickets": [
+    {
+      "id": "listic_1_titisee_c2_core_4",
+      "label": "Listić 1 — Glavni Core C2 (4 para · allΔ >= 3.08)",
+      "strategy": "balanced_main",
+      "combined_odds": 6.76,
+      "status": "lost",
+      "hits": 0,
+      "total_picks": 4,
+      "picks": [
+        {
+          "pick": {
+            "name": "Kristoffer Eriksen Sundal",
+            "sportsbook_name": "Sundal K.E.",
+            "fis_code": "8021",
+            "odds": 1.84
+          },
+          "opponent": {
+            "name": "Jan Hoerl",
+            "sportsbook_name": "Hoerl J.",
+            "fis_code": "7450",
+            "odds": 1.84
+          },
+          "metrics": {
+            "titisee_neustadt_2026_h2h": "3-2",
+            "pick_titisee_neustadt": {
+              "t1": 53,
+              "t2": 8,
+              "tc1": 12,
+              "q1": 9,
+              "c1": 17,
+              "avg": 19.8,
+              "avg_all": 18.23,
+              "avg_all_individual": 19.22,
+              "nw_keep_c": 14.43
+            },
+            "opp_titisee_neustadt": {
+              "t1": 36,
+              "t2": 27,
+              "tc1": 14,
+              "q1": 7,
+              "c1": 35,
+              "avg": 23.8,
+              "avg_all": 30.1,
+              "avg_all_individual": 30.92,
+              "nw_keep_c": 28.35
+            },
+            "avg_all_diff": 11.87,
+            "avg_all_ind_diff": 11.7,
+            "nw_keep_c_diff": 13.92
+          },
+          "reasoning": "Najveća separacija cijele ponude (avg_all 18.23 vs 30.10, Δ=+11.88; nw_keep_c 14.43 vs 28.35, Δ=+13.92): Sundal u C1 #17 (269.2p, 3-god. Titisee 5.0) vs Hoerl #35 (118.9p, bez 2. serije).",
+          "result": "loss",
+          "pick_rank": 34,
+          "opponent_rank": 17
+        },
+        {
+          "pick": {
+            "name": "Naoki Nakamura",
+            "sportsbook_name": "Nakamura N.",
+            "fis_code": "6392",
+            "odds": 1.5
+          },
+          "opponent": {
+            "name": "Raffael Zimmermann",
+            "sportsbook_name": "Zimmermann R.",
+            "fis_code": "7617",
+            "odds": 2.38
+          },
+          "metrics": {
+            "titisee_neustadt_2026_h2h": "4-0",
+            "pick_titisee_neustadt": {
+              "t1": 8,
+              "t2": 19,
+              "tc1": 3,
+              "q1": 14,
+              "c1": 4,
+              "avg": 9.6,
+              "avg_all": 6.45,
+              "avg_all_individual": 7.38,
+              "nw_keep_c": 5.52
+            },
+            "opp_titisee_neustadt": {
+              "t1": 22,
+              "t2": 28,
+              "tc1": null,
+              "q1": 24,
+              "c1": 5,
+              "avg": 19.75,
+              "avg_all": 11.88,
+              "avg_all_individual": 11.88,
+              "nw_keep_c": 11.3
+            },
+            "avg_all_diff": 5.43,
+            "avg_all_ind_diff": 4.5,
+            "nw_keep_c_diff": 5.78
+          },
+          "reasoning": "Čista 4-0 metla u svim zajedničkim sesijama (T1 #8<#22, T2 #19<#28, Q1 #14<#24, C1 #4 299.1p vs #5 295.7p uz #3 skok 2. serije i #3 pojedinačno u TC1; avg_all 6.45 vs 11.88, Δ=+5.43).",
+          "result": "loss",
+          "pick_rank": 13,
+          "opponent_rank": 3
+        },
+        {
+          "pick": {
+            "name": "Gregor Deschwanden",
+            "sportsbook_name": "Deschwanden G.",
+            "fis_code": "5435",
+            "odds": 1.75
+          },
+          "opponent": {
+            "name": "Isak Andreas Langmo",
+            "sportsbook_name": "Langmo I.A.",
+            "fis_code": "219702",
+            "odds": 1.94
+          },
+          "metrics": {
+            "titisee_neustadt_2026_h2h": "3-1",
+            "pick_titisee_neustadt": {
+              "t1": 1,
+              "t2": "DNS",
+              "tc1": 8,
+              "q1": 6,
+              "c1": 10,
+              "avg": 6.25,
+              "avg_all": 8.25,
+              "avg_all_individual": 7.72,
+              "nw_keep_c": 7.72
+            },
+            "opp_titisee_neustadt": {
+              "t1": 12,
+              "t2": 3,
+              "tc1": 7,
+              "q1": 14,
+              "c1": 14,
+              "avg": 10.0,
+              "avg_all": 12.25,
+              "avg_all_individual": 12.48,
+              "nw_keep_c": 11.67
+            },
+            "avg_all_diff": 4.0,
+            "avg_all_ind_diff": 4.76,
+            "nw_keep_c_diff": 3.95
+          },
+          "reasoning": "5-1 u pojedinačnim skokovima (T1 #1, TC1 #8, Q1 #6 +7.6p, u C1 bolji u obje serije: #10 [8/10, 285.5p] vs #14 [14/14, 275.7p, +9.8p]); avg_all 8.25 vs 12.25 (Δ=+4.00), 3-god. Titisee 6.0.",
+          "result": "loss",
+          "pick_rank": 35,
+          "opponent_rank": 5
+        },
+        {
+          "pick": {
+            "name": "Marius Lindvik",
+            "sportsbook_name": "Lindvik M.",
+            "fis_code": "6734",
+            "odds": 1.4
+          },
+          "opponent": {
+            "name": "Ren Nikaido",
+            "sportsbook_name": "Nikaido R.",
+            "fis_code": "7305",
+            "odds": 2.68
+          },
+          "metrics": {
+            "titisee_neustadt_2026_h2h": "4-1",
+            "pick_titisee_neustadt": {
+              "t1": 5,
+              "t2": 2,
+              "tc1": 10,
+              "q1": 1,
+              "c1": 1,
+              "avg": 3.8,
+              "avg_all": 2.23,
+              "avg_all_individual": 1.58,
+              "nw_keep_c": 1.58
+            },
+            "opp_titisee_neustadt": {
+              "t1": 7,
+              "t2": 4,
+              "tc1": 2,
+              "q1": 3,
+              "c1": 6,
+              "avg": 4.4,
+              "avg_all": 5.3,
+              "avg_all_individual": 5.53,
+              "nw_keep_c": 4.95
+            },
+            "avg_all_diff": 3.07,
+            "avg_all_ind_diff": 3.95,
+            "nw_keep_c_diff": 3.37
+          },
+          "reasoning": "#1 Day-2 metrika na skakaonici (avg_all 2.23, ind 1.58 vs 5.30/5.53; Δ=+3.08/+3.95): T1 #5, T2 #2, Q1 #1 (150.5p) i pobjednik C1 #1 (307.9p vs Nikaido #6 294.4p, +13.5p).",
+          "result": "loss",
+          "pick_rank": 44,
+          "opponent_rank": 4
+        }
+      ]
+    },
+    {
+      "id": "listic_2_titisee_c2_expanded_5",
+      "label": "Listić 2 — Prošireni C2 (5 parova)",
+      "strategy": "combined_convergence",
+      "combined_odds": 11.5,
+      "status": "lost",
+      "hits": 1,
+      "total_picks": 5,
+      "picks": [
+        {
+          "pick": {
+            "name": "Kristoffer Eriksen Sundal",
+            "sportsbook_name": "Sundal K.E.",
+            "fis_code": "8021",
+            "odds": 1.84
+          },
+          "opponent": {
+            "name": "Jan Hoerl",
+            "sportsbook_name": "Hoerl J.",
+            "fis_code": "7450",
+            "odds": 1.84
+          },
+          "metrics": {
+            "titisee_neustadt_2026_h2h": "3-2",
+            "pick_titisee_neustadt": {
+              "t1": 53,
+              "t2": 8,
+              "tc1": 12,
+              "q1": 9,
+              "c1": 17,
+              "avg": 19.8,
+              "avg_all": 18.23,
+              "avg_all_individual": 19.22,
+              "nw_keep_c": 14.43
+            },
+            "opp_titisee_neustadt": {
+              "t1": 36,
+              "t2": 27,
+              "tc1": 14,
+              "q1": 7,
+              "c1": 35,
+              "avg": 23.8,
+              "avg_all": 30.1,
+              "avg_all_individual": 30.92,
+              "nw_keep_c": 28.35
+            },
+            "avg_all_diff": 11.87,
+            "avg_all_ind_diff": 11.7,
+            "nw_keep_c_diff": 13.92
+          },
+          "reasoning": "Najveća separacija cijele ponude (avg_all 18.23 vs 30.10, Δ=+11.88; nw_keep_c 14.43 vs 28.35, Δ=+13.92): Sundal u C1 #17 (269.2p, 3-god. Titisee 5.0) vs Hoerl #35 (118.9p, bez 2. serije).",
+          "result": "loss",
+          "pick_rank": 34,
+          "opponent_rank": 17
+        },
+        {
+          "pick": {
+            "name": "Naoki Nakamura",
+            "sportsbook_name": "Nakamura N.",
+            "fis_code": "6392",
+            "odds": 1.5
+          },
+          "opponent": {
+            "name": "Raffael Zimmermann",
+            "sportsbook_name": "Zimmermann R.",
+            "fis_code": "7617",
+            "odds": 2.38
+          },
+          "metrics": {
+            "titisee_neustadt_2026_h2h": "4-0",
+            "pick_titisee_neustadt": {
+              "t1": 8,
+              "t2": 19,
+              "tc1": 3,
+              "q1": 14,
+              "c1": 4,
+              "avg": 9.6,
+              "avg_all": 6.45,
+              "avg_all_individual": 7.38,
+              "nw_keep_c": 5.52
+            },
+            "opp_titisee_neustadt": {
+              "t1": 22,
+              "t2": 28,
+              "tc1": null,
+              "q1": 24,
+              "c1": 5,
+              "avg": 19.75,
+              "avg_all": 11.88,
+              "avg_all_individual": 11.88,
+              "nw_keep_c": 11.3
+            },
+            "avg_all_diff": 5.43,
+            "avg_all_ind_diff": 4.5,
+            "nw_keep_c_diff": 5.78
+          },
+          "reasoning": "Čista 4-0 metla u svim zajedničkim sesijama (T1 #8<#22, T2 #19<#28, Q1 #14<#24, C1 #4 299.1p vs #5 295.7p uz #3 skok 2. serije i #3 pojedinačno u TC1; avg_all 6.45 vs 11.88, Δ=+5.43).",
+          "result": "loss",
+          "pick_rank": 13,
+          "opponent_rank": 3
+        },
+        {
+          "pick": {
+            "name": "Gregor Deschwanden",
+            "sportsbook_name": "Deschwanden G.",
+            "fis_code": "5435",
+            "odds": 1.75
+          },
+          "opponent": {
+            "name": "Isak Andreas Langmo",
+            "sportsbook_name": "Langmo I.A.",
+            "fis_code": "219702",
+            "odds": 1.94
+          },
+          "metrics": {
+            "titisee_neustadt_2026_h2h": "3-1",
+            "pick_titisee_neustadt": {
+              "t1": 1,
+              "t2": "DNS",
+              "tc1": 8,
+              "q1": 6,
+              "c1": 10,
+              "avg": 6.25,
+              "avg_all": 8.25,
+              "avg_all_individual": 7.72,
+              "nw_keep_c": 7.72
+            },
+            "opp_titisee_neustadt": {
+              "t1": 12,
+              "t2": 3,
+              "tc1": 7,
+              "q1": 14,
+              "c1": 14,
+              "avg": 10.0,
+              "avg_all": 12.25,
+              "avg_all_individual": 12.48,
+              "nw_keep_c": 11.67
+            },
+            "avg_all_diff": 4.0,
+            "avg_all_ind_diff": 4.76,
+            "nw_keep_c_diff": 3.95
+          },
+          "reasoning": "5-1 u pojedinačnim skokovima (T1 #1, TC1 #8, Q1 #6 +7.6p, u C1 bolji u obje serije: #10 [8/10, 285.5p] vs #14 [14/14, 275.7p, +9.8p]); avg_all 8.25 vs 12.25 (Δ=+4.00), 3-god. Titisee 6.0.",
+          "result": "loss",
+          "pick_rank": 35,
+          "opponent_rank": 5
+        },
+        {
+          "pick": {
+            "name": "Marius Lindvik",
+            "sportsbook_name": "Lindvik M.",
+            "fis_code": "6734",
+            "odds": 1.4
+          },
+          "opponent": {
+            "name": "Ren Nikaido",
+            "sportsbook_name": "Nikaido R.",
+            "fis_code": "7305",
+            "odds": 2.68
+          },
+          "metrics": {
+            "titisee_neustadt_2026_h2h": "4-1",
+            "pick_titisee_neustadt": {
+              "t1": 5,
+              "t2": 2,
+              "tc1": 10,
+              "q1": 1,
+              "c1": 1,
+              "avg": 3.8,
+              "avg_all": 2.23,
+              "avg_all_individual": 1.58,
+              "nw_keep_c": 1.58
+            },
+            "opp_titisee_neustadt": {
+              "t1": 7,
+              "t2": 4,
+              "tc1": 2,
+              "q1": 3,
+              "c1": 6,
+              "avg": 4.4,
+              "avg_all": 5.3,
+              "avg_all_individual": 5.53,
+              "nw_keep_c": 4.95
+            },
+            "avg_all_diff": 3.07,
+            "avg_all_ind_diff": 3.95,
+            "nw_keep_c_diff": 3.37
+          },
+          "reasoning": "#1 Day-2 metrika na skakaonici (avg_all 2.23, ind 1.58 vs 5.30/5.53; Δ=+3.08/+3.95): T1 #5, T2 #2, Q1 #1 (150.5p) i pobjednik C1 #1 (307.9p vs Nikaido #6 294.4p, +13.5p).",
+          "result": "loss",
+          "pick_rank": 44,
+          "opponent_rank": 4
+        },
+        {
+          "pick": {
+            "name": "Maximilian Ortner",
+            "sportsbook_name": "Ortner M.",
+            "fis_code": "7763",
+            "odds": 1.7
+          },
+          "opponent": {
+            "name": "Daniel Tschofenig",
+            "sportsbook_name": "Tschofenig D.",
+            "fis_code": "7395",
+            "odds": 2.01
+          },
+          "metrics": {
+            "titisee_neustadt_2026_h2h": "2-3",
+            "pick_titisee_neustadt": {
+              "t1": 20,
+              "t2": 5,
+              "tc1": 9,
+              "q1": 4,
+              "c1": 8,
+              "avg": 9.2,
+              "avg_all": 8.53,
+              "avg_all_individual": 8.58,
+              "nw_keep_c": 7.3
+            },
+            "opp_titisee_neustadt": {
+              "t1": 14,
+              "t2": 1,
+              "tc1": 4,
+              "q1": 16,
+              "c1": 13,
+              "avg": 9.6,
+              "avg_all": 11.51,
+              "avg_all_individual": 12.07,
+              "nw_keep_c": 10.67
+            },
+            "avg_all_diff": 2.98,
+            "avg_all_ind_diff": 3.49,
+            "nw_keep_c_diff": 3.37
+          },
+          "reasoning": "3-0 metla u svim subotnjim ocjenjivanim skokovima (Q1 #4 vs #16 [+10.2p], C1 R1 #10 vs #15, R2 #6 vs #11 → C1 #8 287.2p vs #13 277.3p [+9.9p]); ind Δ=+3.48, nw_keep_c Δ=+3.37, WC #3 (289p).",
+          "result": "win",
+          "pick_rank": 2,
+          "opponent_rank": 14
+        }
+      ]
+    },
+    {
+      "id": "listic_3_titisee_c2_value_dogs_4",
+      "label": "Listić 3 — Value / Underdogs 1.84–2.16 (4 para)",
+      "strategy": "pure_ruka_value",
+      "combined_odds": 15.5,
+      "status": "lost",
+      "hits": 1,
+      "total_picks": 4,
+      "picks": [
+        {
+          "pick": {
+            "name": "Gregor Deschwanden",
+            "sportsbook_name": "Deschwanden G.",
+            "fis_code": "5435",
+            "odds": 2.16
+          },
+          "opponent": {
+            "name": "Raffael Zimmermann",
+            "sportsbook_name": "Zimmermann R.",
+            "fis_code": "7617",
+            "odds": 1.6
+          },
+          "metrics": {
+            "titisee_neustadt_2026_h2h": "2-1",
+            "pick_titisee_neustadt": {
+              "t1": 1,
+              "t2": "DNS",
+              "tc1": 8,
+              "q1": 6,
+              "c1": 10,
+              "avg": 6.25,
+              "avg_all": 8.25,
+              "avg_all_individual": 7.72,
+              "nw_keep_c": 7.72
+            },
+            "opp_titisee_neustadt": {
+              "t1": 22,
+              "t2": 28,
+              "tc1": null,
+              "q1": 24,
+              "c1": 5,
+              "avg": 19.75,
+              "avg_all": 11.88,
+              "avg_all_individual": 11.88,
+              "nw_keep_c": 11.3
+            },
+            "avg_all_diff": 3.63,
+            "avg_all_ind_diff": 4.16,
+            "nw_keep_c_diff": 3.58
+          },
+          "reasoning": "Value underdog @2.16 s jakim Day-2 vodstvom (avg_all 8.25 vs 11.88, Δ=+3.63; ind 7.72 vs 11.88, Δ=+4.16; T1 #1, Q1 #6 vs #24 [+18.6p]) i 3-god. Titisee prosjekom 6.0.",
+          "result": "loss",
+          "pick_rank": 35,
+          "opponent_rank": 3
+        },
+        {
+          "pick": {
+            "name": "Marius Lindvik",
+            "sportsbook_name": "Lindvik M.",
+            "fis_code": "6734",
+            "odds": 2.01
+          },
+          "opponent": {
+            "name": "Stephan Embacher",
+            "sportsbook_name": "Embacher S.",
+            "fis_code": "8281",
+            "odds": 1.7
+          },
+          "metrics": {
+            "titisee_neustadt_2026_h2h": "4-1",
+            "pick_titisee_neustadt": {
+              "t1": 5,
+              "t2": 2,
+              "tc1": 10,
+              "q1": 1,
+              "c1": 1,
+              "avg": 3.8,
+              "avg_all": 2.23,
+              "avg_all_individual": 1.58,
+              "nw_keep_c": 1.58
+            },
+            "opp_titisee_neustadt": {
+              "t1": 10,
+              "t2": 7,
+              "tc1": 1,
+              "q1": 2,
+              "c1": 3,
+              "avg": 4.6,
+              "avg_all": 3.7,
+              "avg_all_individual": 4.17,
+              "nw_keep_c": 3.12
+            },
+            "avg_all_diff": 1.47,
+            "avg_all_ind_diff": 2.59,
+            "nw_keep_c_diff": 1.54
+          },
+          "reasoning": "4-1 H2H u Titisee-Neustadtu (T1 #5<#10, T2 #2<#7, Q1 #1<#2 [+3.6p], C1 #1 307.9p vs #3 303.1p [+4.8p uz 144.0m / 161.0p u R2]); ind 1.58 vs 4.17 (Δ=+2.58) po @2.01.",
+          "result": "loss",
+          "pick_rank": 44,
+          "opponent_rank": 27
+        },
+        {
+          "pick": {
+            "name": "Kristoffer Eriksen Sundal",
+            "sportsbook_name": "Sundal K.E.",
+            "fis_code": "8021",
+            "odds": 1.84
+          },
+          "opponent": {
+            "name": "Jan Hoerl",
+            "sportsbook_name": "Hoerl J.",
+            "fis_code": "7450",
+            "odds": 1.84
+          },
+          "metrics": {
+            "titisee_neustadt_2026_h2h": "3-2",
+            "pick_titisee_neustadt": {
+              "t1": 53,
+              "t2": 8,
+              "tc1": 12,
+              "q1": 9,
+              "c1": 17,
+              "avg": 19.8,
+              "avg_all": 18.23,
+              "avg_all_individual": 19.22,
+              "nw_keep_c": 14.43
+            },
+            "opp_titisee_neustadt": {
+              "t1": 36,
+              "t2": 27,
+              "tc1": 14,
+              "q1": 7,
+              "c1": 35,
+              "avg": 23.8,
+              "avg_all": 30.1,
+              "avg_all_individual": 30.92,
+              "nw_keep_c": 28.35
+            },
+            "avg_all_diff": 11.87,
+            "avg_all_ind_diff": 11.7,
+            "nw_keep_c_diff": 13.92
+          },
+          "reasoning": "Najveća separacija cijele ponude (avg_all 18.23 vs 30.10, Δ=+11.88; nw_keep_c 14.43 vs 28.35, Δ=+13.92): Sundal u C1 #17 (269.2p, 3-god. Titisee 5.0) vs Hoerl #35 (118.9p, bez 2. serije).",
+          "result": "loss",
+          "pick_rank": 34,
+          "opponent_rank": 17
+        },
+        {
+          "pick": {
+            "name": "Clemens Aigner",
+            "sportsbook_name": "Aigner C.",
+            "fis_code": "5518",
+            "odds": 1.94
+          },
+          "opponent": {
+            "name": "Daniel Tschofenig",
+            "sportsbook_name": "Tschofenig D.",
+            "fis_code": "7395",
+            "odds": 1.75
+          },
+          "metrics": {
+            "titisee_neustadt_2026_h2h": "2-2",
+            "pick_titisee_neustadt": {
+              "t1": 15,
+              "t2": 10,
+              "tc1": null,
+              "q1": 5,
+              "c1": 11,
+              "avg": 10.25,
+              "avg_all": 10.65,
+              "avg_all_individual": 10.65,
+              "nw_keep_c": 9.78
+            },
+            "opp_titisee_neustadt": {
+              "t1": 14,
+              "t2": 1,
+              "tc1": 4,
+              "q1": 16,
+              "c1": 13,
+              "avg": 9.6,
+              "avg_all": 11.51,
+              "avg_all_individual": 12.07,
+              "nw_keep_c": 10.67
+            },
+            "avg_all_diff": 0.86,
+            "avg_all_ind_diff": 1.42,
+            "nw_keep_c_diff": 0.89
+          },
+          "reasoning": "2-0 subotnja metla (Q1 #5 139.5p vs #16 130.8p [+8.7p], C1 #11 [R1 #9, 282.9p] vs #13 [R1 #15, 277.3p, +5.6p]); ind avg_all 10.65 vs 12.07 (Δ=+1.42) po @1.94.",
+          "result": "win",
+          "pick_rank": 11,
+          "opponent_rank": 14
+        }
+      ]
+    }
+  ]
+}
